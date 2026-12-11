@@ -1,0 +1,8 @@
+{
+  "task_id": "poc-security",
+  "version": "v1",
+  "artifact": "security.json",
+  "observed": {
+    "auth_required": false
+  }
+}

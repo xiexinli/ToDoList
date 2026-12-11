@@ -1,0 +1,63 @@
+{
+  "material": "/Users/alion/DemoProjects/ToDoList/AI每日学习/03_FDE与Agent/2026-12-04-从零构建本地MCPServer.md",
+  "material_sha256": "90dd53092ed90e9ac45ea184dede6cf032efc6d74904ff8845ab218f68e974e0",
+  "protocol_version": "2025-11-25",
+  "producer": "AI学习教练",
+  "reviewer": "主agent独立回读与隔离复跑",
+  "unique_material": true,
+  "template": {
+    "0": true,
+    "1": true,
+    "2": true,
+    "3": true,
+    "4": true,
+    "5": true
+  },
+  "recap_blank": true,
+  "inline_code_matches": true,
+  "ledger": {
+    "已完成主题": true,
+    "队列勾选": true,
+    "新引用登记": true
+  },
+  "stdio_rerun": {
+    "exit": 0,
+    "checks": 26,
+    "server_exit": 0,
+    "level": "真实本机stdio子进程与合成Markdown夹具，历史协议教学子集"
+  },
+  "http_samples": [
+    {
+      "id": "legacy-tools",
+      "url": "https://modelcontextprotocol.io/specification/2025-11-25/server/tools",
+      "http": "200",
+      "curl_exit": 0,
+      "body_checked": true
+    },
+    {
+      "id": "news",
+      "url": "https://blog.modelcontextprotocol.io/posts/mcp-turns-two/",
+      "http": "200",
+      "curl_exit": 0,
+      "body_checked": true
+    },
+    {
+      "id": "job-api",
+      "url": "https://careers.tencent.com/tencentcareer/api/post/ByPostId?postId=2094685239933841408",
+      "http": "200",
+      "curl_exit": 0,
+      "body_checked": true
+    },
+    {
+      "id": "sdk-readme",
+      "url": "https://raw.githubusercontent.com/modelcontextprotocol/python-sdk/main/README.md",
+      "http": "200",
+      "curl_exit": 0,
+      "body_checked": true
+    }
+  ],
+  "feishu": "NOT_SENT",
+  "editorial_fix": "M1-05属于轨道3队列；仅校正下一讲轨道标识，未改源码",
+  "bytes": 17811,
+  "lines": 251
+}

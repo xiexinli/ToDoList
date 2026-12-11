@@ -1,0 +1,28 @@
+COMMAND python3 test_serial.py EXIT=0
+EXECUTED_HOST Python=3.9.6 SQLite=3.54.0
+test_01_construct_and_snapshot_never_query (__main__.Tests) ... ok
+test_02_real_threads_race_one_admission (__main__.Tests) ... ok
+test_03_other_thread_rejected_while_inflight (__main__.Tests) ... ok
+test_04_concurrent_same_event_and_later_replay (__main__.Tests) ... ok
+test_05_revoke_during_query_not_applied_then_applied (__main__.Tests) ... ok
+test_06_revocation_wins_before_thread_admission (__main__.Tests) ... ok
+test_07_synchronous_reentry_no_deadlock (__main__.Tests) ... ok
+test_08_query_exception_releases_lock_without_refund (__main__.Tests) ... ok
+test_09_exhaustion_even_service_recreated (__main__.Tests) ... ok
+test_10_missing_store_identity_scope_and_type_fail_closed (__main__.Tests) ... ok
+test_11_injected_take_false_does_not_query_or_strand_gate (__main__.Tests) ... ok
+test_12_only_verified_receipt_finishes_old_operation (__main__.Tests) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.051s
+
+OK
+
+COMMAND python3 serial_host.py EXIT=0
+并发B: Decision(admitted=False, reason='门禁忙，本意图未执行')
+在途撤权: Decision(admitted=False, reason='门禁忙，状态更新未应用')
+线程A: Decision(admitted=True, reason='待确认：状态或证据不充分')
+结束后撤权: Decision(admitted=True, reason='本地状态更新已应用')
+再次查询: Decision(admitted=False, reason='当前契约或scope未批准')
+账本: ('UNKNOWN', 1)
+usage=NOT_EXECUTED（无模型调用；只测Host线程和本地查询桩）

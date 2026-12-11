@@ -1,0 +1,22 @@
+[
+  {
+    "command": [
+      "python3",
+      "-B",
+      "test_publish.py"
+    ],
+    "cwd": "/tmp/ai-learning-20261201-main-8mrtvyge",
+    "exit": 0,
+    "log": "tests.txt"
+  },
+  {
+    "command": [
+      "python3",
+      "-B",
+      "demo.py"
+    ],
+    "cwd": "/tmp/ai-learning-20261201-main-8mrtvyge",
+    "exit": 0,
+    "log": "demo.txt"
+  }
+]

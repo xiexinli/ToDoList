@@ -1,0 +1,13 @@
+{
+  "status": "DONE",
+  "inputs_version": "v1",
+  "accepted": [
+    "poc-contract",
+    "poc-security"
+  ],
+  "artifacts": [
+    "contract.json",
+    "security.json"
+  ],
+  "pending": []
+}

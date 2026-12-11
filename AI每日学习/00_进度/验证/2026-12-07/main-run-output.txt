@@ -1,0 +1,9 @@
+独立 contract/security 子进程并行完成；父验收后 report=DONE
+同 task_id 同输入：复用父进程内结果，重新核验文件
+拒绝 重复任务不同输入：重复 task_id 的输入不同
+拒绝 DONE 无证据：DONE 无证据
+拒绝 交接版本错误：契约字段不匹配：version
+拒绝 产物被篡改：证据与产物不一致
+拒绝 来源内容已变化：来源内容已变化
+security=BLOCKED：保留 contract 已完成结果，整体 PARTIAL，不生成 DONE 汇总
+验收通过：并行产物、进程内复用、5 项拒绝、依赖阻塞；模型 usage 不适用

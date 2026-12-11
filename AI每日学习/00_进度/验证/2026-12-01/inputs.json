@@ -1,0 +1,42 @@
+[
+  {
+    "path": "/Users/alion/DemoProjects/ToDoList/AI每日学习/00_进度/验证/2026-11-30/snapshot_host.py",
+    "sha256": "d0c6753204c00d68e3aa85808e16edd7e0764e0e129bdf8b016ab095f2ac1ec0",
+    "copy": "snapshot_host.py"
+  },
+  {
+    "path": "/Users/alion/DemoProjects/ToDoList/AI每日学习/00_进度/验证/2026-11-30/flight_host.py",
+    "sha256": "1568b569c2dd585bc97c986cd91b6d6877fcec1980b793eb9b77659b9673b0c5",
+    "copy": "flight_host.py"
+  },
+  {
+    "path": "/Users/alion/DemoProjects/ToDoList/AI每日学习/00_进度/验证/2026-11-30/ui_host.py",
+    "sha256": "4b9d028ebe61c3b0815b42198a8cbb9179cc5242c27f847ef50b0330d888bfd5",
+    "copy": "ui_host.py"
+  },
+  {
+    "path": "/Users/alion/DemoProjects/ToDoList/AI每日学习/00_进度/验证/2026-11-30/intent_host.py",
+    "sha256": "ce5fc7244a118694295cd74a0499584706c4ea7abb09989be909f54baa7ae3af",
+    "copy": "intent_host.py"
+  },
+  {
+    "path": "/Users/alion/DemoProjects/ToDoList/AI每日学习/00_进度/验证/2026-11-30/ledger_host.py",
+    "sha256": "8a9091e1afc393045d18e54d04d2f4979a95eb495424e72c38366a6dbbd56a8c",
+    "copy": "ledger_host.py"
+  },
+  {
+    "path": "/Users/alion/DemoProjects/ToDoList/AI每日学习/00_进度/验证/2026-11-30/budget_host.py",
+    "sha256": "1f4571909687ff087044a88f057696318a361f506011f148f91a88aab65166c3",
+    "copy": "budget_host.py"
+  },
+  {
+    "path": "/Users/alion/DemoProjects/ToDoList/AI每日学习/00_进度/验证/2026-11-30/query_host.py",
+    "sha256": "467aed084df54c241a250305ebc3a4880a5d651c3b9160d55d3f1efa2b58364c",
+    "copy": "query_host.py"
+  },
+  {
+    "path": "/Users/alion/DemoProjects/ToDoList/AI每日学习/02_AndroidAI/2026-11-30-端云对账的在途状态投影：短锁flight怎样交回UI（续）.md",
+    "sha256": "1d23fbad604659acd5df856d21037e8329ef7254c6b7415b6a227a576224233d",
+    "locator": "## 5 实际预告"
+  }
+]

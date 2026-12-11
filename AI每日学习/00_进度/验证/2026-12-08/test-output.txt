@@ -1,0 +1,18 @@
+test_blank_after_trim_422 (__main__.ApiTests) ... ok
+test_bool_is_not_int_422 (__main__.ApiTests) ... ok
+test_dependency_override (__main__.ApiTests) ... ok
+test_extra_field_422 (__main__.ApiTests) ... ok
+test_health_200 (__main__.ApiTests) ... ok
+test_invalid_id_422 (__main__.ApiTests) ... ok
+test_missing_field_422 (__main__.ApiTests) ... ok
+test_numeric_string_422 (__main__.ApiTests) ... ok
+test_openapi_contract (__main__.ApiTests) ... ok
+test_out_of_range_422 (__main__.ApiTests) ... ok
+test_response_contract_error_500 (__main__.ApiTests) ... ok
+test_success_200 (__main__.ApiTests) ... ok
+test_timeout_504 (__main__.ApiTests) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.582s
+
+OK

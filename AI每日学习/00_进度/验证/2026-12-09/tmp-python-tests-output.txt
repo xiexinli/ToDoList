@@ -1,0 +1,10 @@
+test_bad_body (__main__.ApiTests) ... ok
+test_content_type (__main__.ApiTests) ... ok
+test_frame_contract (__main__.ApiTests) ... ok
+test_health (__main__.ApiTests) ... ok
+test_resume_rejected (__main__.ApiTests) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.119s
+
+OK

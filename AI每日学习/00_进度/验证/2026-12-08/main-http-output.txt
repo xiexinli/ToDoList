@@ -1,0 +1,9 @@
+GET /health 200 {"status": "ok", "provider": "deterministic-demo"}
+POST /v1/triage 200 {"ticket_id": "demo-001", "category": "account", "summary": "无法登录演示账号", "actions": ["核查演示账号状态", "核查登录错误码"], "provider": "deterministic-demo"}
+数字字符串 422 {"detail": [{"type": "int_type", "loc": ["body", "max_actions"], "msg": "Input should be a valid integer", "input": "2"}]}
+额外字段 422 {"detail": [{"type": "extra_forbidden", "loc": ["body", "debug"], "msg": "Extra inputs are not permitted", "input": true}]}
+GET /openapi.json 200 请求/响应模型可读取
+GET /docs 200
+5个并发请求 [200, 200, 200, 200, 200] 实测耗时=0.065s（演示I/O，不是模型性能）
+HTTP验证 PASS
+Uvicorn子进程已回收，退出码 -15

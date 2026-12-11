@@ -1,0 +1,34 @@
+[
+  {
+    "title": "SQLite FTS5 Extension",
+    "url": "https://www.sqlite.org/fts5.html",
+    "curl_exit": 0,
+    "http_result": "200 https://www.sqlite.org/fts5.html",
+    "observed_at": "2026-12-10T08:08:50.123440+08:00",
+    "status": "PASS"
+  },
+  {
+    "title": "Elastic Reciprocal rank fusion",
+    "url": "https://www.elastic.co/docs/reference/elasticsearch/rest-apis/reciprocal-rank-fusion",
+    "curl_exit": 0,
+    "http_result": "200 https://www.elastic.co/docs/reference/elasticsearch/rest-apis/reciprocal-rank-fusion",
+    "observed_at": "2026-12-10T08:08:50.150128+08:00",
+    "status": "PASS"
+  },
+  {
+    "title": "OpenAI × Mazda：Astra与汽车设计仿真",
+    "url": "https://openai.com/index/mazda-openai-automotive-design-astra/",
+    "curl_exit": 0,
+    "http_result": "200 https://openai.com/index/mazda-openai-automotive-design-astra/",
+    "observed_at": "2026-12-10T08:08:48.727374+08:00",
+    "status": "PASS"
+  },
+  {
+    "title": "Anthropic Applied AI Architect（东京）",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5076109008",
+    "curl_exit": 0,
+    "http_result": "200 https://job-boards.greenhouse.io/anthropic/jobs/5076109008",
+    "observed_at": "2026-12-10T08:08:48.525382+08:00",
+    "status": "PASS"
+  }
+]

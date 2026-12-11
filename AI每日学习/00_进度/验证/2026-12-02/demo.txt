@@ -1,0 +1,9 @@
+绑定A: BOUND
+显示A: PUBLISHED
+切B: BOUND 先清面板: True
+显示B: PUBLISHED
+旧A包迟到: REJECT_OLD_DOMAIN_PACKET
+返回A新代际: BOUND
+原A包仍被拒绝: REJECT_OLD_DOMAIN_PACKET
+退出账号清显示: True
+usage=NOT_EXECUTED（无模型调用；身份源与展示均为Host夹具）

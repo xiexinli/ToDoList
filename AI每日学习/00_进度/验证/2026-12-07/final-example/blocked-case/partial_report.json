@@ -1,0 +1,13 @@
+{
+  "status": "PARTIAL",
+  "inputs_version": "v1",
+  "accepted": [
+    "poc-contract"
+  ],
+  "artifacts": [
+    "contract.json"
+  ],
+  "pending": [
+    "业务方须确认鉴权要求，不能发布公开接口"
+  ]
+}

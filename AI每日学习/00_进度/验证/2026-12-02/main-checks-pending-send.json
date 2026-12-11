@@ -1,0 +1,65 @@
+{
+  "material": "/Users/alion/DemoProjects/ToDoList/AI每日学习/02_AndroidAI/2026-12-02-端云快照发布的来源域切换：账号变化时怎样清掉旧展示（续）.md",
+  "material_sha256": "1dc707078f367f743f10e23f4fd4da2d7af31431c344ffbde85b5c950758aa05",
+  "bytes": 18409,
+  "lines": 253,
+  "observed_at": "2026-12-02T09:10:46.238232+08:00",
+  "producer": "主agent接管，无独立子agent评审；已记录落盘副本复跑",
+  "template": {
+    "0": true,
+    "1": true,
+    "2": true,
+    "3": true,
+    "4": true,
+    "5": true
+  },
+  "recap_blank": true,
+  "unique_material": true,
+  "inline_code_matches": true,
+  "ledger": {
+    "已完成主题": true,
+    "本周计划": true,
+    "动态链接去重表": true
+  },
+  "all_urls_registered": true,
+  "ledger_diff_verified": true,
+  "old_files": {
+    "count": 423,
+    "changed": []
+  },
+  "main_host_rerun": "PASS 12 methods OK, demo exit0; main-host-output.txt (refined tests distinguish A/B panels and read two isolated DBs)",
+  "http_samples": [
+    {
+      "id": "S01",
+      "url": "https://developer.android.com/blog/posts/jetpack-compose-november-2026-release",
+      "http": "200",
+      "curl_exit": 0,
+      "body_checked": true,
+      "date_locator": "primary time datetime=Wed Nov 18 2026; text split across span elements"
+    },
+    {
+      "id": "S02",
+      "url": "https://careers.tencent.com/tencentcareer/api/post/ByPostId?postId=2095061149577035776",
+      "http": "200",
+      "curl_exit": 0,
+      "body_checked": true
+    },
+    {
+      "id": "S03",
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2095061149577035776",
+      "http": "200",
+      "curl_exit": 0,
+      "body_checked": true,
+      "note": "仅壳，事实依据S02"
+    },
+    {
+      "id": "S04",
+      "url": "https://raw.githubusercontent.com/android/architecture-samples/main/README.md",
+      "http": "200",
+      "curl_exit": 0,
+      "body_checked": true
+    }
+  ],
+  "verification_fix": "初次验证器在原HTML匹配连续18 Nov 2026失败：日期分在多个span。主实际查看time与抽取正文后日期/版本均确认；未改产品或旧资料，最终四条有效HTTP200。",
+  "feishu": "NOT_SENT"
+}

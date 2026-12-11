@@ -1,0 +1,21 @@
+test_bad_csv_header_and_short_row (__main__.HybridTests) ... ok
+test_budgets (__main__.HybridTests) ... ok
+test_cjk_and_nfkc_tokenization (__main__.HybridTests) ... ok
+test_csv_bom_multiline_and_trim (__main__.HybridTests) ... ok
+test_exact_query_and_no_match (__main__.HybridTests) ... ok
+test_fts5_is_real (__main__.HybridTests) ... ok
+test_hybrid_union_and_rrf_formula (__main__.HybridTests) ... ok
+test_idempotent_reingest (__main__.HybridTests) ... ok
+test_invalid_csv_keeps_previous_index (__main__.HybridTests) ... ok
+test_markdown_provenance_and_code_exclusion (__main__.HybridTests) ... ok
+test_persistence_after_reopen (__main__.HybridTests) ... ok
+test_source_replacement_removes_old_fts (__main__.HybridTests) ... ok
+test_transaction_rollback (__main__.HybridTests) ... ok
+test_unclosed_fence_and_format_rejection (__main__.HybridTests) ... ok
+test_untrusted_query_is_literal (__main__.HybridTests) ... ok
+test_vectors_are_explicit_and_normalized (__main__.HybridTests) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.061s
+
+OK

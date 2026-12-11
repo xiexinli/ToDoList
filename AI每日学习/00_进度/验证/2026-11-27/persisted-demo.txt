@@ -1,0 +1,5 @@
+显式点击: Decision(admitted=True, reason='待确认：状态或证据不充分')
+同事件重投: Decision(admitted=False, reason='事件已消费（仅进程内）')
+旧按钮再点击: Decision(admitted=False, reason='当前契约或scope未批准')
+fixture查询次数: 1
+usage=NOT_EXECUTED（无模型调用；真实业务查询/Android未执行）

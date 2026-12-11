@@ -1,0 +1,23 @@
+{
+  "command_exit": 0,
+  "matching_messages": [
+    {
+      "chat_id": "oc_d4c76d1943cc87d9d7d513ede58fa440",
+      "content": "<card title=\"🟠 有重要事项需要关注\">\n「待处理 1 项」\n**飞书检查速览**\n**检查时间**：2026-12-09 17:18（北京时间）\n**待处理**：🔴 紧急 0 · 🟠 重要 1### 🗓️ 即将开始的会议🟠 **知识库优化+群Agent知识库权限+技能板块**｜今天 18:30\n请确认是否参加并回复邀请；会议与日历中的请假时段重叠至 19:00。\n[打开日程](https://applink.feishu.cn/client/calendar/event/detail?calendarId=6970733293395247106&key=fa08acc7-6c21-4b66-80bd-421dc7376168&originalTime=0&startTime=1796812200) · [加入会议](https://vc.feishu.cn/j/921296569)\n</card>",
+      "create_time": "2026-12-09 17:24",
+      "deleted": false,
+      "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_d4c76d1943cc87d9d7d513ede58fa440&position=114",
+      "message_id": "om_x100b7ea5ab3c18acdf1a5b4b8eed565",
+      "message_position": "114",
+      "msg_type": "interactive",
+      "sender": {
+        "id": "cli_a949f51ffaf7dcb3",
+        "id_type": "app_id",
+        "is_agent": false,
+        "sender_type": "app",
+        "tenant_key": "2ed3c6e9b40f1657"
+      },
+      "updated": false
+    }
+  ]
+}

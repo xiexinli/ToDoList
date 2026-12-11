@@ -1,0 +1,19 @@
+{
+  "USER": "2026-11-26第11讲；唯一写入者；摘要not_sent",
+  "ARTIFACT": {
+    "previous_note": "02_AndroidAI/2026-11-25-端云对账的查询预算持久化：重启不自动续查（续）.md",
+    "budget": "00_进度/验证/2026-11-25/budget_host.py: take先COMMIT再reconcile query；缺库/SQL错/0不查",
+    "query": "00_进度/验证/2026-11-25/query_host.py: approved核四身份；verify与finish成功才终结",
+    "ledger": "00_进度/验证/2026-11-25/ledger_host.py: UNKNOWN不可按UI隐藏或额度0释放"
+  },
+  "PROPOSAL": "今日Snapshot为服务层输出契约示例，并未对接原账本；没有解析旧字符串reason来判定UI",
+  "NOT_EXECUTED": [
+    "模型usage",
+    "业务状态查询",
+    "真实回执认证及结束释放",
+    "预算/账本读写集成",
+    "Android/Compose编译",
+    "设备与TalkBack",
+    "旧11-20/21缺口"
+  ]
+}

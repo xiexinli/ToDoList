@@ -1,0 +1,11 @@
+12-08｜M2-01：FastAPI异步工程骨架与Pydantic数据契约
+轨道3 · FDE后端与Agent工程；今日2小时。
+① async/await用于非阻塞等待，别把同步I/O塞进事件循环。
+② 严格请求/响应DTO，区分422、500与504。
+③ Depends + lifespan隔离分析器，方便替换与测试。
+实跑：13项TestClient通过；真实Uvicorn HTTP及5个并发请求通过。
+业务分析器是确定性演示，不是LLM。
+动态：HF 12-07发布Harness适配器文章，评测要区分模型与Harness故障。
+https://huggingface.co/blog/harness-adapters-for-all
+动手：增加include_summary布尔开关，并测试null输出与字符串拒绝。
+明日：M2-02 SSE流式接口与客户端联调契约。

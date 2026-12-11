@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "phase": "/tmp首次实跑",
+  "python": "/usr/bin/python3 3.9.6",
+  "command": "/usr/bin/python3 \"/tmp/ai-m1-02-20261204.SEFVru/test_client.py\"",
+  "client_exit": 0,
+  "server_exit": 0,
+  "checks": 26,
+  "selected_protocol": "2025-11-25",
+  "transport": "stdio",
+  "dependencies": "仅Python标准库",
+  "usage": "不适用（未调用模型）",
+  "stdout": "test-output.txt",
+  "wire": "tmp-protocol.ndjson",
+  "not_executed": [
+    "官方SDK客户端/Host互操作",
+    "2026-07-28现代协议",
+    "HTTP",
+    "OAuth",
+    "真实模型",
+    "真实笔记/客户资料",
+    "恶意并发替换文件的TOCTOU防护"
+  ],
+  "formal": {
+    "command": "/usr/bin/python3 \"/Users/alion/DemoProjects/ToDoList/AI每日学习/00_进度/验证/2026-12-04/test_client.py\"",
+    "client_exit": 0,
+    "server_exit": 0,
+    "checks": 26,
+    "stdout": "formal-test-output.txt",
+    "wire": "protocol.ndjson"
+  }
+}

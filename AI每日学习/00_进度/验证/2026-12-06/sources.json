@@ -1,0 +1,57 @@
+[
+  {
+    "id": "skills",
+    "url": "https://agentskills.io/specification",
+    "http": 200,
+    "curl_exit": 0,
+    "read_status": "BODY_READ",
+    "source_date": null,
+    "body_sha256": "4267fdb8d968561de8c77a3cb727c8c8aca592dfbff2f51b60d01ed560700a96",
+    "observed_at": "2026-12-06T09:10:00.737479+08:00",
+    "ledger_action": "reuse first date"
+  },
+  {
+    "id": "context",
+    "url": "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
+    "http": 200,
+    "curl_exit": 0,
+    "read_status": "BODY_READ",
+    "source_date": "2025-09-29",
+    "body_sha256": "d653b5a9880a8bf7dc1194f9eeeb5e02ec3bb8610326ee2514e060756137ac9e",
+    "observed_at": "2026-12-06T09:10:00.738309+08:00",
+    "ledger_action": "new canonical"
+  },
+  {
+    "id": "news",
+    "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+    "http": 200,
+    "curl_exit": 0,
+    "read_status": "BODY_READ",
+    "source_date": "2026-12-02",
+    "body_sha256": "cb10a9e9cbe32dfaf36545851e11f51825c0994015a4b14b7817638cdd6bdcb1",
+    "observed_at": "2026-12-06T09:10:00.738663+08:00",
+    "ledger_action": "new canonical"
+  },
+  {
+    "id": "job-api",
+    "url": "https://careers.tencent.com/tencentcareer/api/post/ByPostId?postId=2108441874246316032",
+    "http": 200,
+    "curl_exit": 0,
+    "read_status": "BODY_READ",
+    "source_date": "2026-10-16",
+    "body_sha256": "d1b6ec5b33e6454fd513f6a5aa9dd5ff030d1713089e13976f2d6ea2b4cadc8f",
+    "observed_at": "2026-12-06T09:10:00.738859+08:00",
+    "ledger_action": "new canonical"
+  },
+  {
+    "id": "job-page",
+    "url": "https://careers.tencent.com/jobdesc.html?postId=2108441874246316032",
+    "http": 200,
+    "curl_exit": 0,
+    "read_status": "SHELL",
+    "source_date": null,
+    "body_sha256": "b4567851b9ee8f1a2b94131eb80f7af3a888454cffadb65554bb8215dfbb0de0",
+    "observed_at": "2026-12-06T09:10:00.739027+08:00",
+    "ledger_action": "new canonical"
+  }
+]

@@ -1,0 +1,73 @@
+{
+  "status": "PASS",
+  "checked_at": "2026-12-08T08:07:09.200998+08:00",
+  "owner": "DHwork主智能体",
+  "checks": {
+    "unique_daily": true,
+    "sections_0_to_5": true,
+    "retelling_empty": true,
+    "code_matches": true,
+    "registered": true,
+    "M2_01_checked": true,
+    "M2_02_pending": true,
+    "links_registered": true,
+    "inputs_unchanged": true,
+    "summary_lines_at_most_15": true
+  },
+  "runs": [
+    {
+      "check": "unit",
+      "exit": 0,
+      "evidence": "main-unit-output.txt"
+    },
+    {
+      "check": "http",
+      "exit": 0,
+      "evidence": "main-http-output.txt"
+    },
+    {
+      "check": "deps",
+      "exit": 0,
+      "evidence": "main-deps-output.txt"
+    },
+    {
+      "check": "versions",
+      "exit": 0,
+      "evidence": "main-versions-output.txt"
+    }
+  ],
+  "links": [
+    {
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5449229008",
+      "exit": 0,
+      "result": "200 https://job-boards.greenhouse.io/anthropic/jobs/5449229008",
+      "stderr": ""
+    },
+    {
+      "url": "https://fastapi.tiangolo.com/async/",
+      "exit": 0,
+      "result": "200 https://fastapi.tiangolo.com/async/",
+      "stderr": ""
+    },
+    {
+      "url": "https://docs.pydantic.dev/2.10/concepts/strict_mode/",
+      "exit": 0,
+      "result": "200 https://pydantic.dev/docs/validation/2.10/concepts/strict_mode/",
+      "stderr": ""
+    },
+    {
+      "url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "exit": 0,
+      "result": "200 https://huggingface.co/blog/harness-adapters-for-all",
+      "stderr": ""
+    }
+  ],
+  "summary_sent": true,
+  "not_executed": [
+    "真实LLM",
+    "数据库",
+    "Android/Web客户端联调",
+    "部署"
+  ],
+  "summary_receipt": "summary-send-receipt.json"
+}

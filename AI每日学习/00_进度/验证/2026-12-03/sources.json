@@ -1,0 +1,79 @@
+[
+  {
+    "id": "architecture",
+    "url": "https://modelcontextprotocol.io/docs/2026-07-28/learn/architecture",
+    "http": 200,
+    "curl_exit": 0,
+    "read_status": "BODY_READ",
+    "source_date": "2026-07-28",
+    "body_sha256": "64257e2446b8d4f0eb23fa134d5904894c2c0892498af683b79ba0bc339197e8",
+    "excerpt": "Architecture overview - Model Context Protocol\nDocumentation Index\nFetch the complete documentation index at:\n/llms.txt\nUse this file to discover all available pages before exploring further.\nSkip to main content\nAssistant\nResponses are generated using AI and may contain mistakes.\nWant to contribute to MCP? Join the\nMCP Contributor Discord\n.\nModel Context Protocol\nhome page\nVersion 2026-07-28 (lat",
+    "observed_at": "2026-12-03T14:05:20.426907+08:00"
+  },
+  {
+    "id": "lifecycle-current",
+    "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/versioning",
+    "http": 200,
+    "curl_exit": 0,
+    "read_status": "BODY_READ",
+    "source_date": "2026-07-28",
+    "body_sha256": "c4d936bc6a9edacaf88f18a119010dd644cc025d47456d7d573194e650290e44",
+    "excerpt": "Versioning and Compatibility - Model Context Protocol\nDocumentation Index\nFetch the complete documentation index at:\n/llms.txt\nUse this file to discover all available pages before exploring further.\nSkip to main content\nAssistant\nResponses are generated using AI and may contain mistakes.\nWant to contribute to MCP? Join the\nMCP Contributor Discord\n.\nModel Context Protocol\nhome page\nVersion 2026-07-",
+    "observed_at": "2026-12-03T14:05:20.427930+08:00"
+  },
+  {
+    "id": "transports-current",
+    "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/transports",
+    "http": 200,
+    "curl_exit": 0,
+    "read_status": "BODY_READ",
+    "source_date": "2026-07-28",
+    "body_sha256": "c7c4852fd21758f37a5f555ccf7ee4d313afd91ccdaaca3e2361ed7af0267a35",
+    "excerpt": "Overview - Model Context Protocol\nDocumentation Index\nFetch the complete documentation index at:\n/llms.txt\nUse this file to discover all available pages before exploring further.\nSkip to main content\nAssistant\nResponses are generated using AI and may contain mistakes.\nWant to contribute to MCP? Join the\nMCP Contributor Discord\n.\nModel Context Protocol\nhome page\nVersion 2026-07-28 (latest)\nSearch..",
+    "observed_at": "2026-12-03T14:05:20.429004+08:00"
+  },
+  {
+    "id": "tools",
+    "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools",
+    "http": 200,
+    "curl_exit": 0,
+    "read_status": "BODY_READ",
+    "source_date": "2026-07-28",
+    "body_sha256": "48240f2ff4351191960695d113f41b85cac6b11326e48218cce8e0cb9b9dc97b",
+    "excerpt": "Tools - Model Context Protocol\nDocumentation Index\nFetch the complete documentation index at:\n/llms.txt\nUse this file to discover all available pages before exploring further.\nSkip to main content\nAssistant\nResponses are generated using AI and may contain mistakes.\nWant to contribute to MCP? Join the\nMCP Contributor Discord\n.\nModel Context Protocol\nhome page\nVersion 2026-07-28 (latest)\nSearch...\n⌘",
+    "observed_at": "2026-12-03T14:05:20.430079+08:00"
+  },
+  {
+    "id": "news",
+    "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+    "http": 200,
+    "curl_exit": 0,
+    "read_status": "BODY_READ",
+    "source_date": "2026-12-01",
+    "body_sha256": "76850cc92d50de4630375f61283771bcc97a7e58d880db52ccefbeb45b23950d",
+    "excerpt": "Harness Engineering Through Configuration: What VAKRA Taught CUGA\nHugging Face\nSearch models, datasets, users...\nCtrl K\nModels\nDatasets\nSpaces\nBuckets\nDocs\nEnterprise\nPricing\nMore\nWebsite\nTasks\nHuggingChat\nCollections\nLanguages\nOrganizations\nCommunity\nBlog\nPosts\nDaily Papers\nHardware\nLearn\nDiscord\nForum\nGitHub\nSolutions\nTeam & Enterprise\nHugging Face PRO\nEnterprise Support\nInference Providers\nInfe",
+    "observed_at": "2026-12-03T14:05:20.430625+08:00"
+  },
+  {
+    "id": "job-api",
+    "url": "https://careers.tencent.com/tencentcareer/api/post/ByPostId?postId=2125924774877245440",
+    "http": 200,
+    "curl_exit": 0,
+    "read_status": "BODY_READ",
+    "source_date": "2026-12-02",
+    "body_sha256": "27b2506a04b7db0057ab11cbd80acb280b40897eafb134e0366f81834f2b77e4",
+    "excerpt": "{\"Code\":200,\"Data\":{\"PostId\":\"2125924774877245440\",\"RecruitPostId\":123895,\"RecruitPostName\":\"企业微信-Agent Harness评测工程师-办公Agent方向（北京/成都）\",\"LocationId\":5,\"LocationName\":\"广州\",\"BGId\":14129,\"BGName\":\"WXG\",\"ComCode\":\"\",\"ComName\":\"\",\"OuterPostTypeID\":\"40001001\",\"CategoryName\":\"技术\",\"ProductName\":\"企业微信SaaS\",\"Responsibility\":\"1.设计 Harness 层端到端评测体系和指标，将真实办公场景转化为可验证任务。针对开放式或动态任务，明确可接受的结果范围、关键约束和验收证据；同时关注业务结果和 h",
+    "observed_at": "2026-12-03T14:05:20.430840+08:00"
+  },
+  {
+    "id": "job-page",
+    "url": "https://careers.tencent.com/jobdesc.html?postId=2125924774877245440",
+    "http": 200,
+    "curl_exit": 0,
+    "read_status": "SHELL",
+    "source_date": null,
+    "body_sha256": "b4567851b9ee8f1a2b94131eb80f7af3a888454cffadb65554bb8215dfbb0de0",
+    "excerpt": "<!DOCTYPE html><html><head><meta charset=utf-8><meta http-equiv=X-UA-Compatible content=\"IE=edge\"><meta name=viewport content=\"initial-scale=1,maximum-scale=1,user-scalable=no\"><meta name=keywords content=\"\"><meta name=description content=\"\"><meta name=apple-mobile-web-app-capable content=no><meta name=format-detection content=\"telephone=no\"><title>岗位详情 | 腾讯招聘</title><link rel=stylesheet href=http",
+    "observed_at": "2026-12-03T14:05:20.431019+08:00"
+  }
+]

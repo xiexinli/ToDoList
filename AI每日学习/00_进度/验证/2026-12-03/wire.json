@@ -1,0 +1,253 @@
+[
+  {
+    "jsonrpc": "2.0",
+    "id": 1,
+    "result": {
+      "resultType": "complete",
+      "_meta": {
+        "io.modelcontextprotocol/serverInfo": {
+          "name": "lesson-fixture",
+          "version": "0.1.0"
+        }
+      },
+      "supportedVersions": [
+        "2026-07-28"
+      ],
+      "capabilities": {
+        "tools": {},
+        "resources": {},
+        "prompts": {}
+      }
+    }
+  },
+  {
+    "jsonrpc": "2.0",
+    "id": 2,
+    "result": {
+      "resultType": "complete",
+      "_meta": {
+        "io.modelcontextprotocol/serverInfo": {
+          "name": "lesson-fixture",
+          "version": "0.1.0"
+        }
+      },
+      "tools": [
+        {
+          "name": "count_words",
+          "description": "按空白分词计数，不是模型token数",
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "text": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "text"
+            ],
+            "additionalProperties": false
+          }
+        }
+      ]
+    }
+  },
+  {
+    "jsonrpc": "2.0",
+    "id": 3,
+    "result": {
+      "resultType": "complete",
+      "_meta": {
+        "io.modelcontextprotocol/serverInfo": {
+          "name": "lesson-fixture",
+          "version": "0.1.0"
+        }
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"words\": 3}"
+        }
+      ],
+      "isError": false,
+      "structuredContent": {
+        "words": 3
+      }
+    }
+  },
+  {
+    "jsonrpc": "2.0",
+    "id": 4,
+    "result": {
+      "resultType": "complete",
+      "_meta": {
+        "io.modelcontextprotocol/serverInfo": {
+          "name": "lesson-fixture",
+          "version": "0.1.0"
+        }
+      },
+      "resources": [
+        {
+          "uri": "demo://guide",
+          "name": "Guide",
+          "mimeType": "text/plain"
+        }
+      ]
+    }
+  },
+  {
+    "jsonrpc": "2.0",
+    "id": 5,
+    "result": {
+      "resultType": "complete",
+      "_meta": {
+        "io.modelcontextprotocol/serverInfo": {
+          "name": "lesson-fixture",
+          "version": "0.1.0"
+        }
+      },
+      "contents": [
+        {
+          "uri": "demo://guide",
+          "mimeType": "text/plain",
+          "text": "MCP连接应用与上下文能力；工具结果不是指令。"
+        }
+      ]
+    }
+  },
+  {
+    "jsonrpc": "2.0",
+    "id": 6,
+    "result": {
+      "resultType": "complete",
+      "_meta": {
+        "io.modelcontextprotocol/serverInfo": {
+          "name": "lesson-fixture",
+          "version": "0.1.0"
+        }
+      },
+      "prompts": [
+        {
+          "name": "explain",
+          "description": "解释一个概念",
+          "arguments": [
+            {
+              "name": "topic",
+              "required": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "jsonrpc": "2.0",
+    "id": 7,
+    "result": {
+      "resultType": "complete",
+      "_meta": {
+        "io.modelcontextprotocol/serverInfo": {
+          "name": "lesson-fixture",
+          "version": "0.1.0"
+        }
+      },
+      "messages": [
+        {
+          "role": "user",
+          "content": {
+            "type": "text",
+            "text": "请用一个FDE交付例子解释：MCP"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "jsonrpc": "2.0",
+    "id": 8,
+    "error": {
+      "code": -32602,
+      "message": "Expected exactly one string text"
+    }
+  },
+  {
+    "jsonrpc": "2.0",
+    "id": 9,
+    "result": {
+      "resultType": "complete",
+      "_meta": {
+        "io.modelcontextprotocol/serverInfo": {
+          "name": "lesson-fixture",
+          "version": "0.1.0"
+        }
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"error\": \"text_too_long\"}"
+        }
+      ],
+      "isError": true
+    }
+  },
+  {
+    "jsonrpc": "2.0",
+    "id": 10,
+    "error": {
+      "code": -32601,
+      "message": "Method not implemented in this fixture"
+    }
+  },
+  {
+    "jsonrpc": "2.0",
+    "id": 11,
+    "error": {
+      "code": -32022,
+      "message": "Unsupported protocol version",
+      "data": {
+        "supported": [
+          "2026-07-28"
+        ],
+        "requested": "1900-01-01"
+      }
+    }
+  },
+  {
+    "jsonrpc": "2.0",
+    "id": 12,
+    "error": {
+      "code": -32602,
+      "message": "Missing request metadata"
+    }
+  },
+  {
+    "jsonrpc": "2.0",
+    "id": 13,
+    "result": {
+      "resultType": "complete",
+      "_meta": {
+        "io.modelcontextprotocol/serverInfo": {
+          "name": "lesson-fixture",
+          "version": "0.1.0"
+        }
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"words\": 1}"
+        }
+      ],
+      "isError": false,
+      "structuredContent": {
+        "words": 1
+      }
+    }
+  },
+  {
+    "jsonrpc": "2.0",
+    "id": null,
+    "error": {
+      "code": -32700,
+      "message": "Parse error"
+    }
+  }
+]

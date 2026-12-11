@@ -1,0 +1,22 @@
+{
+  "owner": "DHwork主接管，教练超时；主作者复验，不是独立子评审",
+  "observed_at": "2026-12-09T21:00:52.398274+08:00",
+  "status": "PASS",
+  "exit_code": 0,
+  "python_tests": 5,
+  "client_checks": 23,
+  "evidence": "main-final-test-output.txt",
+  "source_baseline": {
+    "app.py": "b2d8ad1eb8505840e4485c5d01b27defc3c8066dbe502b920305427a00754043",
+    "client.mjs": "e6b5c4dc45aa96ff82b5f398e52155fa2a09b8da4d878929d9deb3f8ef8fab78",
+    "demo.mjs": "63c91974b2a13dfd9562769e5e1b21d00d9b31e07d7af350ee696e963780b9ee",
+    "test_app.py": "0736eba9c7f2242cecd88dbd7a7c8bd6276adb38dbe7dbc364898870ed3791c9",
+    "test_client.mjs": "b788443754469b536887ce31a6d707b2b015ecf6bf5f7d0d5371faeb1d47bf6b",
+    "run_tests.py": "6ff955ccdf2d6dcca602220523266ec956728de102b5d86eb61f2c5b29927190"
+  },
+  "not_executed": [
+    "真实LLM与Token usage",
+    "浏览器DOM与Android编译真机",
+    "公网代理/CORS/鉴权/持久重放/多worker"
+  ]
+}

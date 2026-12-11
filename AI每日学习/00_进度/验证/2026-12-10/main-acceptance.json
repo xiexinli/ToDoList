@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "owner": "DHwork独立验收教练产物；昨日代码主接管，教练补笔记",
+  "observed_at": "2026-12-10T08:10:55.771118+08:00",
+  "checks": {
+    "2026-12-09_unique": true,
+    "2026-12-09_sections": true,
+    "2026-12-09_blank": true,
+    "2026-12-09_ledger": true,
+    "2026-12-09_queue": true,
+    "2026-12-09_links": true,
+    "2026-12-09_source_match": true,
+    "2026-12-10_unique": true,
+    "2026-12-10_sections": true,
+    "2026-12-10_blank": true,
+    "2026-12-10_ledger": true,
+    "2026-12-10_queue": true,
+    "2026-12-10_links": true,
+    "2026-12-10_source_match": true,
+    "completed_43": true,
+    "next_M2_04_pending": true
+  },
+  "completed_count": 43,
+  "test_check": "main-test-check.json",
+  "links_check": "main-link-checks.json",
+  "summary_sent": true,
+  "validation_repair": "首次主检查误要求补写队列行包含完整旧日期；按实际2026-12-10补齐12-09材料语义修正检查，材料未变",
+  "source_hashes": {
+    "/Users/alion/DemoProjects/ToDoList/AI每日学习/03_FDE与Agent/2026-12-09-SSE流式输出接口与客户端联调契约.md": "804858879f7545ecfeaac6fcda8882b054d6e4d13ead0bc13aaf1e31d0299799",
+    "/Users/alion/DemoProjects/ToDoList/AI每日学习/03_FDE与Agent/2026-12-10-混合检索与文档解析管道.md": "4c22d1455cf3ff431a7951dfabdfb285b087d20a05721c5966469da9f8ff7ff9",
+    "/Users/alion/DemoProjects/ToDoList/AI每日学习/00_进度/进度.md": "c52312bb69ba81fe91f70c84e5fc63fa368e3177b6224c1124695696c9e002c0"
+  },
+  "summary_receipt": "summary-send-receipt.json"
+}

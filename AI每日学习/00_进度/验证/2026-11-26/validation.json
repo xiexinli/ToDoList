@@ -1,0 +1,103 @@
+{
+  "status": "DONE（本轮产出与自验；独立验收待主）",
+  "observed_at": "2026-11-26T08:05:12.323942+08:00",
+  "checks": {
+    "今日主文件唯一": "PASS",
+    "0到5模板完整": "PASS",
+    "复述空位": "PASS",
+    "120分钟": "PASS",
+    "代码与实跑源码完全一致": "PASS",
+    "12个测试方法": "PASS",
+    "台账已完成行唯一": "PASS",
+    "本周计划已打勾": "PASS",
+    "动态去重四条": "PASS",
+    "动态限量": "PASS",
+    "草稿≤15行未发送": "PASS",
+    "旧282文件SHA256未变": "PASS",
+    "ui_host.py正式目录实跑退出0": "PASS",
+    "test_ui.py正式目录实跑退出0": "PASS",
+    "正式目录12测试OK": "PASS",
+    "S01最终GET200与正文核验": "PASS",
+    "S01台账引用登记": "PASS",
+    "S02最终GET200与正文核验": "PASS",
+    "S02台账引用登记": "PASS",
+    "S03最终GET200与正文核验": "PASS",
+    "S03台账引用登记": "PASS",
+    "S04最终GET200与正文核验": "PASS",
+    "S04台账引用登记": "PASS",
+    "只有四个外链且全部在来源表": "PASS"
+  },
+  "commands": [
+    {
+      "command": "python3 -B /Users/alion/DemoProjects/ToDoList/AI每日学习/00_进度/验证/2026-11-26/ui_host.py",
+      "exit_code": 0,
+      "output": "demo.log"
+    },
+    {
+      "command": "python3 -B /Users/alion/DemoProjects/ToDoList/AI每日学习/00_进度/验证/2026-11-26/test_ui.py",
+      "exit_code": 0,
+      "output": "tests.log"
+    }
+  ],
+  "http": [
+    {
+      "id": "S01",
+      "url": "https://developers.googleblog.com/how-to-securely-connect-internal-cloud-run-mcp-servers-to-gemini-enterprise/",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_keyword": "internal-only ingress",
+      "body_verified": true
+    },
+    {
+      "id": "S02",
+      "url": "https://careers.tencent.com/tencentcareer/api/post/ByPostId?postId=2102397717010624512",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_keyword": "前端状态管理",
+      "body_verified": true
+    },
+    {
+      "id": "S03",
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2102397717010624512",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_keyword": "腾讯招聘",
+      "body_verified": true
+    },
+    {
+      "id": "S04",
+      "url": "https://developer.android.com/develop/ui/compose/accessibility/semantics",
+      "curl_exit": 0,
+      "http_status": "200",
+      "body_keyword": "stateDescription",
+      "body_verified": true
+    }
+  ],
+  "old_files_count": 282,
+  "old_files_changed": [],
+  "scope": "EXECUTED_HOST：纯UI合成快照；SPEC_CHECK：业务边界说明",
+  "NOT_EXECUTED": [
+    "模型usage",
+    "业务查询",
+    "真实回执认证/终结/释放",
+    "预算/账本服务层接线",
+    "Android/Compose编译",
+    "设备/TalkBack",
+    "并发与跨进程验证",
+    "旧11-20/21缺口"
+  ],
+  "feishu": "not_sent；仅9行草稿，主独立验收后唯一发送",
+  "artifacts": [
+    "/Users/alion/DemoProjects/ToDoList/AI每日学习/02_AndroidAI/2026-11-26-端云对账的待确认状态UI：有界查询如何向用户解释（续）.md",
+    "/Users/alion/DemoProjects/ToDoList/AI每日学习/00_进度/验证/2026-11-26"
+  ],
+  "artifact_sha256": {
+    "/Users/alion/DemoProjects/ToDoList/AI每日学习/02_AndroidAI/2026-11-26-端云对账的待确认状态UI：有界查询如何向用户解释（续）.md": "e16682a9aa0241940b7c5fd33b6a183617a2602713c1ec569e8c484d0d46ef7c",
+    "/Users/alion/DemoProjects/ToDoList/AI每日学习/00_进度/进度.md": "aa6376227727fff0f97eb0c8c6c77439a75ee28245b4da8e341a7781b3c12613",
+    "/Users/alion/DemoProjects/ToDoList/AI每日学习/00_进度/验证/2026-11-26/ui_host.py": "4b9d028ebe61c3b0815b42198a8cbb9179cc5242c27f847ef50b0330d888bfd5",
+    "/Users/alion/DemoProjects/ToDoList/AI每日学习/00_进度/验证/2026-11-26/test_ui.py": "adb80b6d6598e7b070139538165e5b34210bab50e3ad05d78b074f48073fc809",
+    "/Users/alion/DemoProjects/ToDoList/AI每日学习/00_进度/验证/2026-11-26/sources.json": "cdfc7d4b8c62bbe60c4f81cec0d4f9573892c3c2072e315f3cac59378f7e861d",
+    "/Users/alion/DemoProjects/ToDoList/AI每日学习/00_进度/验证/2026-11-26/ledgerdiff.patch": "e62745cf462cc04a48c1ea46d4d57b67fa28b886dce02bd3a453c7f2fc103f2f"
+  },
+  "temporary_cleanup": "PASS：本轮/tmp目录及旧hash临时副本已清理；唯一主文件与验证证据保留"
+}

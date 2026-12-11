@@ -1,0 +1,39 @@
+test_01_missing_key (__main__.Tests) ... ok
+test_02_invalid_key (__main__.Tests) ... ok
+test_03_expired_key (__main__.Tests) ... ok
+test_04_revoked_key (__main__.Tests) ... ok
+test_05_reader_cannot_write (__main__.Tests) ... ok
+test_06_scope_allows_read (__main__.Tests) ... ok
+test_07_cross_tenant_get_is_404 (__main__.Tests) ... ok
+test_08_cross_tenant_list_empty (__main__.Tests) ... ok
+test_09_cross_tenant_patch_no_effect (__main__.Tests) ... ok
+test_10_cross_tenant_delete_no_effect (__main__.Tests) ... ok
+test_11_same_id_isolated (__main__.Tests) ... ok
+test_12_tenant_header_rejected (__main__.Tests) ... ok
+test_13_tenant_query_rejected (__main__.Tests) ... ok
+test_14_tenant_body_rejected (__main__.Tests) ... ok
+test_15_state_closed_cannot_reopen (__main__.Tests) ... ok
+test_16_duplicate_409 (__main__.Tests) ... ok
+test_17_recreate_app_keeps_state (__main__.Tests) ... ok
+test_18_key_digest_not_plaintext (__main__.Tests) ... ok
+test_19_revoke_after_use (__main__.Tests) ... ok
+test_20_delete_own_only (__main__.Tests) ... ok
+test_21_invalid_payload (__main__.Tests) ... ok
+test_22_sql_literal_id (__main__.Tests) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.182s
+
+OK
+
+unit exit=0
+HTTP group1: cross-tenant GET/PATCH/DELETE=404; B unchanged
+HTTP group2: same id in A/B isolated; list filtered
+HTTP group3: missing credential=401; insufficient scope=403
+HTTP group4: tenant query=400; body=422
+first Uvicorn reaped: -15
+HTTP group5: process restart kept keys+tenant records+closed terminal; reopen=409
+RESULT loopback HTTP PASS; random API keys never printed; JWT/LLM NOT_EXECUTED
+final Uvicorn reaped: -15
+
+http exit=0

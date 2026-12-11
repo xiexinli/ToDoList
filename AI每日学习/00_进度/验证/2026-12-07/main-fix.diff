@@ -1,0 +1,129 @@
+--- handoff_demo.producer
++++ handoff_demo.reviewed
+@@ -49,6 +49,8 @@
+     # 父进程重新读取产物，不以子进程自称 DONE 作为通过依据。
+     for key in ("task_id", "version", "owner", "goal", "constraints", "sources", "acceptance"):
+         check(envelope.get(key) == task[key], "契约字段不匹配：" + key)
++    check(json.loads((root / "spec.json").read_text(encoding="utf-8")) == task["input"],
++          "来源内容已变化")
+     status = envelope.get("status")
+     check(status in ("DONE", "PARTIAL", "BLOCKED"), "非法状态")
+     pending = envelope.get("pending")
+@@ -70,6 +72,8 @@
+     spec = task["input"]
+     expected = ({"endpoint": spec["endpoint"], "request_fields": spec["request_fields"]}
+                 if owner == "contract" else {"auth_required": True})
++    if owner == "security":
++        check(artifact.get("auth_required") is True, "鉴权要求必须严格为 true")
+     check(artifact == expected, "产物不满足验收条件")
+     return True
+ 
+@@ -144,17 +148,25 @@
+     save(artifact_path, {"endpoint": "/wrong"})
+     rejection("产物被篡改", lambda: accept(root, tasks[0], envelopes[0]))
+     artifact_path.write_text(original, encoding="utf-8")
++    save(root / "spec.json", dict(spec, endpoint="/changed"))
++    rejection("来源内容已变化", lambda: accept(root, tasks[0], envelopes[0]))
++    save(root / "spec.json", spec)
+     # 非完成的上游阻塞只影响依赖汇总；已通过的 contract 仍保留。
+     blocked_root = root / "blocked-case"; blocked_root.mkdir(exist_ok=True)
+     blocked_spec = dict(spec, auth_required=False); save(blocked_root / "spec.json", blocked_spec)
+-    blocked_task = make_task("security", blocked_spec)
+-    blocked, _ = Orchestrator(blocked_root).dispatch(blocked_task)
+-    check(not accept(blocked_root, blocked_task, blocked), "BLOCKED 不应放行")
+-    partial = dict(report, status="PARTIAL", accepted=[envelopes[0]["task_id"]],
+-                   artifacts=envelopes[0]["artifacts"], pending=blocked["pending"])
++    blocked_tasks = [make_task(owner, blocked_spec) for owner in ("contract", "security")]
++    blocked_orch = Orchestrator(blocked_root)
++    with ThreadPoolExecutor(max_workers=2) as pool:
++        blocked_responses = list(pool.map(blocked_orch.dispatch, blocked_tasks))
++    good_contract, blocked = [item[0] for item in blocked_responses]
++    check(accept(blocked_root, blocked_tasks[0], good_contract), "接口成果未通过")
++    check(not accept(blocked_root, blocked_tasks[1], blocked), "BLOCKED 不应放行")
++    # 两角色都绑定此案例同一份来源；产物路径相对本报告目录，不混旧案例。
++    partial = dict(report, status="PARTIAL", accepted=[good_contract["task_id"]],
++                   artifacts=good_contract["artifacts"], pending=blocked["pending"])
+     save(blocked_root / "partial_report.json", partial)
+     print("security=BLOCKED：保留 contract 已完成结果，整体 PARTIAL，不生成 DONE 汇总")
+-    print("验收通过：并行产物、进程内复用、4 项拒绝、依赖阻塞；模型 usage 不适用")
++    print("验收通过：并行产物、进程内复用、5 项拒绝、依赖阻塞；模型 usage 不适用")
+ 
+ 
+ if __name__ == "__main__":
+
+--- material.producer
++++ material.reviewed
+@@ -109,6 +109,8 @@
+     # 父进程重新读取产物，不以子进程自称 DONE 作为通过依据。
+     for key in ("task_id", "version", "owner", "goal", "constraints", "sources", "acceptance"):
+         check(envelope.get(key) == task[key], "契约字段不匹配：" + key)
++    check(json.loads((root / "spec.json").read_text(encoding="utf-8")) == task["input"],
++          "来源内容已变化")
+     status = envelope.get("status")
+     check(status in ("DONE", "PARTIAL", "BLOCKED"), "非法状态")
+     pending = envelope.get("pending")
+@@ -130,6 +132,8 @@
+     spec = task["input"]
+     expected = ({"endpoint": spec["endpoint"], "request_fields": spec["request_fields"]}
+                 if owner == "contract" else {"auth_required": True})
++    if owner == "security":
++        check(artifact.get("auth_required") is True, "鉴权要求必须严格为 true")
+     check(artifact == expected, "产物不满足验收条件")
+     return True
+ 
+@@ -204,17 +208,25 @@
+     save(artifact_path, {"endpoint": "/wrong"})
+     rejection("产物被篡改", lambda: accept(root, tasks[0], envelopes[0]))
+     artifact_path.write_text(original, encoding="utf-8")
++    save(root / "spec.json", dict(spec, endpoint="/changed"))
++    rejection("来源内容已变化", lambda: accept(root, tasks[0], envelopes[0]))
++    save(root / "spec.json", spec)
+     # 非完成的上游阻塞只影响依赖汇总；已通过的 contract 仍保留。
+     blocked_root = root / "blocked-case"; blocked_root.mkdir(exist_ok=True)
+     blocked_spec = dict(spec, auth_required=False); save(blocked_root / "spec.json", blocked_spec)
+-    blocked_task = make_task("security", blocked_spec)
+-    blocked, _ = Orchestrator(blocked_root).dispatch(blocked_task)
+-    check(not accept(blocked_root, blocked_task, blocked), "BLOCKED 不应放行")
+-    partial = dict(report, status="PARTIAL", accepted=[envelopes[0]["task_id"]],
+-                   artifacts=envelopes[0]["artifacts"], pending=blocked["pending"])
++    blocked_tasks = [make_task(owner, blocked_spec) for owner in ("contract", "security")]
++    blocked_orch = Orchestrator(blocked_root)
++    with ThreadPoolExecutor(max_workers=2) as pool:
++        blocked_responses = list(pool.map(blocked_orch.dispatch, blocked_tasks))
++    good_contract, blocked = [item[0] for item in blocked_responses]
++    check(accept(blocked_root, blocked_tasks[0], good_contract), "接口成果未通过")
++    check(not accept(blocked_root, blocked_tasks[1], blocked), "BLOCKED 不应放行")
++    # 两角色都绑定此案例同一份来源；产物路径相对本报告目录，不混旧案例。
++    partial = dict(report, status="PARTIAL", accepted=[good_contract["task_id"]],
++                   artifacts=good_contract["artifacts"], pending=blocked["pending"])
+     save(blocked_root / "partial_report.json", partial)
+     print("security=BLOCKED：保留 contract 已完成结果，整体 PARTIAL，不生成 DONE 汇总")
+-    print("验收通过：并行产物、进程内复用、4 项拒绝、依赖阻塞；模型 usage 不适用")
++    print("验收通过：并行产物、进程内复用、5 项拒绝、依赖阻塞；模型 usage 不适用")
+ 
+ 
+ if __name__ == "__main__":
+@@ -226,7 +238,7 @@
+ ```
+ 
+ ### 实跑结果与边界
+-先在 `/tmp` 启动真实子进程运行，退出码 **0**，stdout 如下；落盘后还会从正式源码路径再跑一次，证据见同目录 `formal-run.json` / `formal-run.stdout.txt`。
++先在 `/tmp` 启动真实子进程运行；主验收补充来源重读与部分成果路径关联后，再从正式源码副本复跑，退出码 **0**。以下是当前版本输出，见同目录 `main-run-output.txt`；产出者旧版本日志保留。
+ ```text
+ 独立 contract/security 子进程并行完成；父验收后 report=DONE
+ 同 task_id 同输入：复用父进程内结果，重新核验文件
+@@ -234,10 +246,11 @@
+ 拒绝 DONE 无证据：DONE 无证据
+ 拒绝 交接版本错误：契约字段不匹配：version
+ 拒绝 产物被篡改：证据与产物不一致
++拒绝 来源内容已变化：来源内容已变化
+ security=BLOCKED：保留 contract 已完成结果，整体 PARTIAL，不生成 DONE 汇总
+-验收通过：并行产物、进程内复用、4 项拒绝、依赖阻塞；模型 usage 不适用
+-```
+-验证了：独立职责并行、父进程重读验收、同输入复用、不同输入/缺证据/错版本/产物篡改拒绝，以及上游 BLOCKED 时整体 PARTIAL。真实 LLM 自主协作、SDK/MCP 执行、网络服务、多 worker 幂等、持久队列、真设备均未测；模型 **usage 不适用**。
++验收通过：并行产物、进程内复用、5 项拒绝、依赖阻塞；模型 usage 不适用
++```
++验证了：独立职责并行、父进程重读验收、同输入复用、不同输入/缺证据/错版本/产物篡改/来源内容变化拒绝，以及上游 BLOCKED 时整体 PARTIAL。真实 LLM 自主协作、SDK/MCP 执行、网络服务、多 worker 幂等、持久队列、真设备均未测；模型 **usage 不适用**。
+ 
+ ### 踩坑提示
+ - 子进程 stdout 只输出 envelope JSON，调试信息应进 stderr，否则父进程 `json.loads` 会失败；示例给每次子进程 10 秒上限，失败不缓存为成功。

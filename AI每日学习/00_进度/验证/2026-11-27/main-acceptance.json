@@ -1,0 +1,75 @@
+{
+  "material": "/Users/alion/DemoProjects/ToDoList/AI每日学习/02_AndroidAI/2026-11-27-端云对账UI的显式查询意图：展示快照如何交回服务层门禁（续）.md",
+  "material_sha256": "6bf1ff8913e851148ac52b2b375d89f2f2a94e798f0ed79cf0411b3d0bef3527",
+  "bytes": 21332,
+  "lines": 251,
+  "template": {
+    "0": true,
+    "1": true,
+    "2": true,
+    "3": true,
+    "4": true,
+    "5": true
+  },
+  "recap_blank": true,
+  "ledger": {
+    "已完成主题": true,
+    "本周计划": true,
+    "动态链接去重表": true
+  },
+  "all_urls_registered": true,
+  "inline_code_matches": true,
+  "old_files_check": {
+    "count": 296,
+    "changed": [],
+    "ledger_diff_verified": true
+  },
+  "main_host_rerun": "12 tests OK, exit0; demo exit0 (main-host-output.txt)",
+  "http_main_samples": [
+    {
+      "id": "S01",
+      "url": "https://developers.googleblog.com/accelerating-development-for-massive-git-repositories/",
+      "http": "200",
+      "curl_exit": 0
+    },
+    {
+      "id": "S02",
+      "url": "https://careers.tencent.com/tencentcareer/api/post/ByPostId?postId=2074756587444158464",
+      "http": "200",
+      "curl_exit": 0
+    },
+    {
+      "id": "S03",
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2074756587444158464",
+      "http": "200",
+      "curl_exit": 0
+    },
+    {
+      "id": "S04",
+      "url": "https://developer.android.com/topic/architecture/ui-layer/events",
+      "http": "200",
+      "curl_exit": 0
+    }
+  ],
+  "verification_fix": "主验收第一次将允许增量的台账误计为旧文件改动触发assert；本轮排除台账并独立验证diff，其他296旧文件未变",
+  "observed_at": "2026-11-27T08:08:42.306536+08:00",
+  "status": "DONE",
+  "unique_material": true,
+  "feishu": {
+    "submission": "ok",
+    "message_id": "om_x100b7fb8d1b9d0a0cebbca6a76502d1",
+    "bot": "organization",
+    "chat": "me",
+    "readback_exit": 0,
+    "message_found": true,
+    "not_a_read_receipt": true
+  },
+  "not_executed": [
+    "模型调用/Token usage",
+    "真实业务查询与回执认证/终结/释放",
+    "真实并发/跨进程exactly-once",
+    "磁盘掉电/实际提交故障注入",
+    "Android/Compose编译与UI回接/设备/TalkBack",
+    "11-20/21历史缺口复核"
+  ]
+}

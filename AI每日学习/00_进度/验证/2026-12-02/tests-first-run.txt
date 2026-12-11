@@ -1,0 +1,17 @@
+test_01_correct_approved_domain_selected_without_ui_account (__main__.Tests) ... ok
+test_02_switch_to_B_clears_before_new_packet (__main__.Tests) ... ok
+test_03_delayed_old_A_packet_rejected_by_thread (__main__.Tests) ... ok
+test_04_A_to_B_to_A_new_source_rejects_original_A (__main__.Tests) ... ok
+test_05_logout_or_unapproved_domain_clears_display (__main__.Tests) ... ok
+test_06_implicit_authority_change_not_adopted_without_switch (__main__.Tests) ... ok
+test_07_factory_error_or_wrong_identity_clears_old_panel (__main__.Tests) ... ok
+test_08_source_reuse_for_new_domain_rejected (__main__.Tests) ... ok
+test_09_authority_changes_during_factory_or_capture_discarded (__main__.Tests) ... ok
+test_10_old_packet_cannot_be_relabelled_as_new_source (__main__.Tests) ... ok
+test_11_old_panel_reference_not_erased_memory (__main__.Tests) ... ok
+test_12_switch_has_no_ledger_mutation_or_query (__main__.Tests) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.011s
+
+OK

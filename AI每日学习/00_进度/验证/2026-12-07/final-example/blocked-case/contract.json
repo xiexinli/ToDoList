@@ -1,0 +1,7 @@
+{
+  "endpoint": "/v1/poc/tasks",
+  "request_fields": [
+    "tenant_id",
+    "question"
+  ]
+}

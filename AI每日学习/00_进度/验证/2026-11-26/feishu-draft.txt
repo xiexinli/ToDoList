@@ -1,0 +1,9 @@
+2026-11-26 · 第11讲：待确认状态UI（续）
+① 次数耗尽/隐藏卡片都不表示后端结束，不给再次生成或切云入口。
+② 最后一次已扣至0但仍在查，要显示正在查询并禁重复点击。
+③ UI只投影和传意图；真实查询仍由服务层重校验与持久预算门禁控制。
+动态：Google内部MCP接入案例中404可能来自入口限制，不能据此认定请求结束。
+https://developers.googleblog.com/how-to-securely-connect-internal-cloud-run-mcp-servers-to-gemini-enterprise/
+动手：为恢复/未批准/在途0/耗尽四态补不同的不可用原因。
+Host纯投影12项OK；业务查询、模型、Android与TalkBack未执行。
+材料：02_AndroidAI/2026-11-26-端云对账的待确认状态UI：有界查询如何向用户解释（续）.md

@@ -1,0 +1,163 @@
+{
+  "status": "DONE",
+  "version": "v1",
+  "owner": "AI学习教练",
+  "checked_at": "2026-12-08T08:06:06+08:00",
+  "checks": [
+    {
+      "item": "当日唯一主文件",
+      "status": "PASS",
+      "mode": "SPEC_CHECK",
+      "evidence": [
+        "/Users/alion/DemoProjects/ToDoList/AI每日学习/03_FDE与Agent/2026-12-08-FastAPI异步工程骨架与Pydantic数据契约.md"
+      ]
+    },
+    {
+      "item": "0至5标题及两小时",
+      "status": "PASS",
+      "mode": "SPEC_CHECK",
+      "evidence": "0..5；25+45+20+20+10=120"
+    },
+    {
+      "item": "复述空位",
+      "status": "PASS",
+      "mode": "SPEC_CHECK",
+      "evidence": "主文件第50行，未代写"
+    },
+    {
+      "item": "笔记代码与实跑源码一致",
+      "status": "PASS",
+      "mode": "SPEC_CHECK",
+      "evidence": "app.py逐字符一致"
+    },
+    {
+      "item": "完成主题41讲且当天唯一",
+      "status": "PASS",
+      "mode": "SPEC_CHECK",
+      "evidence": "进度.md:48"
+    },
+    {
+      "item": "队列唯一勾选及下一讲",
+      "status": "PASS",
+      "mode": "SPEC_CHECK",
+      "evidence": "进度.md:113-114"
+    },
+    {
+      "item": "最小diff保留历史与人工内容",
+      "status": "PASS",
+      "mode": "SPEC_CHECK",
+      "evidence": "ledger.diff：3处改动，仅替换队列1行"
+    },
+    {
+      "item": "全部4个外链正文与HTTP200",
+      "status": "PASS",
+      "mode": "SPEC_CHECK",
+      "evidence": "sources.json：全部curl退出0，HTTP200，BODY_READ"
+    },
+    {
+      "item": "动态限额及旧文日期",
+      "status": "PASS",
+      "mode": "SPEC_CHECK",
+      "evidence": "1新动向+1岗位+1工具；访问日与发布日区分"
+    },
+    {
+      "item": "台账新引用登记且去重",
+      "status": "PASS",
+      "mode": "SPEC_CHECK",
+      "evidence": "进度.md:395-398；新增4行"
+    },
+    {
+      "item": "未生成周总结",
+      "status": "PASS",
+      "mode": "SPEC_CHECK",
+      "evidence": "周二未修改周总结索引，也未写周总结"
+    },
+    {
+      "item": "摘要11行未发送",
+      "status": "PASS",
+      "mode": "SPEC_CHECK",
+      "evidence": "摘要待发.txt，发送由主智能体执行"
+    },
+    {
+      "item": "正式源码13项TestClient",
+      "status": "PASS",
+      "mode": "EXECUTED",
+      "command": [
+        "/Users/alion/DemoProjects/ToDoList/AI每日学习/00_进度/验证/2026-12-08/.venv/bin/python",
+        "test_app.py"
+      ],
+      "exit_code": 0,
+      "evidence": "/Users/alion/DemoProjects/ToDoList/AI每日学习/00_进度/验证/2026-12-08/test-rerun-output.txt"
+    },
+    {
+      "item": "正式源码loopback HTTP验证",
+      "status": "PASS",
+      "mode": "EXECUTED",
+      "command": [
+        "/Users/alion/DemoProjects/ToDoList/AI每日学习/00_进度/验证/2026-12-08/.venv/bin/python",
+        "verify_http.py"
+      ],
+      "exit_code": 0,
+      "evidence": "/Users/alion/DemoProjects/ToDoList/AI每日学习/00_进度/验证/2026-12-08/http-rerun-output.txt"
+    },
+    {
+      "item": "隔离环境依赖一致性",
+      "status": "PASS",
+      "mode": "EXECUTED",
+      "command": [
+        "/Users/alion/DemoProjects/ToDoList/AI每日学习/00_进度/验证/2026-12-08/.venv/bin/python",
+        "-m",
+        "pip",
+        "check"
+      ],
+      "exit_code": 0,
+      "evidence": "/Users/alion/DemoProjects/ToDoList/AI每日学习/00_进度/验证/2026-12-08/pip-check.txt"
+    },
+    {
+      "item": "真实导入版本核验",
+      "status": "PASS",
+      "mode": "EXECUTED",
+      "command": [
+        "/Users/alion/DemoProjects/ToDoList/AI每日学习/00_进度/验证/2026-12-08/.venv/bin/python",
+        "-c",
+        "import sys,fastapi,pydantic,uvicorn,httpx,starlette,anyio;from importlib.metadata import version;print(\"Python\",sys.version.split()[0]);[print(k,version(k)) for k in [\"fastapi\",\"pydantic\",\"uvicorn\",\"httpx\",\"starlette\",\"anyio\"]]"
+      ],
+      "exit_code": 0,
+      "evidence": "/Users/alion/DemoProjects/ToDoList/AI每日学习/00_进度/验证/2026-12-08/versions.txt"
+    },
+    {
+      "item": "主依赖版本与教学说明一致",
+      "status": "PASS",
+      "mode": "SPEC_CHECK",
+      "evidence": "versions.txt"
+    },
+    {
+      "item": "幂等复查无二次写入",
+      "status": "PASS",
+      "mode": "SPEC_CHECK",
+      "evidence": "复跑前后主文件及台账不变；不重复登记，不发送"
+    },
+    {
+      "item": "真实LLM/数据库/Android-Web客户端/部署",
+      "status": "NOT_EXECUTED",
+      "mode": "EXECUTED",
+      "reason": "本讲范围仅确定性分析器与本地HTTP；未接入上述对象"
+    },
+    {
+      "item": "飞书提交与主独立验收",
+      "status": "NOT_EXECUTED",
+      "mode": "EXECUTED",
+      "reason": "由主智能体独立验收并唯一发送；本执行者只交摘要"
+    },
+    {
+      "item": "临时目录清理",
+      "status": "PASS",
+      "mode": "SPEC_CHECK",
+      "evidence": "初次实跑在/tmp/ai-m2-01-gpjeXP；已回收，正式源码保留"
+    }
+  ],
+  "summary_sent": false,
+  "issues": [],
+  "assumptions": [],
+  "next": "主智能体独立验收后唯一发送11行摘要；明日M2-02"
+}

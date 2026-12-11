@@ -1,0 +1,88 @@
+{
+  "material": "/Users/alion/DemoProjects/ToDoList/AI每日学习/02_AndroidAI/2026-12-01-端云对账快照的发布顺序：旧Frame怎样避免覆盖新UI（续）.md",
+  "material_sha256": "5d826c705f7f8d5c6fd6a775f1ced2afc79dd9761ef12c2df6a3e9499a163bc3",
+  "bytes": 18774,
+  "lines": 250,
+  "observed_at": "2026-12-01T09:10:48.394282+08:00",
+  "producer": "主agent接管，无独立子agent评审；当前落盘副本复跑",
+  "template": {
+    "0": true,
+    "1": true,
+    "2": true,
+    "3": true,
+    "4": true,
+    "5": true
+  },
+  "recap_blank": true,
+  "unique_material": true,
+  "inline_code_matches": true,
+  "ledger": {
+    "已完成主题": true,
+    "本周计划": true,
+    "动态链接去重表": true
+  },
+  "all_urls_registered": true,
+  "ledger_diff_verified": true,
+  "old_files": {
+    "count": 405,
+    "changed": []
+  },
+  "test_publish.py": {
+    "exit": 0,
+    "level": "EXECUTED_HOST 主产出后落盘副本复跑"
+  },
+  "demo.py": {
+    "exit": 0,
+    "level": "EXECUTED_HOST 主产出后落盘副本复跑"
+  },
+  "http_samples": [
+    {
+      "id": "S01",
+      "url": "https://huggingface.co/blog/allenai/olmicro",
+      "http": "200",
+      "curl_exit": 0,
+      "body_checked": true
+    },
+    {
+      "id": "S02",
+      "url": "https://careers.tencent.com/tencentcareer/api/post/ByPostId?postId=2095441701685608448",
+      "http": "200",
+      "curl_exit": 0,
+      "body_checked": true
+    },
+    {
+      "id": "S03",
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2095441701685608448",
+      "http": "200",
+      "curl_exit": 0,
+      "body_checked": true,
+      "note": "仅壳，事实依据S02"
+    },
+    {
+      "id": "S04",
+      "url": "https://docs.python.org/3.9/library/dataclasses.html",
+      "http": "200",
+      "curl_exit": 0,
+      "body_checked": true
+    }
+  ],
+  "feishu": {
+    "submission": "ok",
+    "message_id": "om_x100b7fd5a69f90b8c0f261fdd665211",
+    "bot": "organization",
+    "chat": "me",
+    "readback_exit": 0,
+    "message_found": true,
+    "not_a_read_receipt": true
+  },
+  "status": "DONE",
+  "not_executed": [
+    "真实模型调用与Token usage",
+    "真实业务状态查询/认证/远端终结/释放/取消",
+    "Android/Kotlin/Compose/设备/TalkBack及真实UI主线程发布",
+    "跨实例/跨进程/分布式消息顺序与exactly-once",
+    "生产队列容量/背压与无界reader活性恢复",
+    "旧11-18/20/21完整验收与route_guard修复"
+  ],
+  "cleanup": "PASS：主agent与教练本日临时重复素材已清理；日材料和最小证据保留"
+}

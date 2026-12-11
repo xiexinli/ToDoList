@@ -1,0 +1,29 @@
+COMMAND python3 test_ui.py EXIT=0
+test_01_restoring_does_not_auto_query (__main__.UIProjectionTests) ... ok
+test_02_storage_unavailable_fails_closed (__main__.UIProjectionTests) ... ok
+test_03_unknown_budget_is_not_zero (__main__.UIProjectionTests) ... ok
+test_04_unapproved_scope (__main__.UIProjectionTests) ... ok
+test_05_waiting_requires_explicit_intent (__main__.UIProjectionTests) ... ok
+test_06_last_query_inflight_not_exhausted_result (__main__.UIProjectionTests) ... ok
+test_07_failed_query_with_budget (__main__.UIProjectionTests) ... ok
+test_08_exhaustion_never_unlocks_generation (__main__.UIProjectionTests) ... ok
+test_09_stale_or_wrong_identity_not_terminal (__main__.UIProjectionTests) ... ok
+test_10_commit_failure_and_insufficient_receipt (__main__.UIProjectionTests) ... ok
+test_11_committed_terminal_only (__main__.UIProjectionTests) ... ok
+test_12_pure_hidden_and_accessibility (__main__.UIProjectionTests) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.001s
+
+OK
+
+COMMAND python3 ui_host.py EXIT=0
+待确认 | 查询按钮=可请求
+尚无可信结束依据，旧操作占位保留。 剩余查询次数：1。 卡片显示中。
+正在查询 | 查询按钮=不可请求
+本次额度已由服务层持久扣减；不允许重复点击，失败不退款。 剩余查询次数：0。 卡片显示中。
+查询次数已用完 | 查询按钮=不可请求
+停止继续查询，但后端是否结束仍未确认；不能再次生成或切云。 剩余查询次数：0。 卡片已隐藏，但这不表示后端已结束。
+已确认结束 | 查询按钮=不可请求
+服务层已验证同身份终结与释放，并成功提交账本。 剩余查询次数：0。 卡片显示中。
+usage=NOT_EXECUTED（无模型调用；业务查询/Android均未执行）

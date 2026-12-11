@@ -1,0 +1,58 @@
+{
+  "deleted": [
+    {
+      "name": "S01.body",
+      "bytes": 121692
+    },
+    {
+      "name": "S02.body",
+      "bytes": 93935
+    },
+    {
+      "name": "S03.body",
+      "bytes": 317455
+    },
+    {
+      "name": "S04.body",
+      "bytes": 276825
+    },
+    {
+      "name": "S05.body",
+      "bytes": 18214
+    },
+    {
+      "name": "S01.text.txt",
+      "bytes": 8660
+    },
+    {
+      "name": "S02.text.txt",
+      "bytes": 14631
+    },
+    {
+      "name": "S03.text.txt",
+      "bytes": 47505
+    },
+    {
+      "name": "news.body",
+      "bytes": 121692
+    },
+    {
+      "name": "job.body",
+      "bytes": 93935
+    },
+    {
+      "name": "jwt.body",
+      "bytes": 317455
+    },
+    {
+      "name": "authorization.body",
+      "bytes": 103875
+    },
+    {
+      "name": "note-draft.md",
+      "bytes": 20666
+    }
+  ],
+  "reason": "重复下载/解析副本与已发布草稿；正文、来源日期、代码及运行证据保留",
+  "tmp_test_cleaned": true
+}

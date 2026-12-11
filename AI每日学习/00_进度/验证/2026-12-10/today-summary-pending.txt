@@ -1,0 +1,9 @@
+12-10｜轨道3 M2-03：混合检索与文档解析管道
+① Markdown/CSV真实清洗，来源定位可追溯。
+② SQLite FTS5 + 演示向量双路召回，RRF融合名次。
+③ 重复入库、旧索引清理、事务回滚：16项测试通过。
+动态：OpenAI × Mazda案例展示客户工具接入与仿真验证闭环。
+https://openai.com/index/mazda-openai-automotive-design-astra/
+动手：加一条退钱FAQ，检查ranks与引用卡片。
+边界：PDF依赖未装，真实embedding/LLM未执行。
+材料：03_FDE与Agent/2026-12-10-混合检索与文档解析管道.md

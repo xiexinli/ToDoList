@@ -1,0 +1,13 @@
+test_bad_input_stops_no_silent_retry (__main__.Tests) ... ok
+test_cited_brief_and_dependent_sequence (__main__.Tests) ... ok
+test_invalid_skill_frontmatter (__main__.Tests) ... ok
+test_metadata_and_no_implicit_execution (__main__.Tests) ... ok
+test_no_match_does_not_read_or_summarize (__main__.Tests) ... ok
+test_notes_text_not_executed_as_instruction (__main__.Tests) ... ok
+test_original_notes_unchanged (__main__.Tests) ... ok
+test_symlink_secret_not_in_brief (__main__.Tests) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.304s
+
+OK

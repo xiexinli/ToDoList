@@ -1,0 +1,26 @@
+[
+  {
+    "title": "SQLite FTS5 Extension",
+    "url": "https://www.sqlite.org/fts5.html",
+    "first_date": "2026-12-10",
+    "read_status": "BODY_READ"
+  },
+  {
+    "title": "Elastic Reciprocal rank fusion",
+    "url": "https://www.elastic.co/docs/reference/elasticsearch/rest-apis/reciprocal-rank-fusion",
+    "first_date": "2026-12-10",
+    "read_status": "BODY_READ"
+  },
+  {
+    "title": "OpenAI × Mazda：Astra与汽车设计仿真",
+    "url": "https://openai.com/index/mazda-openai-automotive-design-astra/",
+    "first_date": "2026-12-10",
+    "read_status": "BODY_READ"
+  },
+  {
+    "title": "Anthropic Applied AI Architect（东京）",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5076109008",
+    "first_date": "2026-12-10",
+    "read_status": "BODY_READ"
+  }
+]

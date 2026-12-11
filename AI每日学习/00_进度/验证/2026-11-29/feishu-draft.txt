@@ -1,0 +1,10 @@
+今日第14讲：短临界区与在途票据（续），2小时材料已落盘。
+1. 预算COMMIT成功后，锁内发布flight，再到锁外query。
+2. 在途本地撤权可以应用；旧票据/旧版本回包不得清新占位。
+3. 本地flight结束不退款、不清UNKNOWN，不代表远端取消。
+动态：Google多轮工具Agent训练（11-19发布，今日实读）：https://developers.googleblog.com/multi-turn-agentic-reinforcement-learning-with-tunix-and-gemma-4-on-google-tpus/
+动手：给“撤权→恢复同身份→迟到回包”补版本与UNKNOWN断言。
+证据：12项Host OK，额外5轮同套重复；不是独立E2E。
+Android/真实授权/模型调用及usage：NOT_EXECUTED。
+W48周总结已覆盖11-23～29实际7份材料，学习复述仍待填。
+草稿未发送，待主agent独立验收后唯一提交。

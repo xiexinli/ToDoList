@@ -1,0 +1,16 @@
+[
+  {
+    "command": [
+      "python3",
+      "test_serial.py"
+    ],
+    "exit": 0
+  },
+  {
+    "command": [
+      "python3",
+      "serial_host.py"
+    ],
+    "exit": 0
+  }
+]

@@ -1,0 +1,61 @@
+{
+  "material": "/Users/alion/DemoProjects/ToDoList/AI每日学习/03_FDE与Agent/2026-12-07-多智能体协同与Handoff契约.md",
+  "material_sha256": "12bb38e6ba7b2ea82c2870e67bef635718d3424668925fa07451f42780fac1db",
+  "producer": "AI learning coach",
+  "review": "Main independently ran producer version, fixed source verification, PARTIAL artifact references and strict bool, then reran final version; original logs and diff retained",
+  "unique_material": true,
+  "template": {
+    "0": true,
+    "1": true,
+    "2": true,
+    "3": true,
+    "4": true,
+    "5": true
+  },
+  "recap_blank": true,
+  "inline_code_matches": true,
+  "ledger": {
+    "completed": true,
+    "queue_checked": true,
+    "all_links_registered": true
+  },
+  "host_rerun": {
+    "exit": 0,
+    "scenario": "Parallel role subprocesses, parent-process cache reuse, five rejection cases, PARTIAL artifact existence and integer-one rejection",
+    "not_autonomous_llm": true
+  },
+  "http_samples": [
+    {
+      "id": "sdk",
+      "url": "https://openai.github.io/openai-agents-python/handoffs/",
+      "http": "200",
+      "curl_exit": 0,
+      "body_checked": true
+    },
+    {
+      "id": "research",
+      "url": "https://www.anthropic.com/research/multi-agent-research-system",
+      "http": "200",
+      "curl_exit": 0,
+      "body_checked": true
+    },
+    {
+      "id": "news",
+      "url": "https://huggingface.co/blog/voice-code-bench",
+      "http": "200",
+      "curl_exit": 0,
+      "body_checked": true
+    },
+    {
+      "id": "job",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5423029008",
+      "http": "200",
+      "curl_exit": 0,
+      "body_checked": true
+    }
+  ],
+  "observed_at": "2026-12-07T08:10:06.044962+08:00",
+  "feishu": "NOT_SENT",
+  "W49_unchanged": true,
+  "persisted_final_example": "final-example: DONE/PARTIAL artifacts exist relative to their own reports"
+}

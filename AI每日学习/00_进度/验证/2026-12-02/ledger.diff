@@ -1,0 +1,34 @@
+--- 进度.md.before
++++ 进度.md.after
+@@ -39,6 +39,7 @@
+ | 2026-11-29 | 02_AndroidAI · 第 14 讲 | 端云对账的短临界区与在途占位：查询移出锁后怎样防重入（续） | 02_AndroidAI/2026-11-29-端云对账的短临界区与在途占位：查询移出锁后怎样防重入（续）.md | 待填 |
+ | 2026-11-30 | 02_AndroidAI · 第 15 讲 | 端云对账的在途状态投影：短锁flight怎样交回UI（续） | 02_AndroidAI/2026-11-30-端云对账的在途状态投影：短锁flight怎样交回UI（续）.md | 待填 |
+ | 2026-12-01 | 02_AndroidAI · 第 16 讲 | 端云对账快照的发布顺序：旧Frame怎样避免覆盖新UI（续） | 02_AndroidAI/2026-12-01-端云对账快照的发布顺序：旧Frame怎样避免覆盖新UI（续）.md | 待填 |
++| 2026-12-02 | 02_AndroidAI · 第 17 讲 | 端云快照发布的来源域切换：账号变化时怎样清掉旧展示（续） | 02_AndroidAI/2026-12-02-端云快照发布的来源域切换：账号变化时怎样清掉旧展示（续）.md | 待填 |
+ 
+ 
+ > 欠产与补写记录：2026-10-31 ~ 2026-11-04 因「本机终端审批超时」连续 6 天未落盘；2026-11-05 17:32 用户在 DHwork 权限设置中放行无人值守终端审批后，上述 5 天材料与 2026-W44 周总结已统一补全。
+@@ -93,6 +94,8 @@
+ - [x] Android × AI · 第 15 讲：端云对账的在途状态投影：短锁flight怎样交回UI（续）（2026-11-30材料已产出；89行只读Host接线、12项OK；同锁快照+原UI展示包装，Android/真实业务查询/模型usage NOT_EXECUTED；复述待填）
+ 
+ - [x] Android × AI · 第 16 讲：端云对账快照的发布顺序：旧Frame怎样避免覆盖新UI（续）（2026-12-01材料已产出；78行Host发布器12项OK，真实线程延迟+旧服务隔离输入；非Android/真实业务验证，复述待填）
++
++- [x] Android × AI · 第 17 讲：端云快照发布的来源域切换：账号变化时怎样清掉旧展示（续）（2026-12-02材料已产出；78行Host域协调器12项OK，合成身份源与真实线程延迟；非真实登录/Android隔离验证，复述待填）
+ 
+ ## 动态链接去重表
+ | 首次出现日期 | 标题 | 链接 |
+@@ -311,6 +314,14 @@
+ 
+ > 2026-12-01 全部4个canonical/日期/HTTP200/正文与页面壳级别见`验证/2026-12-01/sources.json`；12项Host发布测试与demo退出0，采集契约/同source对象与进程内高水位仅为教学边界。原依赖字节不改；教练超时现场无日材料后主接管，模型usage=NOT_EXECUTED；真实UI/业务查询/认证/跨进程/旧缺口未验。消息最终状态以main-acceptance.json为准。
+ 
++
++| 2026-12-02 | S01 Android Compose November 26官方更新 | https://developer.android.com/blog/posts/jetpack-compose-november-2026-release |
++| 2026-12-02 | S02 腾讯WorkBuddy全栈测试工程师正文 | https://careers.tencent.com/tencentcareer/api/post/ByPostId?postId=2095061149577035776 |
++| 2026-12-02 | S03 腾讯WorkBuddy全栈测试工程师岗位页面 | https://careers.tencent.com/jobdesc.html?postId=2095061149577035776 |
++| 2026-12-02 | S04 Android Architecture Samples README | https://raw.githubusercontent.com/android/architecture-samples/main/README.md |
++
++> 2026-12-02 全部4个canonical/日期/HTTP200/正文或页面壳级别见`验证/2026-12-02/sources.json`；12项Host域切换测试与demo退出0，受控身份源/工厂只是夹具，清面板不是认证/取消/退款/内存擦除。原输入不改；教练超时无日材料后主接管；usage=NOT_EXECUTED，无真实业务/模型/Android调用；消息最终状态见main-acceptance.json。
++
+ ## 周总结
+ | 周次 | 覆盖日期 | 文件 |
+ |---|---|---|

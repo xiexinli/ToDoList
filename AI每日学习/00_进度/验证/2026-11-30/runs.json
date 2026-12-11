@@ -1,0 +1,22 @@
+[
+  {
+    "command": [
+      "python3",
+      "-B",
+      "test_snapshot.py"
+    ],
+    "cwd": "/tmp/ai-20261130-oqenz4pa",
+    "exit_code": 0,
+    "log": "tests.txt"
+  },
+  {
+    "command": [
+      "python3",
+      "-B",
+      "demo.py"
+    ],
+    "cwd": "/tmp/ai-20261130-oqenz4pa",
+    "exit_code": 0,
+    "log": "demo.txt"
+  }
+]

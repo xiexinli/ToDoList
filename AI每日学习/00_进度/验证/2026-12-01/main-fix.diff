@@ -1,0 +1,11 @@
+--- publish_host.before.py
++++ publish_host.after.py
+@@ -54,7 +54,7 @@
+ 
+     def publish(self, p):
+         with self._lock:  # 比较和赋值同一临界区；不调用任何UI回调。
+-            if (not isinstance(p, Packet) or p.source is not self._source or
++            if (not isinstance(p, Packet) or self._source is None or p.source is not self._source or
+                     type(p.seq) is not int or p.seq <= 0 or not p.source.consume(p)):
+                 return 'REJECT_SOURCE_OR_PACKET'
+             if p.seq <= self._seq:

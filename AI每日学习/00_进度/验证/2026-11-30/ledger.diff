@@ -1,0 +1,33 @@
+--- 进度.md（写前）
++++ 进度.md（2026-11-30增量）
+@@ -37,6 +37,7 @@
+ | 2026-11-27 | 02_AndroidAI · 第 12 讲 | 端云对账UI的显式查询意图：展示快照如何交回服务层门禁（续） | 02_AndroidAI/2026-11-27-端云对账UI的显式查询意图：展示快照如何交回服务层门禁（续）.md | 待填 |
+ | 2026-11-28 | 02_AndroidAI · 第 13 讲 | 端云对账查询意图的服务层串行化：进程内门禁如何界定并发边界（续） | 02_AndroidAI/2026-11-28-端云对账查询意图的服务层串行化：进程内门禁如何界定并发边界（续）.md | 待填 |
+ | 2026-11-29 | 02_AndroidAI · 第 14 讲 | 端云对账的短临界区与在途占位：查询移出锁后怎样防重入（续） | 02_AndroidAI/2026-11-29-端云对账的短临界区与在途占位：查询移出锁后怎样防重入（续）.md | 待填 |
++| 2026-11-30 | 02_AndroidAI · 第 15 讲 | 端云对账的在途状态投影：短锁flight怎样交回UI（续） | 02_AndroidAI/2026-11-30-端云对账的在途状态投影：短锁flight怎样交回UI（续）.md | 待填 |
+ 
+ 
+ > 欠产与补写记录：2026-10-31 ~ 2026-11-04 因「本机终端审批超时」连续 6 天未落盘；2026-11-05 17:32 用户在 DHwork 权限设置中放行无人值守终端审批后，上述 5 天材料与 2026-W44 周总结已统一补全。
+@@ -87,6 +88,8 @@
+ - [x] Android × AI · 第 13 讲：端云对账查询意图的服务层串行化：进程内门禁如何界定并发边界（续）（2026-11-28材料已产出；Host真实线程共享门禁12项OK、重复20轮；仅同实例本地查询桩，远端/Android/跨进程NOT_EXECUTED；复述待填）
+ 
+ - [x] Android × AI · 第 14 讲：端云对账的短临界区与在途占位（续）（2026-11-29材料已产出；100行核心Host、12项OK与5轮同套重复；仅共享实例本地query，Android/真实授权/模型usage NOT_EXECUTED；复述待填）
++
++- [x] Android × AI · 第 15 讲：端云对账的在途状态投影：短锁flight怎样交回UI（续）（2026-11-30材料已产出；89行只读Host接线、12项OK；同锁快照+原UI展示包装，Android/真实业务查询/模型usage NOT_EXECUTED；复述待填）
+ 
+ ## 动态链接去重表
+ | 首次出现日期 | 标题 | 链接 |
+@@ -290,6 +293,13 @@
+ 
+ > 2026-11-29 S04教学参考续用（首次2026-11-28，非新动态）：[Python3.9线程同步文档](https://docs.python.org/3.9/library/threading.html)。全部4个canonical/日期/BODY_READ或SHELL/HTTP200/正文hash见`验证/2026-11-29/sources.json`；12项共享实例Host通过，COMMIT拒绝为SQLite故障注入，非硬件掉电；usage=NOT_EXECUTED（无模型调用）。旧文件不改；W48覆盖实际7课，未执行与历史缺口仍登记；本执行者摘要not_sent，今日主独立验收PENDING。
+ 
++
++| 2026-11-30 | S01 Google：MaxText中的跨数据中心Streaming DiLoCo训练 | https://developers.googleblog.com/distributed-llm-training-across-metros-streaming-diloco-in-maxtext/ |
++| 2026-11-30 | S02 腾讯智能体-资深客户端测试工程师官方职责与要求 | https://careers.tencent.com/tencentcareer/api/post/ByPostId?postId=2095063817066299392 |
++| 2026-11-30 | S03 腾讯智能体-资深客户端测试工程师岗位页面 | https://careers.tencent.com/jobdesc.html?postId=2095063817066299392 |
++
++> 2026-11-30 S04续用（首次2026-11-23，非新动态）：[Python3.9 sqlite3标准库](https://docs.python.org/3.9/library/sqlite3.html)。当天4个引用canonical/日期/HTTP200/正文级别/小摘录见`验证/2026-11-30/sources.json`；89行同锁只读适配器接11-29原flight服务与11-26原UI，Host12项和demo在/tmp退出0；inputs.json记录旧源hash，旧代码原字节复制不改，ledger.diff/hash保存增量。usage=NOT_EXECUTED（无模型调用）；Android/SDK/设备/真实业务查询/跨进程/旧11-18/20/21完整验收与route_guard缺口均未复验。本执行者摘要not_sent，主独立验收与唯一发送PENDING；今天周一无新周总结。
++
+ ## 周总结
+ | 周次 | 覆盖日期 | 文件 |
+ |---|---|---|

@@ -1,0 +1,60 @@
+--- test_domain.initial.py
++++ test_domain.refined.py
+@@ -5,13 +5,16 @@
+ from tempfile import TemporaryDirectory
+ from domain_host import Domain,DomainGate
+ from publish_host import OrderedSource
+-from snapshot_host import Frame
++from snapshot_host import Frame,read_frame
++from flight_host import ShortQueryService
++from intent_host import Current
++from query_host import QueryStub
+ from ui_host import Snapshot
+ from ledger_host import Ledger,bootstrap_fixture
+ from budget_host import seed_budget_fixture
+ A=('op-A','account-A','sha256:A','backend-A:g1')
+ B=('op-B','account-B','sha256:B','backend-B:g2')
+-def make_frame(i):return Frame(Snapshot(remaining=1,scope_approved=True),i,1)
++def make_frame(i):return Frame(Snapshot(remaining=1 if i==A else 2,scope_approved=True),i,1)
+ class Tests(unittest.TestCase):
+  def setUp(self):
+   self.auth=[Domain(A,object())];self.calls=[];self.sources=[]
+@@ -25,7 +28,7 @@
+   with self.assertRaises(TypeError):self.g.switch(B)
+  def test_02_switch_to_B_clears_before_new_packet(self):
+   self.shown();self.auth[0]=Domain(B,object());self.assertEqual(self.g.switch(),'BOUND')
+-  self.assertIsNone(self.g.panel());self.shown();self.assertEqual(self.calls[-1].identity,B)
++  self.assertIsNone(self.g.panel());self.shown();self.assertEqual(self.calls[-1].identity,B);self.assertIn("剩余查询次数：2",self.g.panel().detail)
+  def test_03_delayed_old_A_packet_rejected_by_thread(self):
+   old=self.g.capture();ready,release=Event(),Event();out=[]
+   def later():
+@@ -35,7 +38,7 @@
+   try:
+    self.assertTrue(ready.wait(1));self.auth[0]=Domain(B,object());self.g.switch();self.shown()
+   finally:release.set();t.join(3)
+-  self.assertFalse(t.is_alive());self.assertEqual(out,['REJECT_OLD_DOMAIN_PACKET']);self.assertIsNotNone(self.g.panel())
++  self.assertFalse(t.is_alive());self.assertEqual(out,['REJECT_OLD_DOMAIN_PACKET']);self.assertIsNotNone(self.g.panel());self.assertIn('剩余查询次数：2',self.g.panel().detail)
+  def test_04_A_to_B_to_A_new_source_rejects_original_A(self):
+   old=self.g.capture();first=self.sources[0]
+   self.auth[0]=Domain(B,object());self.g.switch();self.auth[0]=Domain(A,object());self.g.switch()
+@@ -75,7 +78,17 @@
+   self.assertIsNone(self.g.panel());self.assertIsNotNone(old) # 不冒称旧对象/缓存已经擦除。
+  def test_12_switch_has_no_ledger_mutation_or_query(self):
+   with TemporaryDirectory() as d:
+-   p=Path(d)/'fixture.db';bootstrap_fixture(p);l=Ledger(p);self.assertTrue(l.reserve(A));seed_budget_fixture(l,A,2);l.close();before=p.read_bytes()
+-   self.shown();self.auth[0]=Domain(B,object());self.g.switch();self.shown();self.assertEqual(p.read_bytes(),before)
+-   l=Ledger(p);self.assertEqual(l.c.execute('SELECT state,slot FROM ops').fetchone(),('UNKNOWN',1));self.assertEqual(l.c.execute('SELECT remaining FROM query_budget').fetchone(),(2,));l.close()
++   services={};paths={};before={};queries={}
++   for n,i in [('A',A),('B',B)]:
++    p=Path(d)/(n+'.db');bootstrap_fixture(p);l=Ledger(p);self.assertTrue(l.reserve(i));seed_budget_fixture(l,i,2);l.close()
++    q=QueryStub([]);services[i]=ShortQueryService(p,Current(i,i),q);queries[i]=q;paths[i]=p;before[i]=p.read_bytes()
++   def factory(domain):
++    return OrderedSource(domain.identity,lambda:read_frame(services[domain.identity]))
++   gate=DomainGate(lambda:self.auth[0],factory);self.assertEqual(gate.switch(),'BOUND')
++   self.assertEqual(gate.publish(gate.capture()),'PUBLISHED')
++   self.auth[0]=Domain(B,object());self.assertEqual(gate.switch(),'BOUND');self.assertIsNone(gate.panel())
++   self.assertEqual(gate.publish(gate.capture()),'PUBLISHED')
++   for i in (A,B):
++    self.assertEqual(queries[i].calls,[]);self.assertEqual(paths[i].read_bytes(),before[i])
++    l=Ledger(paths[i]);self.assertEqual(l.c.execute('SELECT state,slot FROM ops').fetchone(),('UNKNOWN',1));self.assertEqual(l.c.execute('SELECT remaining FROM query_budget').fetchone(),(2,));l.close()
+ if __name__=='__main__':unittest.main(verbosity=2)

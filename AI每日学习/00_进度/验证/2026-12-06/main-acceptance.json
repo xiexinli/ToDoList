@@ -1,0 +1,91 @@
+{
+  "material": "/Users/alion/DemoProjects/ToDoList/AI每日学习/03_FDE与Agent/2026-12-06-AgentSkills与ContextEngineering.md",
+  "material_sha256": "df370b18e190d6c300d250cf11d31be88e38b7bceadf4d717fb801df04478546",
+  "producer": "主agent复用教练未落盘草稿后接管，非独立子agent评审",
+  "unique_material": true,
+  "template": {
+    "0": true,
+    "1": true,
+    "2": true,
+    "3": true,
+    "4": true,
+    "5": true
+  },
+  "recap_blank": true,
+  "ledger": {
+    "已完成主题": true,
+    "队列勾选": true,
+    "引用登记": true
+  },
+  "inline_code_matches": true,
+  "ledger_diff_verified": true,
+  "host_rerun": {
+    "checks": 8,
+    "tests_exit": 0,
+    "demo_exit": 0,
+    "unit": "Unicode字符，非Token",
+    "used": 982,
+    "budget": 1600,
+    "mandatory": 854,
+    "level": "本机合成Skill/人工检查点，无LLM调用"
+  },
+  "weekly": {
+    "path": "/Users/alion/DemoProjects/ToDoList/AI每日学习/04_周总结/2026-W49.md",
+    "sha256": "5017391121a895b1bf1a1882c54b5b643546201ffe5c18db59b9093c8007666d",
+    "source_count": 7,
+    "old_acceptance_count": 6,
+    "registered": true,
+    "scope": "七份实际材料及六份既有主验收回读；未重跑旧业务代码"
+  },
+  "http_samples": [
+    {
+      "id": "skills",
+      "url": "https://agentskills.io/specification",
+      "http": "200",
+      "curl_exit": 0,
+      "body_checked": true
+    },
+    {
+      "id": "context",
+      "url": "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
+      "http": "200",
+      "curl_exit": 0,
+      "body_checked": true
+    },
+    {
+      "id": "news",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "http": "200",
+      "curl_exit": 0,
+      "body_checked": true
+    },
+    {
+      "id": "job-api",
+      "url": "https://careers.tencent.com/tencentcareer/api/post/ByPostId?postId=2108441874246316032",
+      "http": "200",
+      "curl_exit": 0,
+      "body_checked": true
+    }
+  ],
+  "observed_at": "2026-12-06T09:11:29.448897+08:00",
+  "feishu": {
+    "submission": "ok",
+    "message_id": "om_x100b7e7f2c1280a0b0957cfa9054609",
+    "bot": "organization",
+    "chat": "me",
+    "readback_exit": 0,
+    "message_found": true,
+    "not_a_read_receipt": true
+  },
+  "status": "DONE",
+  "not_executed": [
+    "真实模型/Token usage/模型自主技能路由",
+    "自动语义压缩与质量评测",
+    "真实Host技能注册/官方skills-ref/通用YAML",
+    "客户数据/生产安全隔离/恶意文件并发替换",
+    "Android/设备",
+    "旧缺口重新审查与全系统E2E"
+  ],
+  "next": "12-07 M1-04 多智能体协同与Handoff，不延续第三天Skills微专题",
+  "cleanup": "PASS：本轮主agent与教练临时素材清理，日材料/W49/源码/最小证据保留"
+}

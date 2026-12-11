@@ -1,0 +1,5 @@
+EXECUTED_STDIO: child_exit=0; request_cases=13; notification_responses=0; parse_error=-32700
+protocolVersion=2026-07-28; primitives=tools/resources/prompts; words=3
+invalid_arguments=-32602; tool_business_error=isError:true; unsupported_version=-32022
+fresh_process_direct_call=PASS; stdout_all_json=PASS; logs_only_stderr=PASS
+model_usage=N/A (no model call); official_SDK/HTTP/OAuth/conformance=NOT_EXECUTED

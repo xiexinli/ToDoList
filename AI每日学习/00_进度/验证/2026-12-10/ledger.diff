@@ -1,0 +1,31 @@
+--- before-12-10
++++ after-12-10
+@@ -47,6 +47,7 @@
+ | 2026-12-07 | 03_FDE与Agent · M1-04 | 多智能体协同与 Handoff 契约 | 03_FDE与Agent/2026-12-07-多智能体协同与Handoff契约.md | 待填 |
+ | 2026-12-08 | 03_FDE与Agent · M2-01 | FastAPI 异步工程骨架与 Pydantic 数据契约 | 03_FDE与Agent/2026-12-08-FastAPI异步工程骨架与Pydantic数据契约.md | 待填 |
+ | 2026-12-09 | 03_FDE与Agent · M2-02 | SSE 流式输出接口与客户端联调契约 | 03_FDE与Agent/2026-12-09-SSE流式输出接口与客户端联调契约.md | 待填 |
++| 2026-12-10 | 03_FDE与Agent · M2-03 | 混合检索与文档解析管道 | 03_FDE与Agent/2026-12-10-混合检索与文档解析管道.md | 待填 |
+ 
+ 
+ > 欠产与补写记录：2026-10-31 ~ 2026-11-04 因「本机终端审批超时」连续 6 天未落盘；2026-11-05 17:32 用户在 DHwork 权限设置中放行无人值守终端审批后，上述 5 天材料与 2026-W44 周总结已统一补全。
+@@ -113,7 +114,7 @@
+ - [x] 轨道 3 · M1-05（周六微实战）：把本地笔记/工具库接成可用 MCP + Skill 小工作流（2026-12-05材料已产出；8项确定性Host工作流测试OK，真实stdio引用链路；模型自主路由/技能注册未测；复述待填）
+ - [x] 轨道 3 · M2-01：FastAPI 异步工程骨架与 Pydantic 数据契约（服务端工程起步）（2026-12-08材料已产出；独立venv真实FastAPI/Pydantic，13项TestClient与Uvicorn loopback HTTP通过；确定性分析器非LLM，复述待填）
+ - [x] 轨道 3 · M2-02：SSE 流式输出接口与客户端（Android / 前端）端到端联调契约（2026-12-10补齐12-09材料；昨日真实Uvicorn loopback Python5项+Node23项通过，测试退出0；真实模型/浏览器/Android/公网/重放未测，复述待填）
+-- [ ] 轨道 3 · M2-03：混合检索与真实文档解析管道（PDF/Markdown/表格清洗、SQLite FTS5 + 向量检索）
++- [x] 轨道 3 · M2-03：混合检索与真实文档解析管道（PDF/Markdown/表格清洗、SQLite FTS5 + 向量检索）（2026-12-10材料已产出；标准库真实SQLite FTS5+合成Markdown/CSV清洗与确定性演示向量，/tmp 16项测试与demo退出0；PDF依赖缺失/真实embedding/LLM未执行，复述待填）
+ - [ ] 轨道 3 · M2-04：状态持久化、多租户隔离与 API Key / JWT 权限鉴权
+ - [ ] 轨道 3 · M2-05：长耗时 AI 任务异步队列与断线恢复（Async Job + Polling/Webhook）
+ - [ ] 轨道 3 · M2-06（周六微实战）：搭建带 SSE + 本地混合检索的 FastAPI 迷你 AI 服务
+@@ -403,6 +404,11 @@
+ | 2026-12-09 | Post-quantum SSH on the Hub | https://huggingface.co/blog/ssh-post-quantum |
+ | 2026-12-09 | Anthropic Forward Deployed Engineer（美国） | https://job-boards.greenhouse.io/anthropic/jobs/5302966008 |
+ 
++| 2026-12-10 | SQLite FTS5 Extension | https://www.sqlite.org/fts5.html |
++| 2026-12-10 | Elastic Reciprocal rank fusion | https://www.elastic.co/docs/reference/elasticsearch/rest-apis/reciprocal-rank-fusion |
++| 2026-12-10 | OpenAI × Mazda：Astra与汽车设计仿真 | https://openai.com/index/mazda-openai-automotive-design-astra/ |
++| 2026-12-10 | Anthropic Applied AI Architect（东京） | https://job-boards.greenhouse.io/anthropic/jobs/5076109008 |
++
+ ## 周总结
+ | 周次 | 覆盖日期 | 文件 |
+ |---|---|---|

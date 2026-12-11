@@ -1,0 +1,32 @@
+{
+  "done": {
+    "status": "DONE",
+    "inputs_version": "v1",
+    "accepted": [
+      "poc-contract",
+      "poc-security"
+    ],
+    "artifacts": [
+      "contract.json",
+      "security.json"
+    ],
+    "pending": []
+  },
+  "partial": {
+    "status": "PARTIAL",
+    "inputs_version": "v1",
+    "accepted": [
+      "poc-contract"
+    ],
+    "artifacts": [
+      "contract.json"
+    ],
+    "pending": [
+      "业务方须确认鉴权要求，不能发布公开接口"
+    ]
+  },
+  "done_artifacts_exist": true,
+  "partial_artifacts_exist": true,
+  "five_rejections": true,
+  "strict_boolean_negative_case": true
+}

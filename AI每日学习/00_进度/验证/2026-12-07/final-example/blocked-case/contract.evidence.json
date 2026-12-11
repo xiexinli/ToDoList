@@ -1,0 +1,12 @@
+{
+  "task_id": "poc-contract",
+  "version": "v1",
+  "artifact": "contract.json",
+  "observed": {
+    "endpoint": "/v1/poc/tasks",
+    "request_fields": [
+      "tenant_id",
+      "question"
+    ]
+  }
+}

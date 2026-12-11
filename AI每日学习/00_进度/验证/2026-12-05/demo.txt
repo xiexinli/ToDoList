@@ -1,0 +1,9 @@
+仅发现: NOT_ACTIVATED
+显式激活: BRIEF_READY
+# Agent交付
+要点: MCP连接受控工具。 / 先检索，再读取引用。 / 输出附URI，不虚构结论。
+引用: note:///agent.md
+真实RPC顺序: initialize → tools/list → tools/call → resources/list → resources/read → tools/call
+0命中: NOT_FOUND
+错误参数: FAILED
+usage=不适用；模型自主路由/真实Host技能注册/HTTP未执行

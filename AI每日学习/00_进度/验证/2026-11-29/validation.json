@@ -1,0 +1,96 @@
+{
+  "status": "PARTIAL",
+  "owner": "日材料/周总结/台账唯一产出者；非独立主验收",
+  "observed_at": "2026-11-29T08:08:29.144898+08:00",
+  "checks": {
+    "unique_daily": true,
+    "title": true,
+    "template_0_to_5": true,
+    "recap_blank": true,
+    "inline_code_matches": true,
+    "inline_output_matches": true,
+    "120min": true,
+    "dynamic_limits": true,
+    "all_canonical_registered": true,
+    "teaching_first_date_preserved": true,
+    "ledger_four_updates": true,
+    "old_lines_retained": true,
+    "old_files_unchanged_except_ledger": true,
+    "week_seven_source_hashes": true,
+    "week_main_six_hashes": true,
+    "week_boundaries": true,
+    "draft_not_sent": true,
+    "host_test_flight.py": true,
+    "host_demo.py": true,
+    "four_http200": false,
+    "final_demo_equal": true,
+    "weekly_script_23": true,
+    "weekly_script_24": true,
+    "weekly_script_25": true,
+    "weekly_script_26": true,
+    "weekly_script_27": true,
+    "weekly_script_28": true,
+    "weekly_script_29": true
+  },
+  "changed_old_files": [],
+  "artifacts": {
+    "02_AndroidAI/2026-11-29-端云对账的短临界区与在途占位：查询移出锁后怎样防重入（续）.md": "2b6191fd0a2ebcba4b944d70a8421cddd74c1a742f94869f05f5e620396462f8",
+    "04_周总结/2026-W48.md": "c70834a1e17db71125fad0a02a570a14353369ff886b932aa780214a89454f51",
+    "00_进度/进度.md": "81c2afaa06738cccde328668075aeed8cef23b61f8d3c372086ef2c89da6d606",
+    "00_进度/验证/2026-11-29/flight_host.py": "1568b569c2dd585bc97c986cd91b6d6877fcec1980b793eb9b77659b9673b0c5",
+    "00_进度/验证/2026-11-29/test_flight.py": "942066c3a828229932c6805facfd4b2f8e3620bcf511951f6ad516a6600d27a5",
+    "00_进度/验证/2026-11-29/sources.json": "8b9f3e6a3e422d2c572dfb196ae81de36c0a638fe50c5d4d0cf10c7c82d41fab",
+    "00_进度/验证/2026-11-29/week-sources.json": "7cb6f45137b8f15ba0b80c6f0aa64293f516747e1f54db60a67791b924bea910",
+    "00_进度/验证/2026-11-29/ledger.diff": "9470439aef6e983a49a64a98cacab8e218292ecf7946f2e454cfbafef3d3f724"
+  },
+  "host_runs": [
+    {
+      "command": "python3 test_flight.py",
+      "cwd": "/Users/alion/DemoProjects/ToDoList/AI每日学习/00_进度/验证/2026-11-29",
+      "exit": 0,
+      "output": "final-host-tests.txt"
+    },
+    {
+      "command": "python3 demo.py",
+      "cwd": "/Users/alion/DemoProjects/ToDoList/AI每日学习/00_进度/验证/2026-11-29",
+      "exit": 0,
+      "output": "final-host-demo.txt"
+    }
+  ],
+  "http_samples": [
+    {
+      "id": "S01",
+      "canonical": "https://developers.googleblog.com/multi-turn-agentic-reinforcement-learning-with-tunix-and-gemma-4-on-google-tpus/",
+      "curl_exit": 28,
+      "http": "200"
+    },
+    {
+      "id": "S02",
+      "canonical": "https://careers.tencent.com/tencentcareer/api/post/ByPostId?postId=2110978736655613952",
+      "curl_exit": 0,
+      "http": "200"
+    },
+    {
+      "id": "S03",
+      "canonical": "https://careers.tencent.com/jobdesc.html?postId=2110978736655613952",
+      "curl_exit": 0,
+      "http": "200"
+    },
+    {
+      "id": "S04",
+      "canonical": "https://docs.python.org/3.9/library/threading.html",
+      "curl_exit": 0,
+      "http": "200"
+    }
+  ],
+  "summary": "not_sent",
+  "main_acceptance": "PENDING",
+  "not_executed": [
+    "Android/Kotlin/Compose/设备",
+    "真实后端查询/授权来源/签名/终结/释放/取消",
+    "模型调用/Token usage",
+    "跨实例/跨进程协调及exactly-once",
+    "硬件掉电/生产网络超时活性恢复",
+    "11-18/20/21历史完整验收与旧代码修复"
+  ]
+}

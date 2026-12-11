@@ -1,0 +1,12 @@
+{
+  "deleted_current_run_tmp": "/tmp/ai-handoff-20261207.GI2tPG",
+  "reproduction_source": "handoff_demo.py",
+  "minimal_business_evidence": [
+    "spec.json",
+    "envelopes.json",
+    "report.json",
+    "partial_report.json"
+  ],
+  "historical_files_removed": false,
+  "message_sent": false
+}

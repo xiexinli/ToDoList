@@ -1,0 +1,13 @@
+test_checkpoint_types_and_boolean_budget_rejected (__main__.ContextTests) ... ok
+test_inputs_unchanged_and_explicit_selection (__main__.ContextTests) ... ok
+test_internal_symlink_reference_also_rejected (__main__.ContextTests) ... ok
+test_mandatory_over_budget_fails_without_truncation (__main__.ContextTests) ... ok
+test_metadata_length_limit (__main__.ContextTests) ... ok
+test_missing_source_and_unknown_skill_fail (__main__.ContextTests) ... ok
+test_progressive_loading_and_budget (__main__.ContextTests) ... ok
+test_traversal_and_external_symlink_fail (__main__.ContextTests) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.051s
+
+OK

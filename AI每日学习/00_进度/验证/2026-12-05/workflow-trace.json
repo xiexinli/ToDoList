@@ -1,0 +1,221 @@
+{
+  "status": "BRIEF_READY",
+  "items": [
+    {
+      "title": "# Agent交付",
+      "points": [
+        "MCP连接受控工具。",
+        "先检索，再读取引用。",
+        "输出附URI，不虚构结论。"
+      ],
+      "citation": "note:///agent.md"
+    }
+  ],
+  "trace": [
+    {
+      "request": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "method": "initialize",
+        "params": {
+          "protocolVersion": "2025-11-25",
+          "capabilities": {},
+          "clientInfo": {
+            "name": "note-brief-host",
+            "version": "0.1.0"
+          }
+        }
+      },
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "result": {
+          "protocolVersion": "2025-11-25",
+          "capabilities": {
+            "tools": {},
+            "resources": {}
+          },
+          "serverInfo": {
+            "name": "fixture-notes",
+            "version": "0.1.0"
+          }
+        }
+      }
+    },
+    {
+      "request": {
+        "jsonrpc": "2.0",
+        "id": 2,
+        "method": "tools/list",
+        "params": {}
+      },
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 2,
+        "result": {
+          "tools": [
+            {
+              "name": "search_notes",
+              "description": "在白名单 Markdown 中按字面关键词检索",
+              "inputSchema": {
+                "type": "object",
+                "properties": {
+                  "query": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 80
+                  },
+                  "limit": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 5,
+                    "default": 3
+                  }
+                },
+                "required": [
+                  "query"
+                ],
+                "additionalProperties": false
+              }
+            },
+            {
+              "name": "summarize_note",
+              "description": "抽取标题与前三条非空正文；不是模型摘要",
+              "inputSchema": {
+                "type": "object",
+                "properties": {
+                  "uri": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "uri"
+                ],
+                "additionalProperties": false
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "request": {
+        "jsonrpc": "2.0",
+        "id": 3,
+        "method": "tools/call",
+        "params": {
+          "name": "search_notes",
+          "arguments": {
+            "query": "MCP",
+            "limit": 2
+          }
+        }
+      },
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 3,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"matches\": [{\"uri\": \"note:///agent.md\", \"title\": \"agent\", \"excerpt\": \"MCP连接受控工具。\"}]}"
+            }
+          ],
+          "structuredContent": {
+            "matches": [
+              {
+                "uri": "note:///agent.md",
+                "title": "agent",
+                "excerpt": "MCP连接受控工具。"
+              }
+            ]
+          },
+          "isError": false
+        }
+      }
+    },
+    {
+      "request": {
+        "jsonrpc": "2.0",
+        "id": 4,
+        "method": "resources/list",
+        "params": {}
+      },
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 4,
+        "result": {
+          "resources": [
+            {
+              "uri": "note:///agent.md",
+              "name": "agent.md",
+              "mimeType": "text/markdown"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "request": {
+        "jsonrpc": "2.0",
+        "id": 5,
+        "method": "resources/read",
+        "params": {
+          "uri": "note:///agent.md"
+        }
+      },
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 5,
+        "result": {
+          "contents": [
+            {
+              "uri": "note:///agent.md",
+              "mimeType": "text/markdown",
+              "text": "# Agent交付\nMCP连接受控工具。\n先检索，再读取引用。\n输出附URI，不虚构结论。\n"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "request": {
+        "jsonrpc": "2.0",
+        "id": 6,
+        "method": "tools/call",
+        "params": {
+          "name": "summarize_note",
+          "arguments": {
+            "uri": "note:///agent.md"
+          }
+        }
+      },
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 6,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"uri\": \"note:///agent.md\", \"title\": \"# Agent交付\", \"summary\": [\"MCP连接受控工具。\", \"先检索，再读取引用。\", \"输出附URI，不虚构结论。\"], \"method\": \"extractive\"}"
+            }
+          ],
+          "structuredContent": {
+            "uri": "note:///agent.md",
+            "title": "# Agent交付",
+            "summary": [
+              "MCP连接受控工具。",
+              "先检索，再读取引用。",
+              "输出附URI，不虚构结论。"
+            ],
+            "method": "extractive"
+          },
+          "isError": false
+        }
+      }
+    }
+  ],
+  "execution": "deterministic",
+  "skill_instructions_loaded": true
+}

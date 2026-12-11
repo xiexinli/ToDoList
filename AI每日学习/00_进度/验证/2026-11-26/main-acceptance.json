@@ -1,0 +1,80 @@
+{
+  "material": "/Users/alion/DemoProjects/ToDoList/AI每日学习/02_AndroidAI/2026-11-26-端云对账的待确认状态UI：有界查询如何向用户解释（续）.md",
+  "material_sha256": "e16682a9aa0241940b7c5fd33b6a183617a2602713c1ec569e8c484d0d46ef7c",
+  "bytes": 19033,
+  "lines": 204,
+  "template": {
+    "0": true,
+    "1": true,
+    "2": true,
+    "3": true,
+    "4": true,
+    "5": true
+  },
+  "recap_blank": true,
+  "ledger": {
+    "已完成主题": true,
+    "本周计划": true,
+    "动态链接去重表": true
+  },
+  "all_urls_registered": true,
+  "inline_code_matches": true,
+  "test_ui.py": {
+    "exit": 0,
+    "level": "EXECUTED_HOST 主agent独立重跑"
+  },
+  "ui_host.py": {
+    "exit": 0,
+    "level": "EXECUTED_HOST 主agent独立重跑"
+  },
+  "http_samples": [
+    {
+      "id": "S01",
+      "url": "https://developers.googleblog.com/how-to-securely-connect-internal-cloud-run-mcp-servers-to-gemini-enterprise/",
+      "http": "200",
+      "curl_exit": 0
+    },
+    {
+      "id": "S02",
+      "url": "https://careers.tencent.com/tencentcareer/api/post/ByPostId?postId=2102397717010624512",
+      "http": "200",
+      "curl_exit": 0
+    },
+    {
+      "id": "S03",
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2102397717010624512",
+      "http": "200",
+      "curl_exit": 0
+    },
+    {
+      "id": "S04",
+      "url": "https://developer.android.com/develop/ui/compose/accessibility/semantics",
+      "http": "200",
+      "curl_exit": 0
+    }
+  ],
+  "unique_material": true,
+  "old_files_check": {
+    "count": 282,
+    "changed": []
+  },
+  "observed_at": "2026-11-26T08:06:57.377580+08:00",
+  "status": "DONE",
+  "feishu": {
+    "submission": "ok",
+    "message_id": "om_x100b7f43ce3e8ca8dde6d6d8538d3e7",
+    "bot": "organization",
+    "chat": "me",
+    "readback_exit": 0,
+    "message_found": true,
+    "not_a_read_receipt": true
+  },
+  "not_executed": [
+    "模型调用/usage",
+    "真实业务查询与回执认证/终结/释放",
+    "预算账本服务层接线",
+    "Android/Compose编译与设备/TalkBack",
+    "并发/跨进程验证",
+    "11-20/21历史缺口复核"
+  ]
+}

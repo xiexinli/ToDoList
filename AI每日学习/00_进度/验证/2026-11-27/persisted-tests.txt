@@ -1,0 +1,17 @@
+test_01_render_and_construct_never_query (__main__.IntentTests) ... ok
+test_02_commit_visible_before_query (__main__.IntentTests) ... ok
+test_03_storage_unavailable_or_missing (__main__.IntentTests) ... ok
+test_04_full_identity_rechecked (__main__.IntentTests) ... ok
+test_05_scope_or_contract_revoked_after_render (__main__.IntentTests) ... ok
+test_06_current_budget_not_displayed_budget (__main__.IntentTests) ... ok
+test_07_current_inflight_after_render (__main__.IntentTests) ... ok
+test_08_version_optional_not_authorization (__main__.IntentTests) ... ok
+test_09_event_replay_consumed_only_in_process (__main__.IntentTests) ... ok
+test_10_double_click_synchronous_reentry (__main__.IntentTests) ... ok
+test_11_failed_query_no_refund_failed_take_no_query (__main__.IntentTests) ... ok
+test_12_terminal_requires_old_verifier_and_finish (__main__.IntentTests) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.034s
+
+OK

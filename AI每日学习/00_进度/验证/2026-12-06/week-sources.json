@@ -1,0 +1,63 @@
+[
+  {
+    "day": "2026-11-30",
+    "path": "/Users/alion/DemoProjects/ToDoList/AI每日学习/02_AndroidAI/2026-11-30-端云对账的在途状态投影：短锁flight怎样交回UI（续）.md",
+    "sha256": "1d23fbad604659acd5df856d21037e8329ef7254c6b7415b6a227a576224233d",
+    "heading": "# 2026-11-30（周一）· 端云对账的在途状态投影：短锁flight怎样交回UI（续）",
+    "acceptance": "/Users/alion/DemoProjects/ToDoList/AI每日学习/00_进度/验证/2026-11-30/main-acceptance.json",
+    "acceptance_sha256": "3b12fa84c3958e4313a3345fa26833391c3b6f9b6c31e0b25daa01062e82d032",
+    "scope": "已读历史主验收；不重跑旧代码"
+  },
+  {
+    "day": "2026-12-01",
+    "path": "/Users/alion/DemoProjects/ToDoList/AI每日学习/02_AndroidAI/2026-12-01-端云对账快照的发布顺序：旧Frame怎样避免覆盖新UI（续）.md",
+    "sha256": "5d826c705f7f8d5c6fd6a775f1ced2afc79dd9761ef12c2df6a3e9499a163bc3",
+    "heading": "# 2026-12-01（周二）· 端云对账快照的发布顺序：旧Frame怎样避免覆盖新UI（续）",
+    "acceptance": "/Users/alion/DemoProjects/ToDoList/AI每日学习/00_进度/验证/2026-12-01/main-acceptance.json",
+    "acceptance_sha256": "0610ae77a533fec934468e4a14840fb8c32a334640c4c0215925ad0a40957c1a",
+    "scope": "已读历史主验收；不重跑旧代码"
+  },
+  {
+    "day": "2026-12-02",
+    "path": "/Users/alion/DemoProjects/ToDoList/AI每日学习/02_AndroidAI/2026-12-02-端云快照发布的来源域切换：账号变化时怎样清掉旧展示（续）.md",
+    "sha256": "1dc707078f367f743f10e23f4fd4da2d7af31431c344ffbde85b5c950758aa05",
+    "heading": "# 2026-12-02（周三）· 端云快照发布的来源域切换：账号变化时怎样清掉旧展示（续）",
+    "acceptance": "/Users/alion/DemoProjects/ToDoList/AI每日学习/00_进度/验证/2026-12-02/main-acceptance.json",
+    "acceptance_sha256": "3ba5a1801124dfa4035444f8cdcb3b5c7461e69792fbfee55cb957c9215b03b1",
+    "scope": "已读历史主验收；不重跑旧代码"
+  },
+  {
+    "day": "2026-12-03",
+    "path": "/Users/alion/DemoProjects/ToDoList/AI每日学习/03_FDE与Agent/2026-12-03-MCP核心架构与协议边界.md",
+    "sha256": "c8e1e79e40aeaff2254c1d3a1201aeebd403149825aa3c3852e8d225cc13e01b",
+    "heading": "# 2026-12-03 · MCP 核心架构与协议边界",
+    "acceptance": "/Users/alion/DemoProjects/ToDoList/AI每日学习/00_进度/验证/2026-12-03/main-acceptance.json",
+    "acceptance_sha256": "d0db6fa74d556c6fd39bbed86e07e5a759df319021f903d045a4c17c0b4256c5",
+    "scope": "已读历史主验收；不重跑旧代码"
+  },
+  {
+    "day": "2026-12-04",
+    "path": "/Users/alion/DemoProjects/ToDoList/AI每日学习/03_FDE与Agent/2026-12-04-从零构建本地MCPServer.md",
+    "sha256": "90dd53092ed90e9ac45ea184dede6cf032efc6d74904ff8845ab218f68e974e0",
+    "heading": "# 2026-12-04（周五）· 从零构建本地 MCP Server：白名单笔记工具、资源与结构化错误",
+    "acceptance": "/Users/alion/DemoProjects/ToDoList/AI每日学习/00_进度/验证/2026-12-04/main-acceptance.json",
+    "acceptance_sha256": "01933ad62da0e06d947859faea6b47f836b3729b8b46202cb0865429957a8c4c",
+    "scope": "已读历史主验收；不重跑旧代码"
+  },
+  {
+    "day": "2026-12-05",
+    "path": "/Users/alion/DemoProjects/ToDoList/AI每日学习/03_FDE与Agent/2026-12-05-周六微实战MCP加Skill笔记引用简报.md",
+    "sha256": "ea6deff294c9c91d31bd3dd6b804c53c55ce5c1a7b3bb9c494b872b603d6528d",
+    "heading": "# 2026-12-05 · 周六微实战：MCP + Skill 笔记引用简报",
+    "acceptance": "/Users/alion/DemoProjects/ToDoList/AI每日学习/00_进度/验证/2026-12-05/main-acceptance.json",
+    "acceptance_sha256": "c364b024de0b4990d81fb2a0355b1ecec0c9a1f48980361beb93fd65f4ca4c65",
+    "scope": "已读历史主验收；不重跑旧代码"
+  },
+  {
+    "day": "2026-12-06",
+    "path": "/Users/alion/DemoProjects/ToDoList/AI每日学习/03_FDE与Agent/2026-12-06-AgentSkills与ContextEngineering.md",
+    "sha256": "df370b18e190d6c300d250cf11d31be88e38b7bceadf4d717fb801df04478546",
+    "heading": "# 2026-12-06 · Agent Skills 与 Context Engineering",
+    "scope": "今日产出自验；消息与最终交付由main-acceptance.json收尾记录"
+  }
+]

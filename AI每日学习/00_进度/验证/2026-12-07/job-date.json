@@ -1,0 +1,14 @@
+{
+  "id": 5423029008,
+  "title": "Forward Deployed Engineer",
+  "absolute_url": "https://job-boards.greenhouse.io/anthropic/jobs/5423029008",
+  "updated_at": "2026-12-01T13:29:50-05:00",
+  "date_provenance": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs?content=true",
+  "api_curl": {
+    "id": "jobs",
+    "url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs?content=true",
+    "exit_code": 0,
+    "http_and_effective": "200\nhttps://boards-api.greenhouse.io/v1/boards/anthropic/jobs?content=true",
+    "stderr": ""
+  }
+}

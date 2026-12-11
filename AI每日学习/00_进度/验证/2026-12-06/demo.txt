@@ -1,0 +1,5 @@
+发现：order-support, release-check
+选择：order-support；其他正文未加载：True
+预算报告：{"unit": "Unicode字符（非Token）", "used": 982, "budget": 1600, "mandatory": 854, "loaded": ["order-support/references/api.md"], "skipped": ["references/history.md"]}
+检查点保留任务/约束/事实来源/待确认：True
+低预算拒绝：必需上下文需要854字符，预算50；请缩小任务或提高预算，不能截断约束

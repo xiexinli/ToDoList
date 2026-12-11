@@ -1,0 +1,9 @@
+{
+  "command": [
+    "/usr/bin/python3",
+    "/Users/alion/DemoProjects/ToDoList/AI每日学习/00_进度/验证/2026-12-07/handoff_demo.py",
+    "/tmp/ai-handoff-20261207.GI2tPG/formal-output"
+  ],
+  "exit_code": 0,
+  "python": "3.9.6 (default, Oct 19 2026, 19:18:13) \n[Clang 21.0.0 (clang-2100.4.1.1)]"
+}

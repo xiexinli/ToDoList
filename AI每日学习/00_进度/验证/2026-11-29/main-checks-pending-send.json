@@ -1,0 +1,71 @@
+{
+  "observed_at": "2026-11-29T09:11:36.595601+08:00",
+  "material": "/Users/alion/DemoProjects/ToDoList/AI每日学习/02_AndroidAI/2026-11-29-端云对账的短临界区与在途占位：查询移出锁后怎样防重入（续）.md",
+  "material_sha256": "2b6191fd0a2ebcba4b944d70a8421cddd74c1a742f94869f05f5e620396462f8",
+  "bytes": 19733,
+  "lines": 227,
+  "weekly": {
+    "path": "/Users/alion/DemoProjects/ToDoList/AI每日学习/04_周总结/2026-W48.md",
+    "sha256": "c9cd9c17498724f1946ec9d245cbba8df48f90de0554c8af4f0e109a4e92ceef",
+    "source_days": 7,
+    "coverage": "11-23~11-29 seven actual materials",
+    "corrected_log_path": "11-26 tests.log",
+    "not_E2E": true
+  },
+  "template": {
+    "0": true,
+    "1": true,
+    "2": true,
+    "3": true,
+    "4": true,
+    "5": true
+  },
+  "recap_blank": true,
+  "ledger": {
+    "已完成主题": true,
+    "本周计划": true,
+    "动态链接去重表": true
+  },
+  "week_registered": true,
+  "unique_material": true,
+  "inline_code_matches": true,
+  "all_urls_registered": true,
+  "old_files_check": {
+    "count": 339,
+    "changed": [],
+    "ledger_diff_verified": true
+  },
+  "main_host_rerun": "12 methods OK, demo exit0, same suite five repetitions exit0 (main-host-output.txt)",
+  "http_samples": [
+    {
+      "id": "S01",
+      "url": "https://developers.googleblog.com/multi-turn-agentic-reinforcement-learning-with-tunix-and-gemma-4-on-google-tpus/",
+      "http": "200",
+      "curl_exit": 0,
+      "body_checked": true
+    },
+    {
+      "id": "S02",
+      "url": "https://careers.tencent.com/tencentcareer/api/post/ByPostId?postId=2110978736655613952",
+      "http": "200",
+      "curl_exit": 0,
+      "body_checked": true
+    },
+    {
+      "id": "S03",
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2110978736655613952",
+      "http": "200",
+      "curl_exit": 0,
+      "body_checked": true,
+      "note": "仅壳，事实依据S02"
+    },
+    {
+      "id": "S04",
+      "url": "https://docs.python.org/3.9/library/threading.html",
+      "http": "200",
+      "curl_exit": 0,
+      "body_checked": true
+    }
+  ],
+  "producer_call": "1800s timeout, actual daily/weekly/ledger found; main continued acceptance; no duplicate generation"
+}

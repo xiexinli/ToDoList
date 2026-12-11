@@ -1,0 +1,10 @@
+【飞书摘要草稿｜未发送｜仅主智能体验收后推送】
+2026-12-07｜轨道3 M1-04：多智能体协同与 Handoff 契约
+① 主调度定版本、目标与唯一写入者；独立任务并行，依赖任务先验收。
+② DONE 是声明：无证据、错版本、被篡改的产物必须拒绝。
+③ 幂等仅父进程内；安全 BLOCKED 时保留已完成产物，整体 PARTIAL。
+动态：Voice Code Bench 关注关键实体正确率，不能只看语音 WER（12-02）。
+https://huggingface.co/blog/voice-code-bench
+动手：加 timeout_seconds=30 并升级 v2，验证旧版本与错字段被拒绝。
+实跑：Python3.9标准库、两个确定性子进程；无真实模型，usage不适用。
+明日：M2-01 FastAPI 异步工程骨架与 Pydantic 数据契约。

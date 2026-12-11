@@ -1,0 +1,11 @@
+2026-11-30 · Android×AI第15讲（续）
+今日主题：短锁flight怎样可靠交回UI。
+①同一服务锁读取Current/flight，SQLite同一读事务读取旧账本与预算。
+②预算0、撤scope或旧版本仍在途；flight空+UNKNOWN仍待确认。
+③同身份终结依据+账本提交才CONFIRMED，Snapshot不授权query。
+Host：89行适配器，12项测试与demo退出0；模型usage/Android NOT_EXECUTED。
+值得看：Google跨数据中心训练的Streaming DiLoCo（11-19发布，今日观察）。
+https://developers.googleblog.com/distributed-llm-training-across-metros-streaming-diloco-in-maxtext/
+动手：在副本加撤scope→恢复同身份轨迹，断言version3/flight_version1仍QUERYING。
+笔记：02_AndroidAI/2026-11-30-端云对账的在途状态投影：短锁flight怎样交回UI（续）.md
+草稿未发送；待主独立验收后唯一提交。

@@ -1,0 +1,9 @@
+{
+  "command": [
+    "/usr/bin/python3",
+    "/tmp/ai-handoff-20261207.GI2tPG/handoff_demo.py",
+    "/tmp/ai-handoff-20261207.GI2tPG/demo-output"
+  ],
+  "exit_code": 0,
+  "python": "3.9.6 (default, Oct 19 2026, 19:18:13) \n[Clang 21.0.0 (clang-2100.4.1.1)]"
+}

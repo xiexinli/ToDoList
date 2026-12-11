@@ -1,0 +1,9 @@
+今日：从零构建本地 MCP Server（白名单笔记工具与资源）
+轨道 3 · M1-02 / FDE 跨系统工具连接
+① search_notes 检索 + Resources 原文引用，真实 stdio 子进程联通。
+② Schema/业务失败用 isError；结构坏请求用 JSON-RPC error。
+③ 白名单拒绝越界与符号链接；26 项检查通过，实际版本为 2025-11-25 历史子集。
+动态：MCP 官方两周年回顾确认 Skills over MCP 处于 beta（11-24）。
+https://blog.modelcontextprotocol.io/posts/mcp-turns-two/
+动手：新增 title_only 参数与 3 个测试，连接前端引用列表。
+明日：周六 MCP + Skill 微实战串联，不再续协议微专题。

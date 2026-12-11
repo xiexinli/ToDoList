@@ -1,0 +1,21 @@
+PASS 当日唯一主文件
+PASS 0至5标题及两小时
+PASS 复述空位
+PASS 笔记代码与实跑源码一致
+PASS 完成主题41讲且当天唯一
+PASS 队列唯一勾选及下一讲
+PASS 最小diff保留历史与人工内容
+PASS 全部4个外链正文与HTTP200
+PASS 动态限额及旧文日期
+PASS 台账新引用登记且去重
+PASS 未生成周总结
+PASS 摘要11行未发送
+PASS 正式源码13项TestClient
+PASS 正式源码loopback HTTP验证
+PASS 隔离环境依赖一致性
+PASS 真实导入版本核验
+PASS 主依赖版本与教学说明一致
+PASS 幂等复查无二次写入
+NOT_EXECUTED 真实LLM/数据库/Android-Web客户端/部署
+NOT_EXECUTED 飞书提交与主独立验收
+PASS 临时目录清理

@@ -1,0 +1,14 @@
+[
+  {
+    "command": "PYTHONDONTWRITEBYTECODE=1 python3 intent_host.py",
+    "cwd": "/tmp/ai-20261127-dqoh651g",
+    "exit_code": 0,
+    "output": "demo.txt"
+  },
+  {
+    "command": "PYTHONDONTWRITEBYTECODE=1 python3 test_intent.py",
+    "cwd": "/tmp/ai-20261127-dqoh651g",
+    "exit_code": 0,
+    "output": "tests.txt"
+  }
+]

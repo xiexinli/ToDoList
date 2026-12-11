@@ -1,0 +1,29 @@
+{
+  "observed_at": "2026-12-10T08:10:01.838794+08:00",
+  "results": [
+    {
+      "name": "tests",
+      "exit_code": 0,
+      "command": [
+        "/Library/Developer/CommandLineTools/usr/bin/python3",
+        "test_hybrid.py"
+      ],
+      "cwd": "/tmp/m2-03-evidence-di6o37nv"
+    },
+    {
+      "name": "demo",
+      "exit_code": 0,
+      "command": [
+        "/Library/Developer/CommandLineTools/usr/bin/python3",
+        "demo.py"
+      ],
+      "cwd": "/tmp/m2-03-evidence-di6o37nv"
+    }
+  ],
+  "pdf_dependency_pypdf_present": false,
+  "not_executed": [
+    "PDF/OCR/复杂Markdown AST/XLSX",
+    "真实embedding/LLM/业务语料",
+    "HTTP/Android/生产并发与租户鉴权"
+  ]
+}

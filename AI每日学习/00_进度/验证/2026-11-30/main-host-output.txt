@@ -1,0 +1,27 @@
+COMMAND python3 -B test_snapshot.py EXIT=0
+test_01_read_only_immutable_waiting (__main__.Tests) ... ok
+test_02_real_thread_zero_budget_querying_then_unknown (__main__.Tests) ... ok
+test_03_revoke_inflight_old_version_still_querying (__main__.Tests) ... ok
+test_04_confirm_requires_terminal_commit_and_same_proof (__main__.Tests) ... ok
+test_05_unknown_with_plausible_receipt_never_confirmed (__main__.Tests) ... ok
+test_06_finish_commit_failure_keeps_unknown (__main__.Tests) ... ok
+test_07_missing_db_and_busy_read_not_no_pending (__main__.Tests) ... ok
+test_08_missing_budget_not_zero_or_enabled (__main__.Tests) ... ok
+test_09_identity_mismatch_and_bad_terminal_proof (__main__.Tests) ... ok
+test_10_return_lock_timeout_keeps_flight (__main__.Tests) ... ok
+test_11_current_thread_connection_and_detached_frame (__main__.Tests) ... ok
+test_12_reliable_empty_and_hidden_do_not_query (__main__.Tests) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 1.354s
+
+OK
+
+COMMAND python3 -B demo.py EXIT=0
+调用前: WAITING | 待确认 | remaining=1 | version=1 | flight_version=-1 | enabled=True
+预算0但在途: QUERYING | 正在查询 | remaining=0 | version=1 | flight_version=1 | enabled=False
+撤scope仍在途: QUERYING | 正在查询 | remaining=0 | version=2 | flight_version=1 | enabled=False
+返回后UNKNOWN: WAITING | 查询未获批准 | remaining=0 | version=2 | flight_version=-1 | enabled=False
+账本: ('UNKNOWN', 1)
+环境: Python 3.9.6 SQLite 3.54.0
+usage=NOT_EXECUTED（无模型调用；仅Host查询桩）

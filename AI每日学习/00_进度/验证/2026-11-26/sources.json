@@ -1,0 +1,106 @@
+{
+  "sources": [
+    {
+      "id": "S01",
+      "type": "TOOL",
+      "url": "https://developers.googleblog.com/how-to-securely-connect-internal-cloud-run-mcp-servers-to-gemini-enterprise/",
+      "canonical": "https://developers.googleblog.com/how-to-securely-connect-internal-cloud-run-mcp-servers-to-gemini-enterprise/",
+      "http_status": 200,
+      "curl_exit": 0,
+      "observed_at": "2026-11-26T08:02:57.026158+08:00",
+      "source_date": "2026-11-20",
+      "read_status": "BODY_READ/SHELL_READ",
+      "title": "Google：内部Cloud Run MCP服务的安全连接",
+      "dedup": "首次引用；URL与PostId均未见台账",
+      "body_locator": "blog.html",
+      "body_sha256": "64836675b88c4da401e4a403e849a7c260f198b6c148da6aedeced51f35e5646",
+      "excerpt": "No public internet exposure (internal-only ingress): Enterprise security policies require internal MCP servers to block all public internet traffic and accept requests only from private Virtual Private Cloud (VPC) networks. When internal ingress is enabled on Cloud Run, default public calls from Gemini Enterprise are rejected at Google's edge with HTTP 404. Service and user authentication (Cloud Run IAM + OAuth 2.0): Production deployments require two independent identity checks on every tool call. Cloud Run IAM must verify that the network request originated from your authorized Gemini Enterprise instance, and your MCP application code must validate the signed-in human user's OAuth 2.0 access token before acting on their behalf. Shared VPC scale without DNS collisions: Large enterprises often run hundreds of Cloud Run services across a centralized Shared (Hub) VPC. Overriding the entire *.run.app domain in Private Cloud DNS for a single MCP server can hijack DNS resolution and break routing for other Cloud Run services across that network. Here is how you can solve all three challen",
+      "final_check": {
+        "id": "S01",
+        "url": "https://developers.googleblog.com/how-to-securely-connect-internal-cloud-run-mcp-servers-to-gemini-enterprise/",
+        "curl_exit": 0,
+        "http_status": "200",
+        "body_keyword": "internal-only ingress",
+        "body_verified": true
+      }
+    },
+    {
+      "id": "S02",
+      "type": "TOOL",
+      "url": "https://careers.tencent.com/tencentcareer/api/post/ByPostId?postId=2102397717010624512",
+      "canonical": "https://careers.tencent.com/tencentcareer/api/post/ByPostId?postId=2102397717010624512",
+      "http_status": 200,
+      "curl_exit": 0,
+      "observed_at": "2026-11-26T08:02:57.026425+08:00",
+      "source_date": "2026-10-20",
+      "read_status": "BODY_READ/SHELL_READ",
+      "title": "腾讯智能体-桌面端开发负责人-WorkBuddy正文",
+      "dedup": "首次引用；URL与PostId均未见台账",
+      "body_locator": "job.json",
+      "body_sha256": "c60fce5b38ae240525f7f13812c8779d185921ad25e156d5f8fab700a7c610cf",
+      "excerpt": "1.带领前端团队负责 WorkBuddy 桌面端（Electron）核心业务功能的设计与开发，基于现代 Web 技术栈将产品需求高质量落地为稳定、流畅的桌面端用户体验；\r\n2.负责前端业务的领域建模与架构抽象，将复杂产品诉求转化为清晰的前端分层、模块边界与可扩展的实现方案，保障代码可维护性；\r\n3.主导跨平台（Windows/macOS/Linux 及信创）前端功能的适配与兼容处理，保障各系统在 UI 渲染、交互体验上的一致性与完整性；\r\n4.与产品、设计、AI Agent 团队紧密协作，承接复杂业务场景（Agent 任务执行、本地文件操作、多任务并行）的前端状态管理与交互实现；\r\n5.持续优化桌面端前端性能（如首屏加载、渲染帧率、内存占用），打磨交互细节，提升用户在日常办公与开发场景下的使用流畅度；\r\n6.沉淀前端业务组件库与开发规范，推动跨团队前端能力复用，拉通桌面端前端技术标准与最佳实践。\n1.8年以上前端研发经验，3年以上前端团队管理经验；精通 TypeScript/JavaScript，深入掌握 React、Vue 等主流前端框架及其生态（状态管理、路由等）；\n2.具备丰富的 Electron 或大型单页应用（SPA）开发经验，熟悉 Electron 主进程与渲染进程通信机制；有 Windows/macOS/Linux 及信创（统信 UOS、麒麟等）跨平台桌面 Web 应用开发经验者优先；\n3.具备良好的前端架构思维与抽象能力，熟悉前端工程化体系（Webpack/Vite 等构建工具、CI/CD、代码质量管控），能将复杂产品需求拆解为清晰、可扩展的前端实现方案；\n4.有移动端 H5、小程序或跨端框架（React /Flutter 等）开发背景者优先，跨端经验可平移至桌面端架构设计与业务实现；\n5.具备突出的问题定位与攻坚能力，面对前端疑难缺陷（如渲染性能瓶颈、内存泄漏、跨进程通信异常）能深入根因、跨层排查并推动彻底解决。",
+      "final_check": {
+        "id": "S02",
+        "url": "https://careers.tencent.com/tencentcareer/api/post/ByPostId?postId=2102397717010624512",
+        "curl_exit": 0,
+        "http_status": "200",
+        "body_keyword": "前端状态管理",
+        "body_verified": true
+      }
+    },
+    {
+      "id": "S03",
+      "type": "TOOL",
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2102397717010624512",
+      "canonical": "https://careers.tencent.com/jobdesc.html?postId=2102397717010624512",
+      "http_status": 200,
+      "curl_exit": 0,
+      "observed_at": "2026-11-26T08:02:57.026488+08:00",
+      "source_date": "发布日期未提供，待核实",
+      "read_status": "SHELL_READ（HTTP200仅HTML壳；岗位事实依据S02）",
+      "title": "腾讯WorkBuddy桌面端岗位页面",
+      "dedup": "首次引用；URL与PostId均未见台账",
+      "body_locator": "job.html",
+      "body_sha256": "b4567851b9ee8f1a2b94131eb80f7af3a888454cffadb65554bb8215dfbb0de0",
+      "excerpt": "岗位详情 | 腾讯招聘",
+      "final_check": {
+        "id": "S03",
+        "url": "https://careers.tencent.com/jobdesc.html?postId=2102397717010624512",
+        "curl_exit": 0,
+        "http_status": "200",
+        "body_keyword": "腾讯招聘",
+        "body_verified": true
+      }
+    },
+    {
+      "id": "S04",
+      "type": "TOOL",
+      "url": "https://developer.android.com/develop/ui/compose/accessibility/semantics",
+      "canonical": "https://developer.android.com/develop/ui/compose/accessibility/semantics",
+      "http_status": 200,
+      "curl_exit": 0,
+      "observed_at": "2026-11-26T08:02:57.026548+08:00",
+      "source_date": "原发布日期未提供，待核实",
+      "read_status": "BODY_READ/SHELL_READ",
+      "title": "Android Compose语义与状态说明",
+      "dedup": "首次引用；URL与PostId均未见台账",
+      "body_locator": "semantics.html",
+      "body_sha256": "cd76db9a56e6e2ed4200763c9c1d8d1124db2b28e2b690c05430dbc33ebfffe8",
+      "excerpt": "State description A composable can define a stateDescription for semantics which the Android framework uses to read out the state that the composable is in. For example, a toggleable composable can be in either a \"checked\" or an \"unchecked\" state. In some cases, you might want to override the default state description labels that Compose uses. You can do so by explicitly specifying the state description labels before defining a composable as toggleable: @Composable private fun TopicItem ( itemTitle : String , selected : Boolean , onToggle : () - > Unit ) { val stateSubscribed = stringResource ( R . string . subscribed ) val stateNotSubscribed = stringResource ( R . string . not_subscribed ) Row ( modifier = Modifier . semantics { // Set any explicit semantic properties stateDescription = if ( selected ) stateSubscribed else stateNotSubscribed } . toggleable ( value = selected , onValueChange = { onToggle () } ) ) { /* ... */ } } AccessibilitySnippets . kt Custom actions Custom actions can be used for more complex touchscreen gestures, like swipe to dismiss or drag and drop, as these ",
+      "final_check": {
+        "id": "S04",
+        "url": "https://developer.android.com/develop/ui/compose/accessibility/semantics",
+        "curl_exit": 0,
+        "http_status": "200",
+        "body_keyword": "stateDescription",
+        "body_verified": true
+      },
+      "page_last_updated": "2026-11-10 UTC（原发布日期未提供）"
+    }
+  ],
+  "discovery": {
+    "feed": "HTTP200；RSS标题与链接配对发现S01，正文日期以文章datePublished为准",
+    "jobs": "HTTP200；Query仅发现，职责要求以ByPostId正文为准"
+  },
+  "facts_vs_observations": "事实仅取小摘录；学习迁移判断与建议在材料中标为观察。"
+}

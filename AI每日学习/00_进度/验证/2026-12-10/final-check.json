@@ -1,0 +1,48 @@
+{
+  "status": "DONE",
+  "version": "v1-2026-12-10",
+  "observed_at": "2026-12-10T08:08:50.153189+08:00",
+  "document_checks": [
+    {
+      "date": "2026-12-09",
+      "path": "/Users/alion/DemoProjects/ToDoList/AI每日学习/03_FDE与Agent/2026-12-09-SSE流式输出接口与客户端联调契约.md",
+      "status": "PASS",
+      "main_files": 1,
+      "headings": "0-5",
+      "recap_blank": true,
+      "ledger": "完成主题/队列勾选/链接4条",
+      "source_snapshot": {
+        "app.py": "b2d8ad1eb8505840e4485c5d01b27defc3c8066dbe502b920305427a00754043",
+        "client.mjs": "e6b5c4dc45aa96ff82b5f398e52155fa2a09b8da4d878929d9deb3f8ef8fab78"
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "path": "/Users/alion/DemoProjects/ToDoList/AI每日学习/03_FDE与Agent/2026-12-10-混合检索与文档解析管道.md",
+      "status": "PASS",
+      "main_files": 1,
+      "headings": "0-5",
+      "recap_blank": true,
+      "ledger": "完成主题/队列勾选/链接4条",
+      "source_snapshot": {
+        "hybrid.py": "e16fff9e642a5db887fd2a39012b5b9b690b3e763de2d124e704abb57ad96334",
+        "demo.py": "64fbad841c2e89b2435ba63f754620db76b1320a0ec1a2e19fd275094c177caf"
+      }
+    }
+  ],
+  "links": "final-link-checks.json",
+  "tests": "16项PASS；tests/demo退出0，见run-results.json",
+  "12-09_tests": "复用昨日主实测Python5+Node23，均退出0；Uvicorn SIGTERM回收-15已reaped",
+  "document_repair": "初检嵌套围栏退出1，改四反引号；后续简易围栏计数误报（Python1/整批shell0）已改完整围栏解析，终检0；教学代码未变",
+  "summary_path": "/Users/alion/DemoProjects/ToDoList/AI每日学习/00_进度/验证/2026-12-10/today-summary-pending.txt",
+  "summary_lines": 9,
+  "feishu_sent": false,
+  "not_executed": [
+    "PDF/OCR/复杂Markdown AST/XLSX",
+    "真实embedding/LLM/业务语料",
+    "HTTP/Android/生产并发与租户鉴权"
+  ],
+  "no_credentials_read": true,
+  "no_real_model_called": true,
+  "weekly_summary": "周四未创建/未读取旧周总结"
+}

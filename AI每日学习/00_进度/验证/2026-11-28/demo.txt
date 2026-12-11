@@ -1,0 +1,7 @@
+并发B: Decision(admitted=False, reason='门禁忙，本意图未执行')
+在途撤权: Decision(admitted=False, reason='门禁忙，状态更新未应用')
+线程A: Decision(admitted=True, reason='待确认：状态或证据不充分')
+结束后撤权: Decision(admitted=True, reason='本地状态更新已应用')
+再次查询: Decision(admitted=False, reason='当前契约或scope未批准')
+账本: ('UNKNOWN', 1)
+usage=NOT_EXECUTED（无模型调用；只测Host线程和本地查询桩）

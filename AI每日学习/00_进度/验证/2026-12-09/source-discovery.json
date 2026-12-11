@@ -1,0 +1,30 @@
+[
+  {
+    "id": "sse-standard",
+    "url": "https://html.spec.whatwg.org/multipage/server-sent-events.html",
+    "curl_exit": 0,
+    "http_result": "200 https://html.spec.whatwg.org/multipage/server-sent-events.html",
+    "stderr": ""
+  },
+  {
+    "id": "mdn",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/API/Server-sent_events/Using_server-sent_events",
+    "curl_exit": 0,
+    "http_result": "200 https://developer.mozilla.org/en-US/docs/Web/API/Server-sent_events/Using_server-sent_events",
+    "stderr": ""
+  },
+  {
+    "id": "streaming",
+    "url": "https://www.starlette.io/responses/",
+    "curl_exit": 6,
+    "http_result": "000 https://www.starlette.io/responses/",
+    "stderr": ""
+  },
+  {
+    "id": "job-board",
+    "url": "https://job-boards.greenhouse.io/anthropic",
+    "curl_exit": 0,
+    "http_result": "200 https://job-boards.greenhouse.io/anthropic",
+    "stderr": ""
+  }
+]

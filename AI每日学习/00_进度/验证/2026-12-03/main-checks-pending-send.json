@@ -1,0 +1,63 @@
+{
+  "material": "/Users/alion/DemoProjects/ToDoList/AI每日学习/03_FDE与Agent/2026-12-03-MCP核心架构与协议边界.md",
+  "material_sha256": "c8e1e79e40aeaff2254c1d3a1201aeebd403149825aa3c3852e8d225cc13e01b",
+  "producer": "主agent接管，非独立评审",
+  "protocol_version": "2026-07-28",
+  "unique_material": true,
+  "template": {
+    "0": true,
+    "1": true,
+    "2": true,
+    "3": true,
+    "4": true,
+    "5": true
+  },
+  "recap_blank": true,
+  "ledger": {
+    "已完成主题": true,
+    "待学队列勾选": true,
+    "动态链接去重表": true
+  },
+  "inline_code_matches": true,
+  "ledger_diff_verified": true,
+  "stdio_rerun": {
+    "exit": 0,
+    "request_cases": 13,
+    "malformed_json_case": 1,
+    "notification_responses": 0,
+    "fresh_process_direct_call": "PASS",
+    "level": "实际子进程stdio交互，有限教学子集，非SDK或全协议符合性"
+  },
+  "http_samples": [
+    {
+      "id": "lifecycle-current",
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/versioning",
+      "http": "200",
+      "curl_exit": 0,
+      "body_checked": true
+    },
+    {
+      "id": "transports-current",
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/transports",
+      "http": "200",
+      "curl_exit": 0,
+      "body_checked": true
+    },
+    {
+      "id": "news",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "http": "200",
+      "curl_exit": 0,
+      "body_checked": true
+    },
+    {
+      "id": "job-api",
+      "url": "https://careers.tencent.com/tencentcareer/api/post/ByPostId?postId=2125924774877245440",
+      "http": "200",
+      "curl_exit": 0,
+      "body_checked": true
+    }
+  ],
+  "observed_at": "2026-12-03T14:06:00.287572+08:00",
+  "feishu": "NOT_SENT"
+}

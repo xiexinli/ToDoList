@@ -1,0 +1,7 @@
+调用前: WAITING | 待确认 | remaining=1 | version=1 | flight_version=-1 | enabled=True
+预算0但在途: QUERYING | 正在查询 | remaining=0 | version=1 | flight_version=1 | enabled=False
+撤scope仍在途: QUERYING | 正在查询 | remaining=0 | version=2 | flight_version=1 | enabled=False
+返回后UNKNOWN: WAITING | 查询未获批准 | remaining=0 | version=2 | flight_version=-1 | enabled=False
+账本: ('UNKNOWN', 1)
+环境: Python 3.9.6 SQLite 3.54.0
+usage=NOT_EXECUTED（无模型调用；仅Host查询桩）

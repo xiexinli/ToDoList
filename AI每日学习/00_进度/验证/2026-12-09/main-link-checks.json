@@ -1,0 +1,42 @@
+[
+  {
+    "id": "sse-standard",
+    "url": "https://html.spec.whatwg.org/multipage/server-sent-events.html",
+    "curl_exit": 0,
+    "http_result": "200 https://html.spec.whatwg.org/multipage/server-sent-events.html",
+    "observed_at": "2026-12-09T21:00:54.868693+08:00",
+    "read_status": "BODY_READ",
+    "title": "WHATWG Server-sent events",
+    "new_reference": true
+  },
+  {
+    "id": "fastapi",
+    "url": "https://fastapi.tiangolo.com/advanced/custom-response/",
+    "curl_exit": 0,
+    "http_result": "200 https://fastapi.tiangolo.com/advanced/custom-response/",
+    "observed_at": "2026-12-09T21:00:53.522336+08:00",
+    "read_status": "BODY_READ",
+    "title": "FastAPI StreamingResponse",
+    "new_reference": true
+  },
+  {
+    "id": "news",
+    "url": "https://huggingface.co/blog/ssh-post-quantum",
+    "curl_exit": 0,
+    "http_result": "200 https://huggingface.co/blog/ssh-post-quantum",
+    "observed_at": "2026-12-09T21:00:53.649824+08:00",
+    "read_status": "BODY_READ",
+    "title": "Post-quantum SSH on the Hub",
+    "new_reference": true
+  },
+  {
+    "id": "job",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5302966008",
+    "curl_exit": 0,
+    "http_result": "200 https://job-boards.greenhouse.io/anthropic/jobs/5302966008",
+    "observed_at": "2026-12-09T21:00:53.599833+08:00",
+    "read_status": "BODY_READ",
+    "title": "Anthropic Forward Deployed Engineer（美国）",
+    "new_reference": true
+  }
+]

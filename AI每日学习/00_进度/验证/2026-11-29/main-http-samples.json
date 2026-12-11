@@ -1,0 +1,31 @@
+[
+  {
+    "id": "S01",
+    "url": "https://developers.googleblog.com/multi-turn-agentic-reinforcement-learning-with-tunix-and-gemma-4-on-google-tpus/",
+    "http": "200",
+    "curl_exit": 0,
+    "body_checked": true
+  },
+  {
+    "id": "S02",
+    "url": "https://careers.tencent.com/tencentcareer/api/post/ByPostId?postId=2110978736655613952",
+    "http": "200",
+    "curl_exit": 0,
+    "body_checked": true
+  },
+  {
+    "id": "S03",
+    "url": "https://careers.tencent.com/jobdesc.html?postId=2110978736655613952",
+    "http": "200",
+    "curl_exit": 0,
+    "body_checked": true,
+    "note": "仅壳，事实依据S02"
+  },
+  {
+    "id": "S04",
+    "url": "https://docs.python.org/3.9/library/threading.html",
+    "http": "200",
+    "curl_exit": 0,
+    "body_checked": true
+  }
+]

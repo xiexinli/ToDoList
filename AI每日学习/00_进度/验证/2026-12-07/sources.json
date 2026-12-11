@@ -1,0 +1,86 @@
+[
+  {
+    "id": "sdk",
+    "url": "https://openai.github.io/openai-agents-python/handoffs/",
+    "exit_code": 0,
+    "http_and_effective": "200\nhttps://openai.github.io/openai-agents-python/handoffs/",
+    "stderr": "",
+    "title": "OpenAI Agents SDK Handoffs 文档",
+    "source_date": "页面未标发布日期；2026-12-07实读",
+    "observed_at": "2026-12-07",
+    "command": [
+      "curl",
+      "-sL",
+      "--max-time",
+      "25",
+      "-o",
+      "sdk.body",
+      "-w",
+      "%{http_code}\\n%{url_effective}",
+      "https://openai.github.io/openai-agents-python/handoffs/"
+    ]
+  },
+  {
+    "id": "research",
+    "url": "https://www.anthropic.com/research/multi-agent-research-system",
+    "exit_code": 0,
+    "http_and_effective": "200\nhttps://www.anthropic.com/research/multi-agent-research-system",
+    "stderr": "",
+    "title": "Anthropic 多智能体研究系统工程复盘",
+    "source_date": "2025-06-13",
+    "observed_at": "2026-12-07",
+    "command": [
+      "curl",
+      "-sL",
+      "--max-time",
+      "25",
+      "-o",
+      "research.body",
+      "-w",
+      "%{http_code}\\n%{url_effective}",
+      "https://www.anthropic.com/research/multi-agent-research-system"
+    ]
+  },
+  {
+    "id": "news",
+    "url": "https://huggingface.co/blog/voice-code-bench",
+    "exit_code": 0,
+    "http_and_effective": "200\nhttps://huggingface.co/blog/voice-code-bench",
+    "stderr": "",
+    "title": "Voice Code Bench 加入 Open ASR Leaderboard",
+    "source_date": "2026-12-02",
+    "observed_at": "2026-12-07",
+    "command": [
+      "curl",
+      "-sL",
+      "--max-time",
+      "25",
+      "-o",
+      "news.body",
+      "-w",
+      "%{http_code}\\n%{url_effective}",
+      "https://huggingface.co/blog/voice-code-bench"
+    ]
+  },
+  {
+    "id": "job",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5423029008",
+    "exit_code": 0,
+    "http_and_effective": "200\nhttps://job-boards.greenhouse.io/anthropic/jobs/5423029008",
+    "stderr": "",
+    "title": "Anthropic Forward Deployed Engineer（伦敦）",
+    "source_date": "API updated_at=2026-12-01T13:29:50-05:00；非发布日期",
+    "observed_at": "2026-12-07",
+    "command": [
+      "curl",
+      "-sL",
+      "--max-time",
+      "25",
+      "-o",
+      "job.body",
+      "-w",
+      "%{http_code}\\n%{url_effective}",
+      "https://job-boards.greenhouse.io/anthropic/jobs/5423029008"
+    ]
+  }
+]

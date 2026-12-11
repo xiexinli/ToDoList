@@ -1,0 +1,31 @@
+[
+  {
+    "id": "S01",
+    "url": "https://developers.googleblog.com/distributed-llm-training-across-metros-streaming-diloco-in-maxtext/",
+    "http": "200",
+    "curl_exit": 0,
+    "body_checked": true
+  },
+  {
+    "id": "S02",
+    "url": "https://careers.tencent.com/tencentcareer/api/post/ByPostId?postId=2095063817066299392",
+    "http": "200",
+    "curl_exit": 0,
+    "body_checked": true
+  },
+  {
+    "id": "S03",
+    "url": "https://careers.tencent.com/jobdesc.html?postId=2095063817066299392",
+    "http": "200",
+    "curl_exit": 0,
+    "body_checked": true,
+    "note": "仅壳，正文事实依据S02"
+  },
+  {
+    "id": "S04",
+    "url": "https://docs.python.org/3.9/library/sqlite3.html",
+    "http": "200",
+    "curl_exit": 0,
+    "body_checked": true
+  }
+]

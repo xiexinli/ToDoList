@@ -1,0 +1,10 @@
+12-11｜M2-04：状态持久化、多租户隔离与权限鉴权
+轨道3 · FDE后端与Agent工程；今日2小时。
+① API Key映射可信Principal，tenant不由客户端自选。
+② scope与对象归属双重约束；列表、读、改、删都过滤tenant。
+③ SQLite状态持久化：22项单测、5组真实HTTP及服务进程重启通过。
+边界：JWT仅讲解，OIDC/生产多worker/真实模型未执行。
+动态：Ai2分享Olmo训练配方迁移至TPU的复现与评估经验；模型仍在后训练。
+https://huggingface.co/blog/allenai/google-cloud-neurips
+动手：新增租户C夹具与隔离计数接口，补越权反例。
+明日周六：M2-06，串联SSE、混合检索与身份边界；M2-05随后接续。

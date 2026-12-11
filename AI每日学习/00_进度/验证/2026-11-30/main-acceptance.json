@@ -1,0 +1,88 @@
+{
+  "material": "/Users/alion/DemoProjects/ToDoList/AI每日学习/02_AndroidAI/2026-11-30-端云对账的在途状态投影：短锁flight怎样交回UI（续）.md",
+  "material_sha256": "1d23fbad604659acd5df856d21037e8329ef7254c6b7415b6a227a576224233d",
+  "bytes": 21241,
+  "lines": 228,
+  "observed_at": "2026-11-30T09:07:52.659749+08:00",
+  "producer_call": "1800s超时；实际产物存在，主继续验收，不重产",
+  "template": {
+    "0": true,
+    "1": true,
+    "2": true,
+    "3": true,
+    "4": true,
+    "5": true
+  },
+  "recap_blank": true,
+  "unique_material": true,
+  "inline_code_matches": true,
+  "ledger": {
+    "已完成主题": true,
+    "本周计划": true,
+    "动态链接去重表": true
+  },
+  "all_urls_registered": true,
+  "old_input_hashes_verified": 7,
+  "six_dependencies_unchanged": true,
+  "W48_unchanged": true,
+  "ledger_incremental_diff": "PASS 仅新增；after与diff SHA256匹配",
+  "test_snapshot.py": {
+    "exit": 0,
+    "level": "EXECUTED_HOST 主独立重跑"
+  },
+  "demo.py": {
+    "exit": 0,
+    "level": "EXECUTED_HOST 主独立重跑"
+  },
+  "http_samples": [
+    {
+      "id": "S01",
+      "url": "https://developers.googleblog.com/distributed-llm-training-across-metros-streaming-diloco-in-maxtext/",
+      "http": "200",
+      "curl_exit": 0,
+      "body_checked": true
+    },
+    {
+      "id": "S02",
+      "url": "https://careers.tencent.com/tencentcareer/api/post/ByPostId?postId=2095063817066299392",
+      "http": "200",
+      "curl_exit": 0,
+      "body_checked": true
+    },
+    {
+      "id": "S03",
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2095063817066299392",
+      "http": "200",
+      "curl_exit": 0,
+      "body_checked": true,
+      "note": "仅壳，正文事实依据S02"
+    },
+    {
+      "id": "S04",
+      "url": "https://docs.python.org/3.9/library/sqlite3.html",
+      "http": "200",
+      "curl_exit": 0,
+      "body_checked": true
+    }
+  ],
+  "feishu": {
+    "submission": "ok",
+    "message_id": "om_x100b7ff88b4ff0b8cf98c3760452d57",
+    "bot": "organization",
+    "chat": "me",
+    "readback_exit": 0,
+    "message_found": true,
+    "not_a_read_receipt": true
+  },
+  "status": "DONE",
+  "not_executed": [
+    "真实业务状态查询与只读副作用核验",
+    "真实授权/回执签名/远端终结/释放/取消",
+    "模型调用与Token usage",
+    "Android/Kotlin/Compose/SDK/设备/TalkBack",
+    "跨实例/跨进程协调与发布顺序门禁",
+    "硬件掉电/生产活性恢复",
+    "11-18/20/21旧完整验收与旧route_guard修复"
+  ],
+  "cleanup": "PASS：原教练/tmp副本已不存在；主独立复跑TemporaryDirectory退出已清理；最小证据保留"
+}

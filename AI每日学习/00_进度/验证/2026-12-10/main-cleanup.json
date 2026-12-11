@@ -1,0 +1,46 @@
+{
+  "removed": [
+    {
+      "file": "jobs-api.body",
+      "bytes": 10330144,
+      "sha256": "6a68f39714a38286f9660b3a3259263f0b6dbc6f611f78033d16e995dab63549",
+      "reason": "下载原始HTML/RSS/API重复副本；所选来源、正文文本与HTTP证据保留"
+    },
+    {
+      "file": "openai-rss.body",
+      "bytes": 885338,
+      "sha256": "c3439252f6320783a250c85086e7742ad04bffd4b4b08c2018ea72ddd662d95f",
+      "reason": "下载原始HTML/RSS/API重复副本；所选来源、正文文本与HTTP证据保留"
+    },
+    {
+      "file": "news-article.body",
+      "bytes": 445980,
+      "sha256": "95bc5999ea4b896fd2eaa265172a4e1a81158e9cdc0f08b7a03a3bf45ad2d706",
+      "reason": "下载原始HTML/RSS/API重复副本；所选来源、正文文本与HTTP证据保留"
+    },
+    {
+      "file": "job.body",
+      "bytes": 75970,
+      "sha256": "9d889eb58d121b7129a5462c50a55329490472cad25227860fb343607677f632",
+      "reason": "下载原始HTML/RSS/API重复副本；所选来源、正文文本与HTTP证据保留"
+    },
+    {
+      "file": "rrf.body",
+      "bytes": 1598474,
+      "sha256": "a9ed3ffa68779a3dce13b31271202e248ece6035d690923855e9465d15d9296d",
+      "reason": "下载原始HTML/RSS/API重复副本；所选来源、正文文本与HTTP证据保留"
+    },
+    {
+      "file": "sqlite-fts5.body",
+      "bytes": 215586,
+      "sha256": "ec0cddec88e2b492ed7eca01f89e4a59b4b7ccf070ff3328b4fc2c524ed2650d",
+      "reason": "下载原始HTML/RSS/API重复副本；所选来源、正文文本与HTTP证据保留"
+    },
+    {
+      "file": "../2026-12-09/note-draft.md",
+      "bytes": 17599,
+      "reason": "已被完整正式笔记替代的中间草稿；实跑源码及证据保留"
+    }
+  ],
+  "retained": "正式日材料、教学源码、测试、台账diff、必要来源正文/日期/外链与发送凭据"
+}

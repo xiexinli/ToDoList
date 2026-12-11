@@ -1,0 +1,24 @@
+{
+  "command_exit": 0,
+  "message_id": "om_x100b7e40eda700b8cf62129655cbf1a",
+  "found": true,
+  "meaning": "存在会话中仅为可检索，不是用户已读回执",
+  "matched_message": {
+    "chat_id": "oc_d4c76d1943cc87d9d7d513ede58fa440",
+    "content": "<card>\n12-08｜M2-01：FastAPI 异步工程骨架与 Pydantic 数据契约\n轨道 3 · FDE 后端与 Agent 工程；今日 2 小时。\n① async/await 用于非阻塞等待，别把同步 I/O 塞进事件循环。\n② 严格请求/响应 DTO，区分 422、500 与 504。\n③ Depends + lifespan 隔离分析器，方便替换与测试。\n独立复跑：13 项测试通过；真实 Uvicorn HTTP 及 5 个并发请求通过。\n业务分析器是确定性演示，不是 LLM；Android/Web 联调、部署未执行。\n动态：HF 12-07 发布 Harness 适配器文章，评测应区分模型与 Harness 故障。\n[https://huggingface.co/blog/harness-adapters-for-all](https://huggingface.co/blog/harness-adapters-for-all)\n动手：增加 include_summary 布尔开关，测试 null 输出与字符串拒绝。\n明日：M2-02 SSE 流式接口与客户端联调契约。\n</card>",
+    "create_time": "2026-12-08 08:07",
+    "deleted": false,
+    "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_d4c76d1943cc87d9d7d513ede58fa440&position=108",
+    "message_id": "om_x100b7e40eda700b8cf62129655cbf1a",
+    "message_position": "108",
+    "msg_type": "interactive",
+    "sender": {
+      "id": "cli_a949f51ffaf7dcb3",
+      "id_type": "app_id",
+      "is_agent": false,
+      "sender_type": "app",
+      "tenant_key": "2ed3c6e9b40f1657"
+    },
+    "updated": false
+  }
+}

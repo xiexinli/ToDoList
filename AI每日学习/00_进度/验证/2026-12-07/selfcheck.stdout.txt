@@ -1,0 +1,21 @@
+PASS 四目录今日唯一主文件
+PASS 0到5完整章节
+PASS 复述与复盘保持空位
+PASS 正文源码与正式文件逐字一致
+PASS 两次实际运行退出码零
+PASS 真实stdout包括4项拒绝与部分阻塞
+PASS 台账完成只追加一次
+PASS 队列勾选及下一讲
+PASS 旧条目与链接首次日期不改
+PASS 旧周总结台账不改
+PASS diff吻合
+PASS 动态限量1加1加1
+PASS 正文4条真实来源
+PASS 新canonical登记4条
+PASS 摘要10行且明确未发送
+PASS 正式写后外链4条HTTP200
+CURL 0 200 https://openai.github.io/openai-agents-python/handoffs/
+CURL 0 200 https://www.anthropic.com/research/multi-agent-research-system
+CURL 0 200 https://huggingface.co/blog/voice-code-bench
+CURL 0 200 https://job-boards.greenhouse.io/anthropic/jobs/5423029008
+STATUS DONE（限定产出自验）；飞书未发送；下一讲 M2-01

@@ -1,0 +1,17 @@
+test_01_revoke_during_query_applies_and_blocks_late_receipt (__main__.Tests) ... ok
+test_02_barrier_same_instance_one_admitted (__main__.Tests) ... ok
+test_03_sync_reentry_and_event_replay_no_second_query (__main__.Tests) ... ok
+test_04_query_failure_no_refund_unknown_preserved (__main__.Tests) ... ok
+test_05_bad_receipt_whitelist_and_full_identity (__main__.Tests) ... ok
+test_06_restore_same_identity_cannot_revive_old_version (__main__.Tests) ... ok
+test_07_budget_commit_denied_no_query (__main__.Tests) ... ok
+test_08_finish_commit_denied_no_refund_no_release (__main__.Tests) ... ok
+test_09_verified_terminal_only_unlocks_no_generation (__main__.Tests) ... ok
+test_10_old_ticket_must_not_clear_successor_fault_injection (__main__.Tests) ... ok
+test_11_budget_exhaustion_and_missing_db_fail_closed (__main__.Tests) ... ok
+test_12_thread_owned_connections_and_committed_budget_before_query (__main__.Tests) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.053s
+
+OK

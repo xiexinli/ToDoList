@@ -1,0 +1,12 @@
+{
+  "observed_at": "2026-11-29T08:07:14.984590+08:00",
+  "sha256": {
+    "/Users/alion/DemoProjects/ToDoList/AI每日学习/00_进度/进度.md": "9672f83019052a6c3d2df8433ddb366bf01efd644f12a741c5eb1007e9bb83a9",
+    "/Users/alion/DemoProjects/ToDoList/AI每日学习/04_周总结/2026-W47.md": "9a0f20a92dc468a63111a3a5d210bc8d284d9d8be6bb420a761344e9c3a91400",
+    "/Users/alion/DemoProjects/ToDoList/AI每日学习/00_进度/验证/2026-11-28/serial_host.py": "e09911278f9da5c6a79322273b837ac610741b5a6da7de761ae88ba8006e739d",
+    "/Users/alion/DemoProjects/ToDoList/AI每日学习/00_进度/验证/2026-11-28/intent_host.py": "ce5fc7244a118694295cd74a0499584706c4ea7abb09989be909f54baa7ae3af",
+    "/Users/alion/DemoProjects/ToDoList/AI每日学习/00_进度/验证/2026-11-28/budget_host.py": "1f4571909687ff087044a88f057696318a361f506011f148f91a88aab65166c3",
+    "/Users/alion/DemoProjects/ToDoList/AI每日学习/00_进度/验证/2026-11-28/query_host.py": "467aed084df54c241a250305ebc3a4880a5d651c3b9160d55d3f1efa2b58364c",
+    "/Users/alion/DemoProjects/ToDoList/AI每日学习/00_进度/验证/2026-11-28/ledger_host.py": "8a9091e1afc393045d18e54d04d2f4979a95eb495424e72c38366a6dbbd56a8c"
+  }
+}

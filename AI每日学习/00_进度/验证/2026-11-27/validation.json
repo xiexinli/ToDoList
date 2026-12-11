@@ -1,0 +1,94 @@
+{
+  "status": "DONE_PENDING_MAIN_ACCEPTANCE",
+  "date": "2026-11-27",
+  "observed_at": "2026-11-27T08:05:45.160730+08:00",
+  "python": "3.9.6 (default, Oct 19 2026, 19:18:13) \n[Clang 21.0.0 (clang-2100.4.1.1)]",
+  "sqlite_runtime": "3.54.0",
+  "material": "/Users/alion/DemoProjects/ToDoList/AI每日学习/02_AndroidAI/2026-11-27-端云对账UI的显式查询意图：展示快照如何交回服务层门禁（续）.md",
+  "material_sha256": "6bf1ff8913e851148ac52b2b375d89f2f2a94e798f0ed79cf0411b3d0bef3527",
+  "material_count": 1,
+  "ledger": "/Users/alion/DemoProjects/ToDoList/AI每日学习/00_进度/进度.md",
+  "ledger_before_sha256": "aa6376227727fff0f97eb0c8c6c77439a75ee28245b4da8e341a7781b3c12613",
+  "ledger_after_sha256": "befd3557abdfd353c4a737e989292ba971b60e08f912fd4c19a8752be7be201b",
+  "ledger_three_places": {
+    "completed": true,
+    "weekly_plan_checked": true,
+    "source_dedupe_count": 4
+  },
+  "ledger_old_lines_preserved": true,
+  "old_files_excluding_ledger_checked": 296,
+  "old_files_changed": [],
+  "implementation_lines": 114,
+  "host_test_methods": 12,
+  "tmp_runs": [
+    {
+      "command": "PYTHONDONTWRITEBYTECODE=1 python3 intent_host.py",
+      "cwd": "/tmp/ai-20261127-dqoh651g",
+      "exit_code": 0,
+      "output": "demo.txt"
+    },
+    {
+      "command": "PYTHONDONTWRITEBYTECODE=1 python3 test_intent.py",
+      "cwd": "/tmp/ai-20261127-dqoh651g",
+      "exit_code": 0,
+      "output": "tests.txt"
+    }
+  ],
+  "sources_http200": 4,
+  "feishu": "not_sent",
+  "usage": "NOT_EXECUTED",
+  "not_executed": [
+    "真实模型/Token usage",
+    "真实业务查询",
+    "真实认证/签名/scope/终结释放",
+    "真实并发/跨进程exactly-once",
+    "实际提交故障/磁盘掉电",
+    "Android/Compose编译及UI回接/设备/TalkBack",
+    "旧11-20/21缺口复核"
+  ],
+  "artifact_sha256": {
+    "sources.json": "83a3a8d776af08e2f6872fd4820f30adea6f19c102bd4b3c8b5cc71e081ced3e",
+    "ledger.diff": "cbd4f6e52126aadae5a317176f1e0e4f9aeafb2f1aa2bf720f017de17e32dffc",
+    "query_host.py": "467aed084df54c241a250305ebc3a4880a5d651c3b9160d55d3f1efa2b58364c",
+    "demo.txt": "ced921bab4cd863eab282dce12c81d942e3f4b3946bbd2d88cf58b563a587019",
+    "tests.txt": "cae53864f8e5e1ade1f3850c0feecfd6a1c18287dd66a8dbc4ac3b7e454e499e",
+    "budget_host.py": "1f4571909687ff087044a88f057696318a361f506011f148f91a88aab65166c3",
+    "persisted-demo.txt": "ced921bab4cd863eab282dce12c81d942e3f4b3946bbd2d88cf58b563a587019",
+    "persisted-tests.txt": "e316896d4992c0f44e035dc5e6ea9728e3d26f7bf897ea03c96b2bedd32dbaa8",
+    "summary.draft.md": "0b74f212b7ae8093f0bd4a9a106368d4b2a566c430a6ea5e9b4d8bd8a404c954",
+    "discovery.json": "0125678c17a8fe66a3bf544eedcb865bf0f39d843203ee8c025d56954084835b",
+    "ledger_host.py": "8a9091e1afc393045d18e54d04d2f4979a95eb495424e72c38366a6dbbd56a8c",
+    "intent_host.py": "ce5fc7244a118694295cd74a0499584706c4ea7abb09989be909f54baa7ae3af",
+    "test_intent.py": "e9998a0f85287041a85f5725fee1131d8cce556abc0972aad3ea610263144a8f",
+    "ledger.before.md": "aa6376227727fff0f97eb0c8c6c77439a75ee28245b4da8e341a7781b3c12613",
+    "old_hashes.json": "64495ed7aa8f7a511949d43f86e83bbb73d9089de0074a32b98536082fa4d00e",
+    "ui_host.py": "4b9d028ebe61c3b0815b42198a8cbb9179cc5242c27f847ef50b0330d888bfd5",
+    "source-excerpts.md": "887f99b5ca556fe136728ce05d77306908b6668769a3cb7024ce24f2c0865fbe",
+    "runs.json": "7451fb1b07f97945458407ea2cda0b78400dda7880c3bc155f42bdb1fd716453"
+  },
+  "persisted_runs": [
+    {
+      "command": "PYTHONDONTWRITEBYTECODE=1 python3 intent_host.py",
+      "cwd": "/Users/alion/DemoProjects/ToDoList/AI每日学习/00_进度/验证/2026-11-27",
+      "exit_code": 0,
+      "output": "persisted-demo.txt"
+    },
+    {
+      "command": "PYTHONDONTWRITEBYTECODE=1 python3 test_intent.py",
+      "cwd": "/Users/alion/DemoProjects/ToDoList/AI每日学习/00_进度/验证/2026-11-27",
+      "exit_code": 0,
+      "output": "persisted-tests.txt"
+    }
+  ],
+  "final_structural_checks": {
+    "sections_0_to_5": true,
+    "empty_retelling": true,
+    "code_equals_tested_file": true,
+    "unique_daily_main_file": true,
+    "ledger_three_places": true,
+    "old_files_unchanged": 296,
+    "four_dependency_copies_byte_identical": true,
+    "summary_draft_lines": 9,
+    "feishu_not_sent": true
+  }
+}

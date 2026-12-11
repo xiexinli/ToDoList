@@ -1,0 +1,30 @@
+[
+  {
+    "id": "sqlite-fts5",
+    "url": "https://www.sqlite.org/fts5.html",
+    "curl_exit": 0,
+    "http_result": "200 https://www.sqlite.org/fts5.html",
+    "observed_at": "2026-12-10T08:02:38.409475+08:00"
+  },
+  {
+    "id": "rrf",
+    "url": "https://www.elastic.co/docs/reference/elasticsearch/rest-apis/reciprocal-rank-fusion",
+    "curl_exit": 0,
+    "http_result": "200 https://www.elastic.co/docs/reference/elasticsearch/rest-apis/reciprocal-rank-fusion",
+    "observed_at": "2026-12-10T08:02:38.169005+08:00"
+  },
+  {
+    "id": "openai-rss",
+    "url": "https://openai.com/news/rss.xml",
+    "curl_exit": 0,
+    "http_result": "200 https://openai.com/news/rss.xml",
+    "observed_at": "2026-12-10T08:02:39.285292+08:00"
+  },
+  {
+    "id": "jobs-api",
+    "url": "https://api.greenhouse.io/v1/boards/anthropic/jobs?content=true",
+    "curl_exit": 0,
+    "http_result": "200 https://api.greenhouse.io/v1/boards/anthropic/jobs?content=true",
+    "observed_at": "2026-12-10T08:02:41.718783+08:00"
+  }
+]

@@ -1,0 +1,8 @@
+HTTP group1: cross-tenant GET/PATCH/DELETE=404; B unchanged
+HTTP group2: same id in A/B isolated; list filtered
+HTTP group3: missing credential=401; insufficient scope=403
+HTTP group4: tenant query=400; body=422
+first Uvicorn reaped: -15
+HTTP group5: process restart kept keys+tenant records+closed terminal; reopen=409
+RESULT loopback HTTP PASS; random API keys never printed; JWT/LLM NOT_EXECUTED
+final Uvicorn reaped: -15

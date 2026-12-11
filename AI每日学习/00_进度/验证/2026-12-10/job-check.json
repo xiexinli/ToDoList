@@ -1,0 +1,13 @@
+{
+  "id": "job",
+  "url": "https://job-boards.greenhouse.io/anthropic/jobs/5076109008",
+  "curl_exit": 0,
+  "http_result": "200 https://job-boards.greenhouse.io/anthropic/jobs/5076109008",
+  "updated_at": "2026-12-07T14:18:37-05:00",
+  "observed_at": "2026-12-10T08:03:26.544992+08:00",
+  "title": "Applied AI Architect",
+  "location": {
+    "name": "Tokyo, Japan"
+  },
+  "read_status": "BODY_READ"
+}

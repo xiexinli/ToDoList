@@ -1,0 +1,58 @@
+[
+  {
+    "date": "2026-11-23",
+    "material": "02_AndroidAI/2026-11-23-端云请求的持久操作账本：重启后怎样处理未确认请求.md",
+    "material_sha256": "a985c4094cf7170abf867fcc5457ff0d25d1438802117d42d2ad05a6cda1d483",
+    "main_acceptance": "00_进度/验证/2026-11-23/main-acceptance.json",
+    "main_sha256": "0fc42aa5b2480b0135570343c26c68e564dc4be6c8e2031965c071dbb51e1cc2",
+    "main_status": "DONE"
+  },
+  {
+    "date": "2026-11-24",
+    "material": "02_AndroidAI/2026-11-24-端云请求的只读对账：查询状态而不是重发（续）.md",
+    "material_sha256": "9d43a9dc5311249269e99fa2b69eb2e9efdb549e2987e96f7cf771db6fd29633",
+    "main_acceptance": "00_进度/验证/2026-11-24/main-acceptance.json",
+    "main_sha256": "820b27fbcecc6fbb161ab74ae1b30d199abe362e4f8c198090755360b0cf9c56",
+    "main_status": "DONE"
+  },
+  {
+    "date": "2026-11-25",
+    "material": "02_AndroidAI/2026-11-25-端云对账的查询预算持久化：重启不自动续查（续）.md",
+    "material_sha256": "55bfb79ec5dbd9a3e9c61fd3b3b8f205b3f43a512e798f6a4a5efdafa7cde570",
+    "main_acceptance": "00_进度/验证/2026-11-25/main-acceptance.json",
+    "main_sha256": "14780f7fd17173a97a6444071a28d345f8a862fc11bbb354ef8f62ef6e0fae63",
+    "main_status": "DONE"
+  },
+  {
+    "date": "2026-11-26",
+    "material": "02_AndroidAI/2026-11-26-端云对账的待确认状态UI：有界查询如何向用户解释（续）.md",
+    "material_sha256": "e16682a9aa0241940b7c5fd33b6a183617a2602713c1ec569e8c484d0d46ef7c",
+    "main_acceptance": "00_进度/验证/2026-11-26/main-acceptance.json",
+    "main_sha256": "470befe3b9c5190210011654377e1baa1769988ff2887f83ba0abc1bf31b8e38",
+    "main_status": "DONE"
+  },
+  {
+    "date": "2026-11-27",
+    "material": "02_AndroidAI/2026-11-27-端云对账UI的显式查询意图：展示快照如何交回服务层门禁（续）.md",
+    "material_sha256": "6bf1ff8913e851148ac52b2b375d89f2f2a94e798f0ed79cf0411b3d0bef3527",
+    "main_acceptance": "00_进度/验证/2026-11-27/main-acceptance.json",
+    "main_sha256": "9a6692b581ad681f1b3c021701ebeadc0adba1258f6b3f847219785b949f4370",
+    "main_status": "DONE"
+  },
+  {
+    "date": "2026-11-28",
+    "material": "02_AndroidAI/2026-11-28-端云对账查询意图的服务层串行化：进程内门禁如何界定并发边界（续）.md",
+    "material_sha256": "109cfb03b85f19fbd0b26b77ddade9a5ade9f0de1cc885826bce6cb286962386",
+    "main_acceptance": "00_进度/验证/2026-11-28/main-acceptance.json",
+    "main_sha256": "21557ac137c205b6229f2453c2b41532f5446aab7e2687ee148b9e29b8c719d3",
+    "main_status": "DONE"
+  },
+  {
+    "date": "2026-11-29",
+    "material": "02_AndroidAI/2026-11-29-端云对账的短临界区与在途占位：查询移出锁后怎样防重入（续）.md",
+    "material_sha256": "2b6191fd0a2ebcba4b944d70a8421cddd74c1a742f94869f05f5e620396462f8",
+    "main_acceptance": "PENDING：今日主agent独立验收尚未执行",
+    "main_sha256": null,
+    "main_status": "PENDING"
+  }
+]

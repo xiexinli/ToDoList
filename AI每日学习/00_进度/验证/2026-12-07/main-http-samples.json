@@ -1,0 +1,30 @@
+[
+  {
+    "id": "sdk",
+    "url": "https://openai.github.io/openai-agents-python/handoffs/",
+    "http": "200",
+    "curl_exit": 0,
+    "body_checked": true
+  },
+  {
+    "id": "research",
+    "url": "https://www.anthropic.com/research/multi-agent-research-system",
+    "http": "200",
+    "curl_exit": 0,
+    "body_checked": true
+  },
+  {
+    "id": "news",
+    "url": "https://huggingface.co/blog/voice-code-bench",
+    "http": "200",
+    "curl_exit": 0,
+    "body_checked": true
+  },
+  {
+    "id": "job",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5423029008",
+    "http": "200",
+    "curl_exit": 0,
+    "body_checked": true
+  }
+]

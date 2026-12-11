@@ -1,0 +1,46 @@
+--- agent-draft/context_pack.py
++++ reviewed/context_pack.py
+@@ -15,7 +15,12 @@
+     relative = Path(relative)
+     if relative.is_absolute() or '..' in relative.parts:
+         raise ValueError('拒绝越界路径')
+-    target = (root / relative).resolve()
++    candidate = root
++    for part in relative.parts:
++        candidate = candidate / part
++        if candidate.is_symlink():
++            raise ValueError('拒绝符号链接组件')
++    target = candidate.resolve()
+     if root not in target.parents or not target.is_file():
+         raise ValueError('文件不在允许目录内或不存在')
+     return target
+@@ -48,6 +53,8 @@
+             raise ValueError('元数据不完整')
+         if metadata['name'] != directory.name or not re.fullmatch('[a-z0-9]+(?:-[a-z0-9]+)*', directory.name):
+             raise ValueError('名称与目录不匹配')
++        if len(metadata['name']) > 64 or len(metadata['description']) > 1024:
++            raise ValueError('Skill元数据超过格式长度限制')
+         result.append(metadata)
+     return result
+ 
+@@ -61,11 +68,19 @@
+     """budget是Python Unicode字符数，不是真Token预算。"""
+     if not isinstance(budget, int) or isinstance(budget, bool) or budget < 1:
+         raise ValueError('预算必须为正整数')
++    if not isinstance(checkpoint, dict) or not isinstance(checkpoint.get('task'), str):
++        raise ValueError('检查点必须是对象且任务必须是文本')
++    for key in ('constraints', 'pending'):
++        values = checkpoint.get(key)
++        if not isinstance(values, list) or not values or not all(
++                isinstance(x, str) and x.strip() for x in values):
++            raise ValueError('约束与待确认项必须是非空文本列表')
+     for key in ('task', 'constraints', 'facts', 'pending'):
+         if key not in checkpoint or not checkpoint[key]:
+             raise ValueError('检查点缺少必需项：' + key)
+     if not isinstance(checkpoint['facts'], list) or any(
+-        not isinstance(f, dict) or not all(f.get(k) for k in ('text', 'source', 'status'))
++        not isinstance(f, dict) or not all(isinstance(f.get(k), str) and f[k].strip()
++                                        for k in ('text', 'source', 'status'))
+         for f in checkpoint['facts']
+     ):
+         raise ValueError('事实必须携带text/source/status')

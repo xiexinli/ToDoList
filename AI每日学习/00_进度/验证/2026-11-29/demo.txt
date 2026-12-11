@@ -1,0 +1,8 @@
+竞争点击: Decision(admitted=False, reason='事件已消费或查询在途')
+在途撤权: Decision(admitted=True, reason='本地状态更新已应用（非远端取消）')
+迟到回写: Decision(admitted=True, reason='待确认：版本/身份/授权已变化')
+本地flight: None
+账本: ('UNKNOWN', 1)
+剩余预算: 1
+环境: Python 3.9.6 SQLite 3.54.0
+usage=NOT_EXECUTED（无模型调用；仅共享实例Host本地查询桩）

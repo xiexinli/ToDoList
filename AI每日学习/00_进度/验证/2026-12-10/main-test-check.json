@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "owner": "DHwork主独立验收教练产物",
+  "observed_at": "2026-12-10T08:10:01.846798+08:00",
+  "exit_code": 0,
+  "test_count": 16,
+  "source_baseline": {
+    "hybrid.py": "e16fff9e642a5db887fd2a39012b5b9b690b3e763de2d124e704abb57ad96334",
+    "demo.py": "64fbad841c2e89b2435ba63f754620db76b1320a0ec1a2e19fd275094c177caf",
+    "test_hybrid.py": "87a2ee4e90bc7edc1a9bd4076e29bde7c9fe62695db003617fc92836edfa2466",
+    "run_tests.py": "e7445ffa398da9caaab6bfb1f1507fef9a97994f4fc151b4e470f3d9f8596088"
+  },
+  "evidence": "main-test-output.txt",
+  "not_executed": [
+    "PDF/OCR",
+    "真实embedding/LLM",
+    "HTTP/Android/生产部署"
+  ]
+}

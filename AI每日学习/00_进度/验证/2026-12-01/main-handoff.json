@@ -1,0 +1,13 @@
+{
+  "producer": "主agent接管；教练1800秒调用超时，实际无日材料只有输入",
+  "assumptions": [
+    {
+      "type": "ASSUMPTION",
+      "id": "A01",
+      "scope": "Host教学",
+      "status": "ACCEPTED_FOR_FIXTURE_ONLY",
+      "text": "每个source的reader受控新读取；所有捕获走同source串行锁；跨进程/真实UI线程未实现"
+    }
+  ],
+  "dependency_sources": "11-30原字节输入；未改旧源与业务状态"
+}

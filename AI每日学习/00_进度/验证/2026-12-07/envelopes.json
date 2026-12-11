@@ -1,0 +1,54 @@
+[
+  {
+    "task_id": "poc-contract",
+    "version": "v1",
+    "owner": "contract",
+    "goal": "提取接口契约",
+    "constraints": [
+      "仅使用合成规格",
+      "每文件单写入者",
+      "禁止外网及模型调用"
+    ],
+    "sources": [
+      {
+        "locator": "spec.json",
+        "version": "v1"
+      }
+    ],
+    "acceptance": "字段与规格完全一致",
+    "status": "DONE",
+    "artifacts": [
+      "contract.json"
+    ],
+    "evidence": [
+      "contract.evidence.json"
+    ],
+    "pending": []
+  },
+  {
+    "task_id": "poc-security",
+    "version": "v1",
+    "owner": "security",
+    "goal": "检查鉴权要求",
+    "constraints": [
+      "仅使用合成规格",
+      "每文件单写入者",
+      "禁止外网及模型调用"
+    ],
+    "sources": [
+      {
+        "locator": "spec.json",
+        "version": "v1"
+      }
+    ],
+    "acceptance": "必须要求鉴权",
+    "status": "DONE",
+    "artifacts": [
+      "security.json"
+    ],
+    "evidence": [
+      "security.evidence.json"
+    ],
+    "pending": []
+  }
+]

@@ -1,0 +1,6 @@
+两个帧Current版本: 1 1
+新包先发布: PUBLISHED 序号 2
+旧包后到: REJECT_OLD_OR_DUPLICATE 序号 1
+最终UI模型: 正在查询 查询可请求: False
+服务代际切换先清面板: True
+usage=NOT_EXECUTED（无模型调用；不是Android渲染）

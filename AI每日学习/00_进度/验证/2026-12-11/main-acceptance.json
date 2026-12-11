@@ -1,0 +1,41 @@
+{
+  "status": "PASS",
+  "owner": "DHwork主接管并复验，不是独立子评审",
+  "observed_at": "2026-12-11T09:05:57.519790+08:00",
+  "checks": {
+    "unique_daily": true,
+    "sections_0_to_5": true,
+    "retelling_blank": true,
+    "code_exact": true,
+    "ledger_row": true,
+    "queue_checked": true,
+    "links_registered": true,
+    "future_not_checked": true,
+    "saturday_plan": true,
+    "sources_unchanged": true,
+    "completed_44": true,
+    "summary_max15": true
+  },
+  "tests_exit_code": 0,
+  "unit_count": 22,
+  "http_scenario_groups": 5,
+  "completed_count": 44,
+  "source_hashes": {
+    "/Users/alion/DemoProjects/ToDoList/AI每日学习/03_FDE与Agent/2026-12-11-状态持久化多租户隔离与权限鉴权.md": "0f154965b875ad3e38b6f50dbd6a8ab473424a2f01e305fb2a7a2026629eb09f",
+    "/Users/alion/DemoProjects/ToDoList/AI每日学习/00_进度/进度.md": "71ff261f49c8c2decb8e1b1433758487f2e8c21ace860880b3b60284736a7d7d",
+    "/Users/alion/DemoProjects/ToDoList/AI每日学习/00_进度/验证/2026-12-11/app.py": "3edbd3870866a29e4d80fcc7f663a6adf2e12b92053e04861ff3699d1f376eb5",
+    "/Users/alion/DemoProjects/ToDoList/AI每日学习/00_进度/验证/2026-12-11/fixtures.py": "b790832774495e687f74998851a12d64688eab396690fcbce0c9c3fe80f329d0",
+    "/Users/alion/DemoProjects/ToDoList/AI每日学习/00_进度/验证/2026-12-11/test_app.py": "155578e688740e78148aec9a50a8d13575c2b35a8e477c5bfda1cbda9cddb8f4",
+    "/Users/alion/DemoProjects/ToDoList/AI每日学习/00_进度/验证/2026-12-11/verify_http.py": "92fc458691d018fb1f1ba84446c0499f49ad4547f90aceb94a485b8c6a28273e",
+    "/Users/alion/DemoProjects/ToDoList/AI每日学习/00_进度/验证/2026-12-11/run_tests.py": "ce363178f6bfb7b7ca0a9f3d0976c86f317aaf36359d99a81479423e5330ec4e"
+  },
+  "summary_sent": true,
+  "not_executed": [
+    "JWT/OIDC",
+    "真实LLM/业务系统",
+    "Android/Web UI",
+    "HTTPS/代理/生产多worker/断电恢复"
+  ],
+  "summary_receipt": "summary-send-receipt.json",
+  "links_check": "main-link-checks.json"
+}

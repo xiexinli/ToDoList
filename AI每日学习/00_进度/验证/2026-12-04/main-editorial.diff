@@ -1,0 +1,10 @@
+--- 日材料.selfcheck
++++ 日材料.mainreview
+@@ -246,6 +246,6 @@
+ - 🧰 其他有价值信息（1 条）：**官方 MCP Python SDK README**（页面未标注发布日期；读取：2026-12-04）。当前说明要求 Python 3.11+，示例入口为 `MCPServer`，并链接 v2 与迁移指南。**为什么值得看**：不要照抄旧 FastMCP 教程并臆造最新 API；未来真实 Host 接入时单建环境、锁包版本，今天不伪称已安装/验证 SDK。— [官方仓库](https://github.com/modelcontextprotocol/python-sdk) · [实读 README](https://raw.githubusercontent.com/modelcontextprotocol/python-sdk/main/README.md)
+ 
+ ## 5 明日预告与待复习（10 min）
+-- 明日主题：12-05 周六 · **M1-05 微实战：把本地笔记/工具库接成 MCP + Skill 小工作流**（轨道 4 应用串联）。只组合本周“协议边界 + 今日笔记工具”，补一份最小 SKILL.md 导航；不新增第三天协议微专题。随后回到队列 M1-03：Skills 渐进式披露与 Context Engineering，再推进 Handoff → M2 Python 后端 → M3 Evals/可观测/Docker；Android 端侧模型仍后置。
++- 明日主题：12-05 周六 · **M1-05 微实战：把本地笔记/工具库接成 MCP + Skill 小工作流**（轨道 3 应用串联，兼顾轨道 4 技能储备）。只组合本周“协议边界 + 今日笔记工具”，补一份最小 SKILL.md 导航；不新增第三天协议微专题。随后回到队列 M1-03：Skills 渐进式披露与 Context Engineering，再推进 Handoff → M2 Python 后端 → M3 Evals/可观测/Docker；Android 端侧模型仍后置。
+ - 待复习：① 检索动作与资源引用分开；② 调用结构错误与工具输入/业务错误分层；③ 历史握手与现代 per-request 元数据不要混用。
+ - 一句话复盘：

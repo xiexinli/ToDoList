@@ -1,0 +1,54 @@
+{
+  "status": "TESTED",
+  "owner": "DHwork主接管；非教练独立产出",
+  "observed_at": "2026-12-09T13:02:43.442311+08:00",
+  "checks": [
+    {
+      "name": "formal",
+      "mode": "EXECUTED",
+      "exit_code": 0,
+      "command": [
+        "/Users/alion/DemoProjects/ToDoList/AI每日学习/00_进度/验证/2026-12-08/.venv/bin/python",
+        "/Users/alion/DemoProjects/ToDoList/AI每日学习/00_进度/验证/2026-12-09/run_tests.py"
+      ],
+      "evidence": "formal-output.txt"
+    },
+    {
+      "name": "deps",
+      "mode": "EXECUTED",
+      "exit_code": 0,
+      "command": [
+        "/Users/alion/DemoProjects/ToDoList/AI每日学习/00_进度/验证/2026-12-08/.venv/bin/python",
+        "-m",
+        "pip",
+        "check"
+      ],
+      "evidence": "deps-output.txt"
+    },
+    {
+      "name": "versions",
+      "mode": "EXECUTED",
+      "exit_code": 0,
+      "command": [
+        "/Users/alion/DemoProjects/ToDoList/AI每日学习/00_进度/验证/2026-12-08/.venv/bin/python",
+        "-c",
+        "import sys;from importlib.metadata import version;print(sys.version);print({n:version(n) for n in [\"fastapi\",\"pydantic\",\"uvicorn\",\"httpx\",\"starlette\",\"anyio\"]})"
+      ],
+      "evidence": "versions-output.txt"
+    }
+  ],
+  "source_baseline": {
+    "app.py": "b2d8ad1eb8505840e4485c5d01b27defc3c8066dbe502b920305427a00754043",
+    "client.mjs": "e6b5c4dc45aa96ff82b5f398e52155fa2a09b8da4d878929d9deb3f8ef8fab78",
+    "demo.mjs": "63c91974b2a13dfd9562769e5e1b21d00d9b31e07d7af350ee696e963780b9ee",
+    "test_app.py": "0736eba9c7f2242cecd88dbd7a7c8bd6276adb38dbe7dbc364898870ed3791c9",
+    "test_client.mjs": "b788443754469b536887ce31a6d707b2b015ecf6bf5f7d0d5371faeb1d47bf6b",
+    "run_tests.py": "6ff955ccdf2d6dcca602220523266ec956728de102b5d86eb61f2c5b29927190"
+  },
+  "not_executed": [
+    "真实模型/usage",
+    "浏览器DOM与Android编译真机",
+    "公网代理/CORS/鉴权/重放/多worker",
+    "独立作者之外的评审"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "command": [
+    "/usr/bin/python3",
+    "-B",
+    "/Users/alion/DemoProjects/ToDoList/AI每日学习/00_进度/验证/2026-12-07/handoff_demo.py",
+    "/Users/alion/DemoProjects/ToDoList/AI每日学习/00_进度/验证/2026-12-07/final-example"
+  ],
+  "exit": 0,
+  "output_directory": "/Users/alion/DemoProjects/ToDoList/AI每日学习/00_进度/验证/2026-12-07/final-example",
+  "done_artifacts_and_partial_artifacts_resolve": true
+}

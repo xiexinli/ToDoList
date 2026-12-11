@@ -1,0 +1,33 @@
+--- 进度.md（写前）
++++ 进度.md（写后）
+@@ -41,6 +41,7 @@
+ | 2026-12-01 | 02_AndroidAI · 第 16 讲 | 端云对账快照的发布顺序：旧Frame怎样避免覆盖新UI（续） | 02_AndroidAI/2026-12-01-端云对账快照的发布顺序：旧Frame怎样避免覆盖新UI（续）.md | 待填 |
+ | 2026-12-02 | 02_AndroidAI · 第 17 讲 | 端云快照发布的来源域切换：账号变化时怎样清掉旧展示（续） | 02_AndroidAI/2026-12-02-端云快照发布的来源域切换：账号变化时怎样清掉旧展示（续）.md | 待填 |
+ | 2026-12-03 | 03_FDE与Agent · M1-01 | MCP 核心架构与协议边界 | 03_FDE与Agent/2026-12-03-MCP核心架构与协议边界.md | 待填 |
++| 2026-12-04 | 03_FDE与Agent · M1-02 | 从零构建本地 MCP Server：白名单笔记工具、资源与结构化错误 | 03_FDE与Agent/2026-12-04-从零构建本地MCPServer.md | 待填 |
+ 
+ 
+ > 欠产与补写记录：2026-10-31 ~ 2026-11-04 因「本机终端审批超时」连续 6 天未落盘；2026-11-05 17:32 用户在 DHwork 权限设置中放行无人值守终端审批后，上述 5 天材料与 2026-W44 周总结已统一补全。
+@@ -101,7 +102,7 @@
+ 
+ ### 当前主攻：轨道 3 · FDE 后端与 Agent 工程（目录 `03_FDE与Agent/`，同专题封顶 2 天）
+ - [x] 轨道 3 · M1-01：MCP 核心架构与协议边界（Resources / Tools / Prompts、stdio vs Streamable HTTP、与 Function Calling 差异）（2026-12-03材料已产出；stdio子进程实跑，完整SDK/HTTP/模型未测；复述待填）
+-- [ ] 轨道 3 · M1-02：从零构建本地 MCP Server（最小可用 Tools/Resources 与结构化错误协议）
++- [x] 轨道 3 · M1-02：从零构建本地 MCP Server（最小可用 Tools/Resources 与结构化错误协议）（2026-12-04材料已产出；Python3.9标准库真实stdio子进程26项PASS，选定2025-11-25历史子集；官方SDK/HTTP未测，复述待填）
+ - [ ] 轨道 3 · M1-03：Agent Skills 与 Context Engineering（渐进式加载 SKILL.md、上下文预算与长会话压缩）
+ - [ ] 轨道 3 · M1-04：多智能体协同与 Handoff 契约（Orchestrator + Specialist、状态传递与幂等边界）
+ - [ ] 轨道 3 · M1-05（周六微实战）：把本地笔记/工具库接成可用 MCP + Skill 小工作流
+@@ -363,6 +364,13 @@
+ | 2026-12-03 | job-api MCP/FDE首课参考 | https://careers.tencent.com/tencentcareer/api/post/ByPostId?postId=2125924774877245440 |
+ | 2026-12-03 | job-page MCP/FDE首课参考 | https://careers.tencent.com/jobdesc.html?postId=2125924774877245440 |
+ 
++| 2026-12-04 | M1-02 历史Tools错误与结构化返回 | https://modelcontextprotocol.io/specification/2025-11-25/server/tools |
++| 2026-12-04 | M1-02 历史Resources与URI | https://modelcontextprotocol.io/specification/2025-11-25/server/resources |
++| 2026-12-04 | M1-02 历史初始化生命周期 | https://modelcontextprotocol.io/specification/2025-11-25/basic/lifecycle |
++| 2026-12-04 | 官方MCP Python SDK仓库 | https://github.com/modelcontextprotocol/python-sdk |
++| 2026-12-04 | MCP两周年与Skills beta官方回顾 | https://blog.modelcontextprotocol.io/posts/mcp-turns-two/ |
++| 2026-12-04 | 官方MCP Python SDK当前README | https://raw.githubusercontent.com/modelcontextprotocol/python-sdk/main/README.md |
++
+ ## 周总结
+ | 周次 | 覆盖日期 | 文件 |
+ |---|---|---|

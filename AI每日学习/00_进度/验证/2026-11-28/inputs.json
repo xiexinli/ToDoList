@@ -1,0 +1,16 @@
+{
+  "task": "2026-11-28 13:00恢复",
+  "topic_source": "11-27材料##5",
+  "producer": "主agent接管；08:00子agent402，13:00委派1800s超时后无日材料",
+  "dependencies": "11-27原字节代码副本",
+  "threading_scope": "同一共享实例本地Lock(False)，真实线程+有限等待+本地查询桩",
+  "assumptions": [
+    {
+      "id": "A01",
+      "type": "ASSUMPTION",
+      "scope": "教学边界",
+      "status": "ACCEPTED_FOR_FIXTURE_ONLY",
+      "content": "所有合作handle/set_current使用同一实例；授权输入仍为人工Current，非真实安全契约"
+    }
+  ]
+}

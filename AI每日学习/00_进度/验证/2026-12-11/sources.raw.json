@@ -1,0 +1,57 @@
+[
+  {
+    "id": "S01",
+    "kind": "动态候选",
+    "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+    "curl_exit": 0,
+    "http_status": "200",
+    "effective_url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+    "observed_at": "2026-12-11（北京时间）",
+    "body_path": "S01.body",
+    "duplicate": false
+  },
+  {
+    "id": "S02",
+    "kind": "岗位",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5391021008",
+    "curl_exit": 0,
+    "http_status": "200",
+    "effective_url": "https://job-boards.greenhouse.io/anthropic/jobs/5391021008",
+    "observed_at": "2026-12-11（北京时间）",
+    "body_path": "S02.body",
+    "duplicate": false
+  },
+  {
+    "id": "S03",
+    "kind": "工具与教学",
+    "url": "https://fastapi.tiangolo.com/tutorial/security/oauth2-jwt/",
+    "curl_exit": 0,
+    "http_status": "200",
+    "effective_url": "https://fastapi.tiangolo.com/tutorial/security/oauth2-jwt/",
+    "observed_at": "2026-12-11（北京时间）",
+    "body_path": "S03.body",
+    "duplicate": false
+  },
+  {
+    "id": "S04",
+    "kind": "动态日期证据",
+    "url": "https://huggingface.co/blog/feed.xml",
+    "curl_exit": 0,
+    "http_status": "200",
+    "effective_url": "https://huggingface.co/blog/feed.xml",
+    "observed_at": "2026-12-11（北京时间）",
+    "body_path": "S04.body",
+    "duplicate": false
+  },
+  {
+    "id": "S05",
+    "kind": "岗位正文与更新证据",
+    "url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs/5391021008",
+    "curl_exit": 0,
+    "http_status": "200",
+    "effective_url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs/5391021008",
+    "observed_at": "2026-12-11（北京时间）",
+    "body_path": "S05.body",
+    "duplicate": false
+  }
+]

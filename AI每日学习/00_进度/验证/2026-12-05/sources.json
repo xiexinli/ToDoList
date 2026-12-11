@@ -1,0 +1,42 @@
+[
+  {
+    "id": "skills",
+    "url": "https://agentskills.io/specification",
+    "http": 200,
+    "curl_exit": 0,
+    "read_status": "BODY_READ",
+    "source_date": null,
+    "body_sha256": "bb14fa1bdda06e46de0a1fa5ec31698e203647bfc9ad10766de91e8b5f4a61e4",
+    "observed_at": "2026-12-05T09:08:11.829078+08:00"
+  },
+  {
+    "id": "news",
+    "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
+    "http": 200,
+    "curl_exit": 0,
+    "read_status": "BODY_READ",
+    "source_date": "2026-11-28",
+    "body_sha256": "9fd3e5c3da130088c3f2138be8dfa085c05d9f309c984334d478b5286272cca0",
+    "observed_at": "2026-12-05T09:08:11.829663+08:00"
+  },
+  {
+    "id": "job-api",
+    "url": "https://careers.tencent.com/tencentcareer/api/post/ByPostId?postId=2098252450778759168",
+    "http": 200,
+    "curl_exit": 0,
+    "read_status": "BODY_READ",
+    "source_date": "2026-10-30",
+    "body_sha256": "d315ba3392daa46410d6867beacda986eb17c6438688ff6cdfc7e2cd8e69cab2",
+    "observed_at": "2026-12-05T09:08:11.829811+08:00"
+  },
+  {
+    "id": "job-page",
+    "url": "https://careers.tencent.com/jobdesc.html?postId=2098252450778759168",
+    "http": 200,
+    "curl_exit": 0,
+    "read_status": "SHELL",
+    "source_date": null,
+    "body_sha256": "b4567851b9ee8f1a2b94131eb80f7af3a888454cffadb65554bb8215dfbb0de0",
+    "observed_at": "2026-12-05T09:08:11.829949+08:00"
+  }
+]

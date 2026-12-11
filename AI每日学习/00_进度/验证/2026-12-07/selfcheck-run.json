@@ -1,0 +1,9 @@
+{
+  "command": [
+    "/usr/bin/python3",
+    "/Users/alion/DemoProjects/ToDoList/AI每日学习/00_进度/验证/2026-12-07/selfcheck.py"
+  ],
+  "exit_code": 0,
+  "stdout": "selfcheck.stdout.txt",
+  "stderr": "selfcheck.stderr.txt"
+}

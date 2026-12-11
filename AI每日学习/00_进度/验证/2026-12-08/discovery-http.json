@@ -1,0 +1,47 @@
+[
+  {
+    "id": "article-index",
+    "url": "https://pydantic.dev/articles.md",
+    "curl_exit": 0,
+    "http": "200",
+    "effective_url": "https://pydantic.dev/articles.md",
+    "stderr": "",
+    "body_bytes": 67998
+  },
+  {
+    "id": "job",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5449229008",
+    "curl_exit": 0,
+    "http": "200",
+    "effective_url": "https://job-boards.greenhouse.io/anthropic/jobs/5449229008",
+    "stderr": "",
+    "body_bytes": 102383
+  },
+  {
+    "id": "fastapi",
+    "url": "https://fastapi.tiangolo.com/async/",
+    "curl_exit": 0,
+    "http": "200",
+    "effective_url": "https://fastapi.tiangolo.com/async/",
+    "stderr": "",
+    "body_bytes": 138552
+  },
+  {
+    "id": "pydantic",
+    "url": "https://docs.pydantic.dev/2.10/concepts/strict_mode/",
+    "curl_exit": 0,
+    "http": "200",
+    "effective_url": "https://pydantic.dev/docs/validation/2.10/concepts/strict_mode/",
+    "stderr": "",
+    "body_bytes": 104256
+  },
+  {
+    "id": "hf-feed",
+    "url": "https://huggingface.co/blog/feed.xml",
+    "curl_exit": 0,
+    "http": "200",
+    "effective_url": "https://huggingface.co/blog/feed.xml",
+    "stderr": "",
+    "body_bytes": 274937
+  }
+]

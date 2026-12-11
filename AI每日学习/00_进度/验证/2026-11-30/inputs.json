@@ -1,0 +1,37 @@
+[
+  {
+    "type": "ARTIFACT",
+    "path": "/Users/alion/DemoProjects/ToDoList/AI每日学习/02_AndroidAI/2026-11-29-端云对账的短临界区与在途占位：查询移出锁后怎样防重入（续）.md",
+    "sha256": "2b6191fd0a2ebcba4b944d70a8421cddd74c1a742f94869f05f5e620396462f8"
+  },
+  {
+    "type": "ARTIFACT",
+    "path": "/Users/alion/DemoProjects/ToDoList/AI每日学习/00_进度/验证/2026-11-29/flight_host.py",
+    "sha256": "1568b569c2dd585bc97c986cd91b6d6877fcec1980b793eb9b77659b9673b0c5"
+  },
+  {
+    "type": "ARTIFACT",
+    "path": "/Users/alion/DemoProjects/ToDoList/AI每日学习/00_进度/验证/2026-11-29/intent_host.py",
+    "sha256": "ce5fc7244a118694295cd74a0499584706c4ea7abb09989be909f54baa7ae3af"
+  },
+  {
+    "type": "ARTIFACT",
+    "path": "/Users/alion/DemoProjects/ToDoList/AI每日学习/00_进度/验证/2026-11-29/budget_host.py",
+    "sha256": "1f4571909687ff087044a88f057696318a361f506011f148f91a88aab65166c3"
+  },
+  {
+    "type": "ARTIFACT",
+    "path": "/Users/alion/DemoProjects/ToDoList/AI每日学习/00_进度/验证/2026-11-29/query_host.py",
+    "sha256": "467aed084df54c241a250305ebc3a4880a5d651c3b9160d55d3f1efa2b58364c"
+  },
+  {
+    "type": "ARTIFACT",
+    "path": "/Users/alion/DemoProjects/ToDoList/AI每日学习/00_进度/验证/2026-11-29/ledger_host.py",
+    "sha256": "8a9091e1afc393045d18e54d04d2f4979a95eb495424e72c38366a6dbbd56a8c"
+  },
+  {
+    "type": "ARTIFACT",
+    "path": "/Users/alion/DemoProjects/ToDoList/AI每日学习/00_进度/验证/2026-11-26/ui_host.py",
+    "sha256": "4b9d028ebe61c3b0815b42198a8cbb9179cc5242c27f847ef50b0330d888bfd5"
+  }
+]

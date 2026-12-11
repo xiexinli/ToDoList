@@ -1,0 +1,90 @@
+{
+  "material": "/Users/alion/DemoProjects/ToDoList/AI每日学习/02_AndroidAI/2026-11-28-端云对账查询意图的服务层串行化：进程内门禁如何界定并发边界（续）.md",
+  "material_sha256": "109cfb03b85f19fbd0b26b77ddade9a5ade9f0de1cc885826bce6cb286962386",
+  "bytes": 17846,
+  "lines": 220,
+  "observed_at": "2026-11-28T14:07:32.851242+08:00",
+  "producer": "主agent接管，非独立子agent评审",
+  "unique_material": true,
+  "template": {
+    "0": true,
+    "1": true,
+    "2": true,
+    "3": true,
+    "4": true,
+    "5": true
+  },
+  "recap_blank": true,
+  "inline_code_matches": true,
+  "ledger": {
+    "已完成主题": true,
+    "本周计划": true,
+    "动态链接去重表": true
+  },
+  "all_urls_registered": true,
+  "ledger_diff_verified": true,
+  "old_files": {
+    "count": 318,
+    "changed": []
+  },
+  "test_serial.py": {
+    "exit": 0,
+    "level": "EXECUTED_HOST 落盘副本复跑，主agent产出自验"
+  },
+  "serial_host.py": {
+    "exit": 0,
+    "level": "EXECUTED_HOST 落盘副本复跑，主agent产出自验"
+  },
+  "http_samples": [
+    {
+      "id": "S01",
+      "url": "https://huggingface.co/blog/agentic-evals",
+      "http": "200",
+      "curl_exit": 0,
+      "body_checked": true
+    },
+    {
+      "id": "S02",
+      "url": "https://careers.tencent.com/tencentcareer/api/post/ByPostId?postId=2108144321000816640",
+      "http": "200",
+      "curl_exit": 0,
+      "body_checked": true
+    },
+    {
+      "id": "S03",
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2108144321000816640",
+      "http": "200",
+      "curl_exit": 0,
+      "body_checked": true,
+      "note": "仅页面壳，岗位事实依据S02"
+    },
+    {
+      "id": "S04",
+      "url": "https://docs.python.org/3.9/library/threading.html",
+      "http": "200",
+      "curl_exit": 0,
+      "body_checked": true
+    }
+  ],
+  "feishu": {
+    "submission": "ok",
+    "message_id": "om_x100b7f92b608d0acce4805e251763d8",
+    "bot": "organization",
+    "chat": "me",
+    "readback_exit": 0,
+    "message_found": true,
+    "not_a_read_receipt": true
+  },
+  "status": "DONE",
+  "not_executed": [
+    "真实业务状态查询与任何模型调用/usage",
+    "真实服务层批准来源/远端认证/终结/资源释放",
+    "跨实例/跨进程协调与exactly-once",
+    "真实磁盘提交故障和掉电",
+    "生产慢IO/撤权响应/无界等待恢复策略",
+    "Android/Compose/设备/TalkBack",
+    "旧11-20/21缺口修复"
+  ],
+  "host_repeat": "20 repetitions of same 12-method suite exit0; not 240 distinct cases",
+  "cleanup": "PASS：本轮主agent素材与教练未完成临时副本已清理；正式证据保留"
+}

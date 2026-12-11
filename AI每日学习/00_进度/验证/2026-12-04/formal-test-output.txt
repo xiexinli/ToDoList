@@ -1,0 +1,29 @@
+PASS 初始化前拒绝工具调用
+PASS 实际选择版本 2025-11-25
+PASS 发现两个工具及参数Schema
+PASS 资源只含两份白名单笔记且排除符号链接
+PASS 关键词检索返回引用URI
+SEARCH {"matches": [{"uri": "note:///agent.md", "title": "agent", "excerpt": "MCP 连接受控工具。"}]}
+PASS 抽取摘要与兼容文本内容一致
+SUMMARY {"uri": "note:///agent.md", "title": "# Agent 交付", "summary": ["MCP 连接受控工具。", "先查询，再读引用。", "边界必须可复现。"], "method": "extractive"}
+PASS 读取资源原文
+PASS 空query 返回 INPUT_VALIDATION/isError
+PASS 额外参数 返回 INPUT_VALIDATION/isError
+PASS 布尔limit 返回 INPUT_VALIDATION/isError
+PASS 超界limit 返回 INPUT_VALIDATION/isError
+PASS 缺失query 返回 INPUT_VALIDATION/isError
+PASS 错误类型query 返回 INPUT_VALIDATION/isError
+PASS arguments非对象是协议错误 -32602
+PASS 未知工具返回 -32602
+PASS 拒绝越界或缺失 outside.md
+PASS 拒绝越界或缺失 outside.md
+PASS 拒绝越界或缺失 outside.md
+PASS 拒绝越界或缺失 escape.md
+PASS 拒绝越界或缺失 missing.md
+PASS 资源越界是协议错误 -32002
+PASS 未知方法返回 -32601
+PASS 无效JSON返回 -32700
+PASS 大文件业务错误不泄露内容
+PASS 夹具秘密未出现在任何响应
+PASS 服务端退出0且stderr为空
+RESULT 26 checks passed; server_exit=0; usage=不适用（未调用模型）

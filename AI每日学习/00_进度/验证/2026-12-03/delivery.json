@@ -1,0 +1,16 @@
+{
+  "material": "/Users/alion/DemoProjects/ToDoList/AI每日学习/03_FDE与Agent/2026-12-03-MCP核心架构与协议边界.md",
+  "material_sha256": "c8e1e79e40aeaff2254c1d3a1201aeebd403149825aa3c3852e8d225cc13e01b",
+  "producer": "主agent接管，教练超时现场无产物",
+  "protocol_version": "2026-07-28",
+  "command": "/usr/bin/python3 -B probe.py",
+  "exit_code": 0,
+  "new_urls": 7,
+  "not_executed": [
+    "officialSDK/conformance",
+    "HTTP/OAuth",
+    "model",
+    "Android/real business"
+  ],
+  "feishu": "NOT_SENT"
+}

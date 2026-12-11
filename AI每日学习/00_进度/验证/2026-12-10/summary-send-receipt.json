@@ -1,0 +1,11 @@
+{
+  "status": "ok",
+  "message_id": "om_x100b7eaaaf18a0acdd386abdfa0db75",
+  "chat_id": "oc_d4c76d1943cc87d9d7d513ede58fa440",
+  "message_type": "interactive",
+  "bot": "organization",
+  "chat": "me",
+  "submitted_at": "2026-12-10T08:11:22.613200+08:00",
+  "meaning": "API已接受，不代表用户已读",
+  "summary_lines": 11
+}

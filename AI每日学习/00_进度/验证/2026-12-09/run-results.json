@@ -1,0 +1,24 @@
+[
+  {
+    "name": "python-tests",
+    "exit_code": 0,
+    "command": [
+      "/Users/alion/DemoProjects/ToDoList/AI每日学习/00_进度/验证/2026-12-08/.venv/bin/python",
+      "test_app.py"
+    ]
+  },
+  {
+    "name": "node-tests",
+    "exit_code": 0,
+    "command": [
+      "/opt/homebrew/bin/node",
+      "test_client.mjs",
+      "http://127.0.0.1:62251"
+    ]
+  },
+  {
+    "name": "server_cleanup",
+    "exit_code": -15,
+    "reaped": true
+  }
+]

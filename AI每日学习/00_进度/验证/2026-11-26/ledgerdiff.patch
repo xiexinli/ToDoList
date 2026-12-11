@@ -1,0 +1,33 @@
+--- 进度.md/2026-11-26-before
++++ 进度.md/2026-11-26-after
+@@ -33,6 +33,7 @@
+ | 2026-11-23 | 02_AndroidAI · 第 8 讲 | 端云请求的持久操作账本：重启后怎样处理未确认请求 | 02_AndroidAI/2026-11-23-端云请求的持久操作账本：重启后怎样处理未确认请求.md | 待填 |
+ | 2026-11-24 | 02_AndroidAI · 第 9 讲 | 端云请求的只读对账：查询状态而不是重发（续） | 02_AndroidAI/2026-11-24-端云请求的只读对账：查询状态而不是重发（续）.md | 待填 |
+ | 2026-11-25 | 02_AndroidAI · 第 10 讲 | 端云对账的查询预算持久化：重启不自动续查（续） | 02_AndroidAI/2026-11-25-端云对账的查询预算持久化：重启不自动续查（续）.md | 待填 |
++| 2026-11-26 | 02_AndroidAI · 第 11 讲 | 端云对账的待确认状态UI：有界查询如何向用户解释（续） | 02_AndroidAI/2026-11-26-端云对账的待确认状态UI：有界查询如何向用户解释（续）.md | 待填 |
+ 
+ 
+ > 欠产与补写记录：2026-10-31 ~ 2026-11-04 因「本机终端审批超时」连续 6 天未落盘；2026-11-05 17:32 用户在 DHwork 权限设置中放行无人值守终端审批后，上述 5 天材料与 2026-W44 周总结已统一补全。
+@@ -76,7 +77,7 @@
+ - [x] Android × AI · 第 8 讲：端云请求的持久操作账本：重启后怎样处理未确认请求（2026-11-23 材料已产出；EXECUTED_HOST 12项通过；真实SDK/Android/远端结束验证NOT_EXECUTED；复述待填）
+ - [x] Android × AI · 第 9 讲：端云请求的只读对账：查询状态而不是重发（续）（2026-11-24材料已产出；EXECUTED_HOST 12项OK；只读查询stub；真实查询/认证/释放/Android NOT_EXECUTED；复述待填）
+ - [x] Android × AI · 第 10 讲：端云对账的查询预算持久化：重启不自动续查（续）（2026-11-25材料已产出；Host12项OK，含子进程退出/顺序两连接；真实查询/并发/Android NOT_EXECUTED；复述待填）
+-- [ ] Android × AI · 下一讲（建议2026-11-26）：端云对账的待确认状态UI：有界查询如何向用户解释（续）
++- [x] Android × AI · 第 11 讲：端云对账的待确认状态UI：有界查询如何向用户解释（续）（2026-11-26材料已产出；EXECUTED_HOST纯UI投影12项OK；预算/查询接线、真实认证/Android NOT_EXECUTED；复述待填）
+ 
+ ## 动态链接去重表
+ | 首次出现日期 | 标题 | 链接 |
+@@ -250,6 +251,13 @@
+ 
+ > 2026-11-25 教学参考续用（首次11-23，非新动态）：[Python3.9 sqlite3](https://docs.python.org/3.9/library/sqlite3.html)。当天全部5个引用与HTTP/正文状态见 `验证/2026-11-25/sources.json`；Host12项OK，先持久扣减再query，旧账本/查询源码仅原样复制；无模型/业务查询，usage=NOT_EXECUTED；真实并发、掉电、认证/终结/释放/Android未测。学习教练调用超时后主agent接管，摘要待收尾唯一提交。
+ 
++| 2026-11-26 | S01 Google：内部Cloud Run MCP服务的安全连接 | https://developers.googleblog.com/how-to-securely-connect-internal-cloud-run-mcp-servers-to-gemini-enterprise/ |
++| 2026-11-26 | S02 腾讯智能体-桌面端开发负责人-WorkBuddy正文 | https://careers.tencent.com/tencentcareer/api/post/ByPostId?postId=2102397717010624512 |
++| 2026-11-26 | S03 腾讯WorkBuddy桌面端岗位页面 | https://careers.tencent.com/jobdesc.html?postId=2102397717010624512 |
++| 2026-11-26 | S04 Android Compose语义与状态说明 | https://developer.android.com/develop/ui/compose/accessibility/semantics |
++
++> 2026-11-26 全部4个引用日期/HTTP200/实读状态/正文小摘录见 `验证/2026-11-26/sources.json`；EXECUTED_HOST纯UI投影12项OK、无模型/业务查询，usage=NOT_EXECUTED；预算/query/ledger仅阅读不改，原文件SHA256未变由validation记录。Android/Compose/设备/TalkBack及服务层接线未测，旧11-20/21缺口不改不宣称通过；本执行者摘要not_sent，待主独立验收后唯一发送。
++
+ ## 周总结
+ | 周次 | 覆盖日期 | 文件 |
+ |---|---|---|

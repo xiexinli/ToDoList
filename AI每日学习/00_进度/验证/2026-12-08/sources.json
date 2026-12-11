@@ -1,0 +1,84 @@
+[
+  {
+    "id": "job",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5449229008",
+    "curl_exit": 0,
+    "http": "200",
+    "effective_url": "https://job-boards.greenhouse.io/anthropic/jobs/5449229008",
+    "stderr": "",
+    "body_bytes": 102383,
+    "title": "Staff Forward Deployed Engineer",
+    "published_at": null,
+    "updated_at": null,
+    "accessed_at": "2026-12-08T08:03:33+08:00",
+    "read_status": "BODY_READ",
+    "date_note": "Anthropic（纽约/旧金山/西雅图），非昨日伦敦岗位",
+    "is_new_reference": true,
+    "body_file": "job.body",
+    "excerpts": [
+      " systems. Hands-on experience with LLMs and agents is expected. Side projects and prototypes count.\nStrong programming skills with proficiency in Python (and ideally in one or more additional languages like TypeScript, Java, etc), experience shipping production applications, and everyday use of AI coding tools with the judgment to review and steer.\nExperience leading advisory and architecture-review engagements as well as hands-on builds, and running them end to end.\nHigh agency with an ability to navigate ambiguity present in complex organizations, and the learning velocity to pick up new domains and tools fast.\nPassion for advancing safe, beneficial AI systems through creative technical applications.\nA background in financial services, healthcare/life sciences, or another enterprise vert",
+      "Work within customer systems to build production applications and agent components with Claude, and hand over systems the customer can run.\nIdentify and codify repeatable deployment patterns and contribute insights back to our Product and Engineering teams.\nBuild long term relationships with customers and proactively identify new opportunities for AI deployment throughout the lifecycle of an engagement.\nTravel frequently (25%) to customer sites to build in person with customers.\nBe a champion for Anthropic's mission in the field.\nYou May Be a Good Fit If You Have\nDeep system design and problem decomposition skills: you can walk into a discovery conversation with only a business problem and leave with a defensible technical strategy for a secure, production-ready design inside a complex ent"
+    ]
+  },
+  {
+    "id": "fastapi",
+    "url": "https://fastapi.tiangolo.com/async/",
+    "curl_exit": 0,
+    "http": "200",
+    "effective_url": "https://fastapi.tiangolo.com/async/",
+    "stderr": "",
+    "body_bytes": 138552,
+    "title": "Concurrency and async / await",
+    "published_at": null,
+    "updated_at": null,
+    "accessed_at": "2026-12-08T08:03:33+08:00",
+    "read_status": "BODY_READ",
+    "date_note": "FastAPI官方文档，持续维护页，发布日期/更新日未标注",
+    "is_new_reference": true,
+    "body_file": "fastapi.body",
+    "excerpts": [
+      "esults\netc.\nAs the execution time is consumed mostly by waiting for\nI/O\noperations, they call them \"I/O bound\" operations.\nIt's called \"asynchronous\" because the computer / program doesn't have to be \"synchronized\" with the slow task, waiting for the exact moment that the task finishes, while doing nothing, to be able to take the task result and continue the work.\nInstead of that, by being an \"asynchronous\" system, once finished, the task can wait in line a little bit (some microseconds) for the computer / program to finish whatever it went to do, and then come back to take the results and continue working with them.\nFor \"synchronous\" (contrary to \"asynchronous\") they commonly also use the term \"sequential\", because the computer / program follows all the steps in sequence before switching "
+    ]
+  },
+  {
+    "id": "pydantic",
+    "url": "https://docs.pydantic.dev/2.10/concepts/strict_mode/",
+    "curl_exit": 0,
+    "http": "200",
+    "effective_url": "https://pydantic.dev/docs/validation/2.10/concepts/strict_mode/",
+    "stderr": "",
+    "body_bytes": 104256,
+    "title": "Strict mode（v2.10）",
+    "published_at": null,
+    "updated_at": null,
+    "accessed_at": "2026-12-08T08:03:33+08:00",
+    "read_status": "BODY_READ",
+    "date_note": "版本化官方文档，非新发布；strict拒绝隐式转型",
+    "is_new_reference": true,
+    "body_file": "pydantic.body",
+    "excerpts": [
+      "ewing docs for\nv2.10\n.\nSee the latest version →\nStrict mode\nAPI Documentation\npydantic.types.Strict\nBy default, Pydantic will attempt to coerce values to the desired type when possible.\nFor example, you can pass the string\n\"123\"\nas the input to an\nint\nfield, and it will be converted to\n123\n.\nThis coercion behavior is useful in many scenarios — think: UUIDs, URL parameters, HTTP headers, environment variables,\nuser input, etc.\nHowever, there are also situations where this is not desirable, and you want Pydantic to error instead of coercing data.\nTo better support this use case, Pydantic provides a “strict mode” that can be enabled on a per-model, per-field, or\neven per-validation-call basis. When strict mode is enabled, Pydantic will be much less lenient when coercing data,\nand will instead",
+      "l.model_validate({'x': '123'}))  # lax mode\n#> x=123\n\ntry:\n    MyModel.model_validate({'x': '123'}, strict=True)  # strict mode\nexcept ValidationError as exc:\n    print(exc)\n    \"\"\"\n    1 validation error for MyModel\n    x\n      Input should be a valid integer [type=int_type, input_value='123', input_type=str]\n    \"\"\"\nThere are various ways to get strict-mode validation while using Pydantic, which will be discussed in more detail below:\nPassing\nstrict=True\nto the validation methods\n, such as\nBaseModel.model_validate\n,\nTypeAdapter.validate_python\n, and similar for JSON\nUsing\nField(strict=True)\nwith fields of a\nBaseModel\n,\ndataclass\n, or\nTypedDict\nUsing\npydantic.types.Strict\nas a type annotation\non a field\nPydantic provides some type aliases that are already annotated with\nStrict\n, such as\np"
+    ]
+  },
+  {
+    "id": "news",
+    "url": "https://huggingface.co/blog/harness-adapters-for-all",
+    "curl_exit": 0,
+    "http": "200",
+    "effective_url": "https://huggingface.co/blog/harness-adapters-for-all",
+    "stderr": "",
+    "title": "Harness Adapters for All, Now!",
+    "published_at": "2026-12-07",
+    "updated_at": null,
+    "accessed_at": "2026-12-08T08:03:33+08:00",
+    "read_status": "BODY_READ",
+    "date_note": "Hugging Face：Harness适配器训练与真实工具失败模式",
+    "is_new_reference": true,
+    "body_file": "news.body",
+    "excerpts": [
+      "ted the results, and how to use the same recipe to train an adapter for your own model and harness.\nHarness adapters are small sets of weights that you add to a language model to help it use a particular harness. They can improve performance in specific domains and help the model use the harness’s tools more efficiently. When an open-weight model has had little practice with your harness, it can spend more time figuring out how to use its tools by trial and error.\nFor example, on Terminal-Bench 2.1, the\nInkling 2 Mini Pi adapter\nsolved 70.8% of the 89 tasks in at least one of three attempts, compared with 56.2% for the base model. Both used Pi at high reasoning effort with a one-hour limit per attempt.\nThe\ntraining recipes\nare available to try. Community members are already building their ",
+      "ermes, DeepSeek Harness, OpenCode, Codex) at the moment are merged into the main branch of OpenEnv.\nWatch for harness-specific failure patterns that look like model errors on the surface: sudden\nturn_mismatch\ndrops on long tasks, runaway compaction loops, or rollouts ending at a suspiciously exact token count. In our Codex runs, context compaction sent a tool-less request that the capture proxy labeled auxiliary while Codex logged it as an agent step, causing training to reject about 12% of rollouts on long tasks until\nOpenEnv reconciled auxiliary steps\n. In DeepSeek Harness, a default 65k compaction headroom sized for a 1M context window collapsed the compaction threshold to 32k on a 131k window; agents compacted 452 times across 19 Terminal-Bench trials (spending 72% of attempt time comp"
+    ]
+  }
+]

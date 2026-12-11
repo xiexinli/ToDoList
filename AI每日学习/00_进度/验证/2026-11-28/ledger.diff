@@ -1,0 +1,34 @@
+--- 进度.md.before
++++ 进度.md.after
+@@ -35,6 +35,7 @@
+ | 2026-11-25 | 02_AndroidAI · 第 10 讲 | 端云对账的查询预算持久化：重启不自动续查（续） | 02_AndroidAI/2026-11-25-端云对账的查询预算持久化：重启不自动续查（续）.md | 待填 |
+ | 2026-11-26 | 02_AndroidAI · 第 11 讲 | 端云对账的待确认状态UI：有界查询如何向用户解释（续） | 02_AndroidAI/2026-11-26-端云对账的待确认状态UI：有界查询如何向用户解释（续）.md | 待填 |
+ | 2026-11-27 | 02_AndroidAI · 第 12 讲 | 端云对账UI的显式查询意图：展示快照如何交回服务层门禁（续） | 02_AndroidAI/2026-11-27-端云对账UI的显式查询意图：展示快照如何交回服务层门禁（续）.md | 待填 |
++| 2026-11-28 | 02_AndroidAI · 第 13 讲 | 端云对账查询意图的服务层串行化：进程内门禁如何界定并发边界（续） | 02_AndroidAI/2026-11-28-端云对账查询意图的服务层串行化：进程内门禁如何界定并发边界（续）.md | 待填 |
+ 
+ 
+ > 欠产与补写记录：2026-10-31 ~ 2026-11-04 因「本机终端审批超时」连续 6 天未落盘；2026-11-05 17:32 用户在 DHwork 权限设置中放行无人值守终端审批后，上述 5 天材料与 2026-W44 周总结已统一补全。
+@@ -81,6 +82,8 @@
+ - [x] Android × AI · 第 11 讲：端云对账的待确认状态UI：有界查询如何向用户解释（续）（2026-11-26材料已产出；EXECUTED_HOST纯UI投影12项OK；预算/查询接线、真实认证/Android NOT_EXECUTED；复述待填）
+ 
+ - [x] Android × AI · 第 12 讲：端云对账UI的显式查询意图：展示快照如何交回服务层门禁（续）（2026-11-27材料已产出；EXECUTED_HOST接旧持久预算/query/ledger，12项OK；顺序与同步重入fixture，真实并发/跨进程/Android NOT_EXECUTED；复述待填）
++
++- [x] Android × AI · 第 13 讲：端云对账查询意图的服务层串行化：进程内门禁如何界定并发边界（续）（2026-11-28材料已产出；Host真实线程共享门禁12项OK、重复20轮；仅同实例本地查询桩，远端/Android/跨进程NOT_EXECUTED；复述待填）
+ 
+ ## 动态链接去重表
+ | 首次出现日期 | 标题 | 链接 |
+@@ -269,6 +272,14 @@
+ 
+ > 2026-11-27 全部4个引用的HTTP200/日期/正文定位与小摘录见 `验证/2026-11-27/sources.json`；S01/S02/S04 BODY_READ，S03仅SHELL，岗位事实来自官方详情API；URL未见旧台账。114行Host接线12项OK，原11-25预算/query/ledger与11-26UI仅原样复制，全部旧文件（台账之外）SHA256不变见validation。无模型/真实操作查询，usage=NOT_EXECUTED；同进程顺序/同步重入已测，真实并发/跨进程exactly-once/Android未测；旧11-20/21缺口未改未复核。本执行者摘要not_sent，草稿待主独立验收后唯一发送。
+ 
++
++| 2026-11-28 | S01 Hugging Face Agentic evaluation指南 | https://huggingface.co/blog/agentic-evals |
++| 2026-11-28 | S02 腾讯高级Agent工程师正文 | https://careers.tencent.com/tencentcareer/api/post/ByPostId?postId=2108144321000816640 |
++| 2026-11-28 | S03 腾讯高级Agent工程师页面 | https://careers.tencent.com/jobdesc.html?postId=2108144321000816640 |
++| 2026-11-28 | S04 Python3.9线程锁官方文档 | https://docs.python.org/3.9/library/threading.html |
++
++> 2026-11-28 全部4个引用日期/正文状态/HTTP200与定位见 `验证/2026-11-28/sources.json`；12个Host线程测试方法及20次重复均OK，非远端认证/Android或跨进程验证。旧依赖原样复制、旧资料未改；学习教练本轮超时后主接管，本地门禁与回执真实性明确分层，usage=NOT_EXECUTED（无模型调用）。消息发送以main-acceptance.json为准。
++
+ ## 周总结
+ | 周次 | 覆盖日期 | 文件 |
+ |---|---|---|

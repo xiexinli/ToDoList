@@ -1,0 +1,15 @@
+{
+  "USER": {
+    "locator": "本轮M2-01委派要求",
+    "version": "2026-12-08 08:00"
+  },
+  "ARTIFACT": {
+    "locator": "/Users/alion/DemoProjects/ToDoList/AI每日学习/00_进度/进度.md",
+    "snapshot": "/Users/alion/DemoProjects/ToDoList/AI每日学习/00_进度/验证/2026-12-08/进度.before.md",
+    "completed_before": 40,
+    "next_before": "M2-01",
+    "duplicate_before": false
+  },
+  "owner": "AI学习教练唯一写入者",
+  "observed_at": "2026-12-08T08:05:22+08:00"
+}

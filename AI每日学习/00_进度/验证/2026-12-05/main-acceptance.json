@@ -1,0 +1,87 @@
+{
+  "material": "/Users/alion/DemoProjects/ToDoList/AI每日学习/03_FDE与Agent/2026-12-05-周六微实战MCP加Skill笔记引用简报.md",
+  "material_sha256": "ea6deff294c9c91d31bd3dd6b804c53c55ce5c1a7b3bb9c494b872b603d6528d",
+  "producer": "主agent接管，非独立子agent评审",
+  "protocol": "2025-11-25历史子集",
+  "workflow_mode": "显式选择+确定性Host，不是模型自主Agent",
+  "unique_material": true,
+  "template": {
+    "0": true,
+    "1": true,
+    "2": true,
+    "3": true,
+    "4": true,
+    "5": true
+  },
+  "recap_blank": true,
+  "ledger": {
+    "已完成主题": true,
+    "队列勾选": true,
+    "引用登记": true
+  },
+  "inline_code_matches": true,
+  "inline_skill_matches": true,
+  "old_server_unchanged": true,
+  "ledger_diff_verified": true,
+  "host_rerun": {
+    "checks": 8,
+    "tests_exit": 0,
+    "demo_exit": 0,
+    "level": "实际本机子进程stdio工作流与合成Markdown，无模型/真实资料"
+  },
+  "http_samples": [
+    {
+      "id": "skills",
+      "url": "https://agentskills.io/specification",
+      "http": "200",
+      "curl_exit": 0,
+      "body_checked": true,
+      "note": "正文已读"
+    },
+    {
+      "id": "news",
+      "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
+      "http": "200",
+      "curl_exit": 0,
+      "body_checked": true,
+      "note": "正文已读"
+    },
+    {
+      "id": "job-api",
+      "url": "https://careers.tencent.com/tencentcareer/api/post/ByPostId?postId=2098252450778759168",
+      "http": "200",
+      "curl_exit": 0,
+      "body_checked": true,
+      "note": "正文已读"
+    },
+    {
+      "id": "job-page",
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2098252450778759168",
+      "http": "200",
+      "curl_exit": 0,
+      "body_checked": true,
+      "note": "仅页面壳，岗位事实依据API"
+    }
+  ],
+  "observed_at": "2026-12-05T09:09:38.038504+08:00",
+  "feishu": {
+    "submission": "ok",
+    "message_id": "om_x100b7e020d2cc0acdf7e0571292274d",
+    "bot": "organization",
+    "chat": "me",
+    "readback_exit": 0,
+    "message_found": true,
+    "not_a_read_receipt": true
+  },
+  "status": "DONE",
+  "not_executed": [
+    "模型自主路由/执行Skill",
+    "DHwork或其他真实Host技能注册与发现",
+    "官方SDK互通/现代协议/HTTP/OAuth",
+    "客户数据/Android/设备",
+    "通用YAML与skills-ref格式验证器",
+    "生产安全隔离与恶意文件并发替换"
+  ],
+  "next": "12-06 M1-03 Skills与Context Engineering，另产W49实际资料周总结",
+  "cleanup": "PASS：仅本轮临时素材清理，正式Skill指南/源码/轨迹/来源与验收保留"
+}

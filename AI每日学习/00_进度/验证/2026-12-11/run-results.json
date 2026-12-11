@@ -1,0 +1,23 @@
+{
+  "owner": "DHwork主接管，教练超时",
+  "observed_at": "2026-12-11T09:05:57.501201+08:00",
+  "results": [
+    {
+      "name": "unit",
+      "exit_code": 0,
+      "command": [
+        "/Users/alion/DemoProjects/ToDoList/AI每日学习/00_进度/验证/2026-12-08/.venv/bin/python",
+        "test_app.py"
+      ]
+    },
+    {
+      "name": "http",
+      "exit_code": 0,
+      "command": [
+        "/Users/alion/DemoProjects/ToDoList/AI每日学习/00_进度/验证/2026-12-08/.venv/bin/python",
+        "verify_http.py"
+      ]
+    }
+  ],
+  "tmp_cleaned": true
+}

@@ -1,0 +1,105 @@
+{
+  "status": "DONE",
+  "scope": "仅本日材料、台账与本机自验，不含主智能体独立验收或消息推送",
+  "checks": {
+    "四目录今日唯一主文件": "PASS",
+    "0到5完整章节": "PASS",
+    "复述与复盘保持空位": "PASS",
+    "正文源码与正式文件逐字一致": "PASS",
+    "两次实际运行退出码零": "PASS",
+    "真实stdout包括4项拒绝与部分阻塞": "PASS",
+    "台账完成只追加一次": "PASS",
+    "队列勾选及下一讲": "PASS",
+    "旧条目与链接首次日期不改": "PASS",
+    "旧周总结台账不改": "PASS",
+    "diff吻合": "PASS",
+    "动态限量1加1加1": "PASS",
+    "正文4条真实来源": "PASS",
+    "新canonical登记4条": "PASS",
+    "摘要10行且明确未发送": "PASS",
+    "正式写后外链4条HTTP200": "PASS"
+  },
+  "urls": [
+    {
+      "url": "https://openai.github.io/openai-agents-python/handoffs/",
+      "command": [
+        "curl",
+        "-sL",
+        "--max-time",
+        "25",
+        "-o",
+        "/dev/null",
+        "-w",
+        "%{http_code}",
+        "https://openai.github.io/openai-agents-python/handoffs/"
+      ],
+      "exit_code": 0,
+      "http_code": "200",
+      "stderr": ""
+    },
+    {
+      "url": "https://www.anthropic.com/research/multi-agent-research-system",
+      "command": [
+        "curl",
+        "-sL",
+        "--max-time",
+        "25",
+        "-o",
+        "/dev/null",
+        "-w",
+        "%{http_code}",
+        "https://www.anthropic.com/research/multi-agent-research-system"
+      ],
+      "exit_code": 0,
+      "http_code": "200",
+      "stderr": ""
+    },
+    {
+      "url": "https://huggingface.co/blog/voice-code-bench",
+      "command": [
+        "curl",
+        "-sL",
+        "--max-time",
+        "25",
+        "-o",
+        "/dev/null",
+        "-w",
+        "%{http_code}",
+        "https://huggingface.co/blog/voice-code-bench"
+      ],
+      "exit_code": 0,
+      "http_code": "200",
+      "stderr": ""
+    },
+    {
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5423029008",
+      "command": [
+        "curl",
+        "-sL",
+        "--max-time",
+        "25",
+        "-o",
+        "/dev/null",
+        "-w",
+        "%{http_code}",
+        "https://job-boards.greenhouse.io/anthropic/jobs/5423029008"
+      ],
+      "exit_code": 0,
+      "http_code": "200",
+      "stderr": ""
+    }
+  ],
+  "today_files": [
+    "/Users/alion/DemoProjects/ToDoList/AI每日学习/03_FDE与Agent/2026-12-07-多智能体协同与Handoff契约.md"
+  ],
+  "next": "M2-01 FastAPI 异步工程骨架与 Pydantic 数据契约",
+  "not_executed": [
+    "真实LLM自主多Agent",
+    "SDK/MCP执行",
+    "多worker幂等",
+    "网络服务与持久队列",
+    "Android/真设备"
+  ],
+  "usage": "不适用",
+  "message_sent": false
+}

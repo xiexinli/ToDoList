@@ -1,0 +1,39 @@
+test_bad_body (__main__.ApiTests) ... ok
+test_content_type (__main__.ApiTests) ... ok
+test_frame_contract (__main__.ApiTests) ... ok
+test_health (__main__.ApiTests) ... ok
+test_resume_rejected (__main__.ApiTests) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.119s
+
+OK
+python-tests exit 0
+PASS 1 同块多帧与中文emoji
+PASS 2 每字节分片含UTF8中间截断
+PASS 3 CRLF分片
+PASS 4 单CR分行
+PASS 5 注释心跳不进入文本
+PASS 6 多data行拼接为换行
+PASS 7 不完整帧EOF不派发
+PASS 8 无终帧INCOMPLETE
+PASS 9 重复序号拒绝
+PASS 10 跳号拒绝
+PASS 11 错误来源拒绝
+PASS 12 损坏JSON拒绝
+PASS 13 超大未结束行拒绝
+PASS 14 非法UTF8拒绝
+PASS 15 终帧摘要不匹配拒绝
+PASS 16 终帧后数据拒绝
+PASS 17 业务error保留部分文本
+实测first_delta=65.1ms total=172.0ms；合成I/O，非模型性能
+PASS 18 真实POST流成功且增量早于完成
+PASS 19 真实HTTP422先于流处理
+PASS 20 真实200中的业务error
+PASS 21 真实HTTP结束但缺业务终帧
+PASS 22 重连请求明确409非自动重发
+本fixture closed_streams增长；不证明真实远端模型已停止
+PASS 23 AbortController取消并观察本地生成器退出
+RESULT 23 checks passed; usage=N/A（未调用模型）
+node-tests exit 0
+Uvicorn回收 exit -15

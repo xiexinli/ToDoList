@@ -1,0 +1,12 @@
+{
+  "producer": "主agent；教练1800秒调用超时，实际无日材料后接管",
+  "dependencies": "12-01原字节副本，未改旧源",
+  "assumptions": [
+    {
+      "id": "A01",
+      "type": "ASSUMPTION",
+      "status": "ACCEPTED_FOR_FIXTURE_ONLY",
+      "text": "authority/factory是受控新数据来源且同步有界；不是真认证、跨进程或真实UI隔离契约"
+    }
+  ]
+}
